@@ -1,0 +1,1598 @@
+{
+  "FormKey": "000BAB:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "PineCrestCavernExt",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8365,
+  "InPreVisFileOf": "000C51:DLCCoast.esm",
+  "PreCombinedFilesTimestamp": 8365,
+  "Grid": {
+    "Point": "5, -2"
+  },
+  "MaxHeightData": {
+    "Offset": 2304.0,
+    "HeightMap": [
+      [11,1,0,0,0,0,1,2,2,2,3,3,3,3,6,8,7,6,5,5,2,2,8,8,6,7,7,9,9,9,10,10],
+      [0,0,0,0,0,7,12,1,1,1,11,14,3,6,8,8,7,6,6,5,5,5,8,7,6,7,7,9,9,9,10,11],
+      [1,0,0,0,0,9,12,8,2,2,10,11,6,6,7,9,9,7,10,10,10,10,9,6,6,7,7,8,9,9,10,11],
+      [1,1,0,1,1,1,9,2,2,2,2,3,6,6,7,9,10,10,10,10,10,10,10,7,6,7,8,8,9,9,11,12],
+      [1,1,1,1,1,1,1,2,2,3,3,4,4,6,7,8,10,10,10,10,10,10,10,7,8,7,8,9,9,9,11,12],
+      [1,1,1,1,1,2,13,2,3,3,4,8,8,8,8,10,10,10,13,13,10,10,10,7,7,7,8,9,9,10,11,12],
+      [2,2,1,15,2,2,11,2,3,4,4,8,8,8,8,10,10,10,13,12,10,10,10,7,8,8,9,9,10,10,11,12],
+      [4,3,2,4,2,2,2,3,3,4,5,8,8,8,7,10,10,10,10,10,10,10,8,9,10,10,10,11,11,11,11,12],
+      [5,5,4,3,3,3,3,12,10,4,5,8,8,8,8,10,10,10,10,10,10,10,10,10,10,10,11,11,11,11,12,13],
+      [5,5,5,5,5,4,8,12,13,4,5,8,8,8,7,8,10,10,10,10,10,10,10,10,11,11,11,11,12,12,13,14],
+      [5,5,5,5,5,4,4,11,4,5,6,6,6,7,7,8,9,8,9,9,9,10,10,10,10,12,13,13,13,14,14,15],
+      [9,8,6,6,5,5,5,5,5,6,6,7,7,7,8,8,9,9,9,9,9,10,10,10,14,14,14,14,14,14,15,15],
+      [10,10,10,10,10,8,7,6,6,6,7,8,10,11,11,11,11,11,11,12,12,12,11,11,14,14,15,15,15,15,15,15],
+      [11,11,11,11,11,9,9,7,6,7,8,9,10,11,11,12,13,13,13,13,13,13,13,13,14,15,15,16,16,16,15,16],
+      [11,11,11,11,11,9,9,8,7,8,9,10,10,11,11,12,12,13,13,13,13,14,14,15,15,15,16,16,16,17,17,17],
+      [11,11,11,11,10,9,9,8,8,9,10,10,10,11,11,12,12,12,13,13,13,14,14,15,16,16,16,16,17,17,17,18],
+      [11,11,11,11,10,9,9,9,9,9,10,10,11,11,11,21,21,22,12,13,14,15,16,16,16,16,16,16,17,17,18,18],
+      [11,11,11,11,10,10,10,10,10,10,10,11,11,12,12,21,23,24,13,14,15,15,16,17,17,17,17,17,18,18,18,18],
+      [12,12,11,11,11,10,10,10,10,11,11,12,12,12,12,13,13,20,14,15,15,16,16,17,17,17,19,17,18,19,18,29],
+      [12,12,11,11,11,11,11,11,11,19,12,12,13,13,14,14,14,14,15,15,16,16,16,16,17,21,21,20,18,19,18,19],
+      [12,12,12,12,12,12,11,11,18,21,19,17,13,14,14,14,15,15,15,16,16,16,16,16,24,28,25,17,18,18,19,26],
+      [20,12,12,13,13,12,12,12,12,20,16,13,14,14,14,15,19,15,16,16,23,28,16,27,26,28,26,25,18,19,19,23],
+      [18,13,13,13,13,13,12,12,13,13,13,14,25,15,15,20,19,17,16,16,17,17,17,17,31,31,29,25,19,19,20,20],
+      [17,13,16,16,13,13,13,13,13,13,13,14,15,16,16,19,20,19,16,17,17,24,18,18,30,24,25,19,19,20,20,21],
+      [23,23,20,16,13,14,14,13,13,13,14,14,15,15,16,16,21,20,17,17,26,27,25,18,19,19,19,19,20,31,27,29],
+      [21,20,18,15,13,13,13,13,13,14,14,15,23,16,16,16,16,17,17,18,23,25,26,24,19,19,20,20,20,32,27,26],
+      [13,18,16,17,16,13,13,13,14,14,26,27,23,16,16,16,16,17,17,18,18,23,19,25,24,20,20,20,20,21,21,21],
+      [13,14,14,13,13,13,13,14,14,14,22,27,25,16,16,17,17,21,22,21,19,18,19,25,27,19,20,20,20,21,21,21],
+      [14,14,13,13,13,13,14,14,14,14,22,25,15,16,16,18,18,22,22,18,21,22,26,19,19,19,20,20,21,21,21,21],
+      [13,20,21,13,13,14,14,15,16,21,20,16,16,21,20,18,18,16,21,22,23,26,27,18,19,19,19,20,20,21,21,21],
+      [13,23,23,21,14,14,15,15,16,23,16,16,16,16,16,16,20,22,21,20,25,25,24,18,19,19,19,20,20,21,21,21],
+      [13,13,18,14,14,14,15,15,15,23,16,16,16,21,25,23,23,24,16,20,20,20,18,18,19,19,19,19,20,20,21,21]
+    ]
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Regions": [
+    "03B3EE:DLCCoast.esm",
+    "04DFE9:DLCCoast.esm",
+    "044170:DLCCoast.esm",
+    "2388E1:Fallout4.esm",
+    "00ADA4:DLCCoast.esm",
+    "053D13:DLCCoast.esm"
+  ],
+  "Location": "0258DF:DLCCoast.esm",
+  "PhysicsReferences": [
+    "03F027:DLCCoast.esm",
+    "03F02A:DLCCoast.esm",
+    "043423:DLCCoast.esm",
+    "03F02F:DLCCoast.esm",
+    "04E211:DLCCoast.esm",
+    "03F048:DLCCoast.esm",
+    "03F02E:DLCCoast.esm",
+    "04E212:DLCCoast.esm",
+    "04E313:DLCCoast.esm",
+    "03F037:DLCCoast.esm",
+    "03F069:DLCCoast.esm",
+    "04E213:DLCCoast.esm",
+    "04E319:DLCCoast.esm",
+    "03F032:DLCCoast.esm"
+  ],
+  "CombinedMeshes": [
+    50740095,
+    203392019,
+    210030716,
+    324769019,
+    425316049,
+    462555487,
+    472446773,
+    482666451,
+    491256428,
+    563641934,
+    568854872,
+    667422388,
+    676688732,
+    700365953,
+    736777074,
+    850632099,
+    851700405,
+    934236493,
+    942267499,
+    982512856,
+    1398510843,
+    1499057873,
+    1556408275,
+    1642596696,
+    1810518898,
+    1924373923,
+    1925442229,
+    2198223743,
+    2350875667,
+    2472252667,
+    2485828014,
+    2548517849,
+    2572799697,
+    2630150099,
+    2638740076,
+    2711125582,
+    2716338520,
+    2814906036,
+    2840767591,
+    2847849601,
+    2884260722,
+    2998115747,
+    2999184053,
+    3089751147,
+    3162491634,
+    3545994491,
+    3784867406,
+    3790080344,
+    4071857571,
+    4072925877
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "03F02C:DLCCoast.esm",
+      "CombinedMesh": 3790080344
+    },
+    {
+      "Reference": "044A8C:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "044F6A:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "044AA2:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F002:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044F5D:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "0106B3:DLCCoast.esm",
+      "CombinedMesh": 50740095
+    },
+    {
+      "Reference": "03EF66:DLCCoast.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "03F070:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F01B:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044A90:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "010718:DLCCoast.esm",
+      "CombinedMesh": 3089751147
+    },
+    {
+      "Reference": "03F030:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0305D0:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF4D:DLCCoast.esm",
+      "CombinedMesh": 3545994491
+    },
+    {
+      "Reference": "03F01E:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F075:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433B8:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F76:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF7A:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "03F029:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0305C9:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "00FE96:DLCCoast.esm",
+      "CombinedMesh": 203392019
+    },
+    {
+      "Reference": "044A89:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0433A1:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03EF54:DLCCoast.esm",
+      "CombinedMesh": 2716338520
+    },
+    {
+      "Reference": "03F06C:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03F03A:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "00FE85:DLCCoast.esm",
+      "CombinedMesh": 2198223743
+    },
+    {
+      "Reference": "044F52:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF47:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "03F014:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00FE9C:DLCCoast.esm",
+      "CombinedMesh": 667422388
+    },
+    {
+      "Reference": "044A83:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0106A5:DLCCoast.esm",
+      "CombinedMesh": 491256428
+    },
+    {
+      "Reference": "03EF70:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "03F00D:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "043447:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433EB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044A86:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03F04D:DLCCoast.esm",
+      "CombinedMesh": 4072925877
+    },
+    {
+      "Reference": "043442:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044F60:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03F054:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "04341E:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF6C:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "010717:DLCCoast.esm",
+      "CombinedMesh": 3089751147
+    },
+    {
+      "Reference": "044A9F:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433F2:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF42:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "03F011:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044AA0:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433A6:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F68:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "03EF53:DLCCoast.esm",
+      "CombinedMesh": 2716338520
+    },
+    {
+      "Reference": "03F000:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F06B:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF7D:DLCCoast.esm",
+      "CombinedMesh": 3790080344
+    },
+    {
+      "Reference": "0305CE:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044A8E:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FE91:DLCCoast.esm",
+      "CombinedMesh": 472446773
+    },
+    {
+      "Reference": "03F019:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F072:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433FA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F5F:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03F01C:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F74:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0433BA:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F5A:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044A92:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "044F6D:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "044AA5:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F005:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0305CB:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "044A8B:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FEC2:DLCCoast.esm",
+      "CombinedMesh": 3162491634
+    },
+    {
+      "Reference": "03F016:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF45:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "03F053:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF6B:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "03F038:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "0106BE:DLCCoast.esm",
+      "CombinedMesh": 667422388
+    },
+    {
+      "Reference": "044F50:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "043445:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F00F:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433A9:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F67:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0433C2:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03F04A:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F021:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF72:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "043440:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0433AC:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F62:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044A84:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF77:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03F013:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF40:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "03EF6E:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "00FE82:DLCCoast.esm",
+      "CombinedMesh": 2630150099
+    },
+    {
+      "Reference": "044A9D:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "010715:DLCCoast.esm",
+      "CombinedMesh": 2840767591
+    },
+    {
+      "Reference": "044F8F:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFDF:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "00FD97:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0442CE:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00FE1D:DLCCoast.esm",
+      "CombinedMesh": 2485828014
+    },
+    {
+      "Reference": "03EFC6:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "010678:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "03EF83:DLCCoast.esm",
+      "CombinedMesh": 3790080344
+    },
+    {
+      "Reference": "03EFE8:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EFC3:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03EFED:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF86:DLCCoast.esm",
+      "CombinedMesh": 3790080344
+    },
+    {
+      "Reference": "044F8A:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "01311D:DLCCoast.esm",
+      "CombinedMesh": 3089751147
+    },
+    {
+      "Reference": "03EFDA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EFC9:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFE7:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF8C:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03EFD0:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFFE:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF95:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "00FDB3:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "03EFD5:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "044F85:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "01066B:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03EF90:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "010D34:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "00FDAA:DLCCoast.esm",
+      "CombinedMesh": 676688732
+    },
+    {
+      "Reference": "03EF89:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03EFE2:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044A7A:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0442CC:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF98:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "00FE1F:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "044F8D:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFDD:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03EFEA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EFC4:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "0442D0:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EFEF:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EFAA:DLCCoast.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "00FE2D:DLCCoast.esm",
+      "CombinedMesh": 2847849601
+    },
+    {
+      "Reference": "044F88:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFB3:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "03EFD8:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03EF8E:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03EFE5:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00FE62:DLCCoast.esm",
+      "CombinedMesh": 2814906036
+    },
+    {
+      "Reference": "010D33:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    },
+    {
+      "Reference": "03EFCB:DLCCoast.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "00FD9A:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03EFD2:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "01066C:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "03EF92:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "044F87:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFE0:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF8B:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "044A78:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "010D36:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    },
+    {
+      "Reference": "03EFCE:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FDA8:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "01066A:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03EFD4:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF91:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "04435C:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFCD:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "010D35:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    },
+    {
+      "Reference": "03EF88:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03EFE3:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044A7E:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFE6:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF8D:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "00FE56:DLCCoast.esm",
+      "CombinedMesh": 942267499
+    },
+    {
+      "Reference": "03EFD1:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFFF:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF94:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "010D3A:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EFA9:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "00FDE1:DLCCoast.esm",
+      "CombinedMesh": 700365953
+    },
+    {
+      "Reference": "03EFDB:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "044F8B:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFDE:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "010660:DLCCoast.esm",
+      "CombinedMesh": 50740095
+    },
+    {
+      "Reference": "044F8E:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FE1C:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "0442CF:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00FD96:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03EFC7:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF82:DLCCoast.esm",
+      "CombinedMesh": 3790080344
+    },
+    {
+      "Reference": "03EFE9:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF93:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "044F86:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFD6:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "01065F:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "044A79:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03EFE1:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF8A:DLCCoast.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "03EFCF:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FDA9:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "00FE23:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "00FE63:DLCCoast.esm",
+      "CombinedMesh": 2814906036
+    },
+    {
+      "Reference": "03EF8F:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "03EFE4:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "04435B:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03EFCA:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "010D32:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "03EF96:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "03EFFD:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "00FDB5:DLCCoast.esm",
+      "CombinedMesh": 982512856
+    },
+    {
+      "Reference": "03EFD3:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0442D1:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF85:DLCCoast.esm",
+      "CombinedMesh": 3790080344
+    },
+    {
+      "Reference": "00FDE3:DLCCoast.esm",
+      "CombinedMesh": 203392019
+    },
+    {
+      "Reference": "00FE2C:DLCCoast.esm",
+      "CombinedMesh": 2350875667
+    },
+    {
+      "Reference": "044F90:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FE1B:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "03EFB2:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "03EFD9:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F89:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FE1E:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "03EF99:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "0442CD:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EFDC:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "044F8C:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FDE6:DLCCoast.esm",
+      "CombinedMesh": 934236493
+    },
+    {
+      "Reference": "03EFC5:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "044F4F:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433EA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F61:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "0106E4:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "043443:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "043428:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "010716:DLCCoast.esm",
+      "CombinedMesh": 3089751147
+    },
+    {
+      "Reference": "00FE81:DLCCoast.esm",
+      "CombinedMesh": 2638740076
+    },
+    {
+      "Reference": "044A9E:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF6D:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "03F010:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF43:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0106D6:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "044A9B:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0106BD:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "044F53:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF68:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "03F03B:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03F015:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF46:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "00FD7C:DLCCoast.esm",
+      "CombinedMesh": 210030716
+    },
+    {
+      "Reference": "03F049:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044A82:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0106A4:DLCCoast.esm",
+      "CombinedMesh": 667422388
+    },
+    {
+      "Reference": "044F64:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "043446:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0305D1:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044A91:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "044F59:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "00FEA0:DLCCoast.esm",
+      "CombinedMesh": 2548517849
+    },
+    {
+      "Reference": "044F77:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03F01F:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF4C:DLCCoast.esm",
+      "CombinedMesh": 3784867406
+    },
+    {
+      "Reference": "03F074:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F028:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF7B:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "0305C8:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03EF55:DLCCoast.esm",
+      "CombinedMesh": 2716338520
+    },
+    {
+      "Reference": "03F006:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044AA6:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F6E:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "044A8D:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00FE92:DLCCoast.esm",
+      "CombinedMesh": 700365953
+    },
+    {
+      "Reference": "0305CD:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03F003:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433A5:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F6B:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "044AA3:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF67:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03F034:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "0433F9:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044A94:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03F071:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F01A:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F63:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044A85:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF41:DLCCoast.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "03F012:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044A9C:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433F1:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F54:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF6F:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "03EF44:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "03EEEA:DLCCoast.esm",
+      "CombinedMesh": 491256428
+    },
+    {
+      "Reference": "0433B1:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F51:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03F052:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F039:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03EF6A:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "044F66:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "043444:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F00E:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03F04B:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF73:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "03F020:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433BB:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F75:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "010690:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03F01D:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "043427:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "010D37:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    },
+    {
+      "Reference": "03F033:DLCCoast.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "010D39:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "044F5B:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "0106B5:DLCCoast.esm",
+      "CombinedMesh": 491256428
+    },
+    {
+      "Reference": "044A93:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EF71:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "03F06F:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF97:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "03F004:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044F55:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "044F6C:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "03EF9A:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "044AA4:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "04435D:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03EFEB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "04435E:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0433E7:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044A8A:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0305CA:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03F041:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "04343B:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03EFEE:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03F001:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EF52:DLCCoast.esm",
+      "CombinedMesh": 2716338520
+    },
+    {
+      "Reference": "03F06A:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03F017:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "044AA1:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03EFEC:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F69:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "03EF9B:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "0433B0:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044A8F:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0433F7:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433F0:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433F3:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0433F6:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0305CF:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "043421:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "043424:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "043431:DLCCoast.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "043436:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "043437:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03EF4B:DLCCoast.esm",
+      "CombinedMesh": 3545994491
+    },
+    {
+      "Reference": "03F018:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "04435F:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03F073:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "043433:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "03EF65:DLCCoast.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "044F56:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "044F57:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "044F58:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0433FB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "044F5E:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "010D38:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "00045D:UNPC - ChickensRabbits.esp",
+      "Base": "019113:Unique NPCs - Creatures and Monsters.esp",
+      "Position": "24398.033, -7274.903, 4090.0508"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "FormKey": "00DAC4:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 7972,
+  "InPreVisFileOf": "00DAA4:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 7972,
+  "Grid": {
+    "Point": "8, 11"
+  },
+  "MaxHeightData": {
+    "Offset": 1408.0,
+    "HeightMap": [
+      [3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,13,4,4,3,3,3,3,3,3,3,11,9,3,3],
+      [3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,3,3,3,3,3,3,3,8,8,3,3],
+      [3,3,3,3,3,3,3,5,8,3,3,3,3,3,3,3,3,4,4,9,3,3,3,3,3,4,4,7,8,7,7,3],
+      [3,3,3,3,3,3,3,5,10,3,3,3,3,3,3,3,3,3,3,11,8,3,3,4,4,4,7,9,7,4,4,3],
+      [3,3,3,3,3,3,3,7,3,3,3,3,3,3,3,3,3,3,7,6,3,3,3,4,4,4,7,10,4,4,4,3],
+      [2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,4,3],
+      [2,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,4,4,4,4,4,4,8,3],
+      [2,3,3,3,3,3,3,3,3,3,3,3,3,3,7,8,3,3,3,3,3,4,4,4,4,4,4,4,4,4,7,3],
+      [2,3,3,3,3,3,3,3,3,3,3,3,12,10,6,7,3,3,3,3,4,4,4,4,4,4,4,4,4,6,5,3],
+      [3,3,3,3,8,7,3,3,3,3,3,3,12,3,8,4,3,3,3,3,4,4,4,4,4,4,3,3,3,3,3,3],
+      [3,3,3,3,7,7,4,4,4,4,4,4,3,3,3,3,3,3,3,3,4,4,4,4,4,4,3,3,3,3,3,3],
+      [3,3,3,3,7,6,4,4,4,4,4,4,4,3,3,3,3,3,3,3,4,4,4,3,4,4,4,3,3,3,2,2],
+      [4,3,3,3,4,4,4,4,4,4,4,4,4,3,3,3,3,3,3,3,10,10,4,3,4,4,4,3,2,2,2,2],
+      [4,4,3,4,4,4,4,4,4,4,4,4,4,4,3,3,3,3,3,6,10,6,3,3,3,3,3,2,2,2,2,2],
+      [4,4,4,4,4,4,4,5,4,4,4,4,4,4,3,3,3,3,3,4,6,6,8,3,3,3,2,2,2,2,2,2],
+      [4,4,4,4,4,4,5,5,5,4,4,4,4,3,3,3,3,3,3,3,5,6,10,11,3,2,2,2,2,2,2,2],
+      [4,4,13,4,4,4,5,5,4,4,4,4,4,4,3,3,3,3,3,4,6,3,4,4,3,2,2,2,2,2,2,2],
+      [4,4,11,8,4,7,5,5,4,4,4,4,4,4,3,3,3,3,3,4,4,3,3,3,3,3,3,3,3,3,3,2],
+      [4,4,8,7,7,7,4,4,4,4,4,4,4,4,3,3,3,3,3,3,4,3,3,3,3,3,3,3,3,3,3,3],
+      [4,12,10,6,4,4,4,4,4,4,4,4,4,4,3,3,3,3,3,3,4,4,3,3,4,3,3,3,3,3,3,3],
+      [4,11,10,6,4,4,4,4,4,4,4,4,4,4,4,3,3,3,9,8,3,4,3,3,5,3,3,3,3,3,3,3],
+      [4,4,7,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,6,7,3,5,4,5,8,10,9,3,3,2,2,2],
+      [4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,5,9,10,4,3,3,6,7,3,3,2,2,2],
+      [4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,6,3,3,3,4,4,3,3,2,2,2,2],
+      [4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,3,7,3,3,5,4,3,2,2,2,2,2],
+      [4,4,4,11,9,4,4,4,4,4,4,4,4,4,4,4,4,3,3,3,7,6,8,9,3,3,2,2,2,2,2,2],
+      [4,10,10,12,8,4,4,4,4,4,10,8,4,4,4,4,4,3,3,3,7,6,3,3,3,3,2,2,2,2,2,2],
+      [4,4,4,5,5,4,4,4,4,4,9,8,4,4,4,4,4,4,3,3,3,3,3,3,2,2,2,2,2,2,2,2],
+      [4,4,4,6,7,4,4,4,4,4,4,4,8,11,4,4,7,6,3,3,3,3,3,2,2,2,2,2,2,2,2,8],
+      [4,4,4,6,7,3,3,3,4,4,4,4,6,6,4,4,4,6,3,3,3,2,2,2,2,2,2,2,2,2,1,5],
+      [4,4,4,3,3,3,3,3,3,3,3,4,4,4,4,4,9,6,7,3,3,2,2,2,2,2,2,2,5,7,0,5],
+      [4,4,3,3,3,3,3,3,3,3,3,3,3,3,3,4,3,3,3,2,2,2,2,2,2,2,6,6,4,3,4,5]
+    ]
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Regions": [
+    "0E4755:Fallout4.esm",
+    "049BE0:Fallout4.esm",
+    "137F30:Fallout4.esm",
+    "109E91:Fallout4.esm",
+    "137F31:Fallout4.esm"
+  ],
+  "CombinedMeshes": [
+    28861806,
+    158464202,
+    176306026,
+    316928405,
+    324769019,
+    425316049,
+    524771173,
+    563641934,
+    662107564,
+    736777074,
+    850632099,
+    851700405,
+    942779081,
+    973764369,
+    1001525887,
+    1043282813,
+    1250047850,
+    2016520905,
+    2323789674,
+    2464412053,
+    2572799697,
+    2610039135,
+    2672254821,
+    2809591212,
+    2998115747,
+    3090262729,
+    3149009535
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "1B484D:Fallout4.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "1B4846:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "1E0601:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "1025C4:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "1E05EB:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "1B4854:Fallout4.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "1E05F2:Fallout4.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "1E05F9:Fallout4.esm",
+      "CombinedMesh": 2464412053
+    },
+    {
+      "Reference": "12FA1F:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "1B485A:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1B4851:Fallout4.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "1E05F7:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1E05FC:Fallout4.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "1B4848:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "1B4843:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "1E05EE:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "1B4850:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "1B485B:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "1E05FD:Fallout4.esm",
+      "CombinedMesh": 2610039135
+    },
+    {
+      "Reference": "1E05F6:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "1B4842:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "1B4849:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "1E05EF:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1B4847:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "1B484C:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "1E05EA:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "1E0600:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "1B4855:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "12FA1E:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "1E05F3:Fallout4.esm",
+      "CombinedMesh": 1250047850
+    },
+    {
+      "Reference": "1B4870:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "1E0603:Fallout4.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "1E05E9:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "1B4844:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "1B484F:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "12FA21:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "1E05FB:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "1E05F0:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "101EA7:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1B4856:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "101FE7:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "1E05FE:Fallout4.esm",
+      "CombinedMesh": 2610039135
+    },
+    {
+      "Reference": "1E05F5:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1B4853:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "1B4858:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "1025C8:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "1E05EC:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "1E05E7:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "1B4841:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "1B484A:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "1E05F4:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "1E05FF:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1B4852:Fallout4.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "1E05E6:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "1E05ED:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "1B484B:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "1E05E8:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "1E0602:Fallout4.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "12FA20:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "1B484E:Fallout4.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "12FA1D:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "1E05F1:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "1E05FA:Fallout4.esm",
+      "CombinedMesh": 2464412053
+    },
+    {
+      "Reference": "1B485C:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "1B4857:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "102005:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "102004:Fallout4.esm",
+      "CombinedMesh": 2672254821
+    },
+    {
+      "Reference": "101FEF:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "101FEB:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "101FE9:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "101FE8:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "000266:UNPC - ChickensRabbits.esp",
+      "Base": "019116:Unique NPCs - Creatures and Monsters.esp",
+      "Position": "35017.688, 47903.066, 1697.5315"
+    },
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "0004DE:UNPC - ChickensRabbits.esp",
+      "Base": "019114:Unique NPCs - Creatures and Monsters.esp",
+      "Position": "35085.523, 47990.67, 1696"
+    },
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "0004DF:UNPC - ChickensRabbits.esp",
+      "Base": "019114:Unique NPCs - Creatures and Monsters.esp",
+      "Position": "35222.44, 47925.754, 1716.4205"
+    },
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "0004E0:UNPC - ChickensRabbits.esp",
+      "Base": "019114:Unique NPCs - Creatures and Monsters.esp",
+      "Position": "35063.77, 47814.27, 1697.5315"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}
