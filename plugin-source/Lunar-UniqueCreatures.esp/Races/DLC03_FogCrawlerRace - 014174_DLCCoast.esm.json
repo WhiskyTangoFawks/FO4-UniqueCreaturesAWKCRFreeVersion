@@ -1,0 +1,6 @@
+{
+  "FormKey": "014174:DLCCoast.esm",
+  "Malformed": [
+    "RACE 03014174 (DLC03_FogCrawlerRace) — fixed-count-list-wrong-count, repairable (lossless): NAME appears 31 times; the Creation Kit always writes 32"
+  ]
+}

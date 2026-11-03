@@ -1,0 +1,115 @@
+{
+  "FormKey": "07533D:Fallout4.esm",
+  "EditorID": "LCharDeathclaw",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01DB4C:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 20,
+        "Reference": "1423A7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "1423A8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 40,
+        "Reference": "1423A9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 41,
+        "Reference": "00A283:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 41,
+        "Reference": "00A283:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 50,
+        "Reference": "1423AA:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 60,
+        "Reference": "1423AB:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 61,
+        "Reference": "00A283:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 70,
+        "Reference": "1423AC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 71,
+        "Reference": "00A283:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 80,
+        "Reference": "1423AD:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 81,
+        "Reference": "000A65:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 81,
+        "Reference": "00A283:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 91,
+        "Reference": "00A283:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

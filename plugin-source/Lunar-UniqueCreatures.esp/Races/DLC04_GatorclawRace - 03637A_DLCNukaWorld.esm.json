@@ -1,0 +1,6 @@
+{
+  "FormKey": "03637A:DLCNukaWorld.esm",
+  "Malformed": [
+    "RACE 0603637A (DLC04_GatorclawRace) — fixed-count-list-wrong-count, repairable (lossless): NAME appears 30 times; the Creation Kit always writes 32"
+  ]
+}
