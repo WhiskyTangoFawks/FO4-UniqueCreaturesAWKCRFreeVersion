@@ -1,0 +1,179 @@
+{
+  "FormKey": "009583:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncAngler01Template",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 23,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 15,
+  "CalcMaxLevel": 24,
+  "DispositionBase": 35,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "00958A:DLCCoast.esm"
+    }
+  ],
+  "DeathItem": "00958B:DLCCoast.esm",
+  "Voice": "020C2F:DLCCoast.esm",
+  "TemplateActors": {},
+  "Race": "00FEEA:DLCCoast.esm",
+  "ActorEffect": [
+    "21C007:Fallout4.esm"
+  ],
+  "AttackRace": "00FEEA:DLCCoast.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 430.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 55.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "048EC7:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "049BA3:DLCCoast.esm",
+        "Count": 100
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "04D39E:DLCCoast.esm",
+    "009589:DLCCoast.esm",
+    "001C2E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C6F:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C6F:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Angler"
+  },
+  "CalculatedHealth": 420,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04AED9:DLCCoast.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.8,
+  "NAM7": 0.0,
+  "HeightMax": 1.05,
+  "Weight": {
+    "Thin": 0.05,
+    "Muscular": 0.05,
+    "Fat": 0.9
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "056F64:DLCCoast.esm",
+  "DefaultOutfit": "023D5A:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}
