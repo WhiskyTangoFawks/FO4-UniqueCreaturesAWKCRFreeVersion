@@ -1,0 +1,23 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001CC7:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_YaoGuai07_DLC03_ZombieGlowing",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "023D01:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

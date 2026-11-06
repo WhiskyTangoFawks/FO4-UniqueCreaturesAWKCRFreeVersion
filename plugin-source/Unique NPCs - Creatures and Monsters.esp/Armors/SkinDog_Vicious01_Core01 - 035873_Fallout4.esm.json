@@ -1,0 +1,28 @@
+{
+  "FormKey": "035873:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinDog_Vicious01_Core01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03578A:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "035872:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

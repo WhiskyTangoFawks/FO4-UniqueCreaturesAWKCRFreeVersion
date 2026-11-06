@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000DB6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MirelurkKing_PaintSwap04_NukaGlow03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk King - NukaGlow - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk King - NukaGlow - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0021F3:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A18F:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

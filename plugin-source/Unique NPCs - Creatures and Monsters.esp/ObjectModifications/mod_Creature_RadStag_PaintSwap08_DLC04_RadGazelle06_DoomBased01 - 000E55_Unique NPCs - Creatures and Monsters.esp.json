@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000E55:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadStag_PaintSwap08_DLC04_RadGazelle06_DoomBased01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - RadGazelle 01 - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - RadGazelle 01 - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018AB:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A20F:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

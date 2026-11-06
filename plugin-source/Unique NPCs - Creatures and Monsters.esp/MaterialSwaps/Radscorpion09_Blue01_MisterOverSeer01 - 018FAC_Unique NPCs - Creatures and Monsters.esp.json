@@ -1,0 +1,11 @@
+{
+  "FormKey": "018FAC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Radscorpion09_Blue01_MisterOverSeer01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "Radspider\\RadspiderDefault.BGSM"
+    }
+  ]
+}

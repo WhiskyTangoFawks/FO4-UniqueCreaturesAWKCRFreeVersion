@@ -1,0 +1,33 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "023D18:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Color_Swap_FeralGhoul_DLC04_Clown01_DoomBased",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color DLC04 Clown 01 DoomBased"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color DLC04 Clown 01"
+  },
+  "AttachPoint": "000A33:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "001838:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "000CB8:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000CBB:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

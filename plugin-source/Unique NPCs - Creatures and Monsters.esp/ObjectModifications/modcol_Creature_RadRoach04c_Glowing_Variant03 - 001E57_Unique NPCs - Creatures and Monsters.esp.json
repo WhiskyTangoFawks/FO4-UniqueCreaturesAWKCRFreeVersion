@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001E57:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_RadRoach04c_Glowing_Variant03",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "001046:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001044:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00105B:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00E8E3:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

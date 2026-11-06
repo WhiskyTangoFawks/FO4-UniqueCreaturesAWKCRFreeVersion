@@ -1,0 +1,190 @@
+{
+  "FormKey": "00EA05:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "LvlSeaClawAmbushLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "MasterAmbushActorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "ambushOnTrigger",
+            "Data": true
+          }
+        ]
+      }
+    ]
+  },
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 35,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7615",
+  "Unknown": -29952,
+  "Factions": [
+    {
+      "Faction": "01E722:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6C:Fallout4.esm",
+  "Voice": "0219CA:Fallout4.esm",
+  "DefaultTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+  "TemplateActors": {
+    "TraitTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "StatsTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "FactionsTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "SpellListTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "AiDataTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "AiPackagesTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "BaseDataTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "InventoryTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "DefPackListTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "AttackDataTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp",
+    "KeywordsTemplate": "00E9F4:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "ActorEffect": [
+    "1FE6AC:Fallout4.esm"
+  ],
+  "AttackRace": "00EA39:Unique NPCs - Creatures and Monsters.esp",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 125.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DE:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 200.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0FC3EE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00EA4B:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "1437E9:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "001895:Unique NPCs - Creatures and Monsters.esp",
+    "0021F3:Unique NPCs - Creatures and Monsters.esp",
+    "1BF726:Fallout4.esm"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm",
+    "000A50:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "CalculatedHealth": 510,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04D8AE:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0320A1:Fallout4.esm",
+  "DefaultOutfit": "00E9AE:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

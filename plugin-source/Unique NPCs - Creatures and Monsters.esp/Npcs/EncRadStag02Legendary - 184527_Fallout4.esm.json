@@ -1,0 +1,167 @@
+{
+  "FormKey": "184527:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncRadStag02Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 16,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 10
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3878",
+  "Unknown": 4,
+  "Factions": [
+    {
+      "Faction": "0267BF:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "08E3B5:Fallout4.esm",
+  "Voice": "08E8C3:Fallout4.esm",
+  "DefaultTemplate": "08CA3C:Fallout4.esm",
+  "TemplateActors": {
+    "StatsTemplate": "08CA3C:Fallout4.esm",
+    "FactionsTemplate": "08CA3C:Fallout4.esm",
+    "AiPackagesTemplate": "08CA3C:Fallout4.esm",
+    "InventoryTemplate": "08CA3C:Fallout4.esm",
+    "ScriptTemplate": "08CA3C:Fallout4.esm",
+    "DefPackListTemplate": "08CA3C:Fallout4.esm",
+    "AttackDataTemplate": "08CA3C:Fallout4.esm"
+  },
+  "Race": "07ED1D:Fallout4.esm",
+  "ActorEffect": [
+    "1FA242:Fallout4.esm"
+  ],
+  "AttackRace": "07ED1D:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 20.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 20.0
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Brave",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1200,
+  "AggroRadiusWarnOrAttack": 750,
+  "AggroRadiusAttack": 750,
+  "Keywords": [
+    "1CF26C:Fallout4.esm",
+    "0018AB:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001D14:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001D14:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "123E17:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary RadStag"
+  },
+  "CalculatedHealth": 320,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "090E54:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.7,
+  "NAM7": 0.0,
+  "HeightMax": 1.05,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "09DCBC:Fallout4.esm",
+  "DefaultOutfit": "000FAD:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

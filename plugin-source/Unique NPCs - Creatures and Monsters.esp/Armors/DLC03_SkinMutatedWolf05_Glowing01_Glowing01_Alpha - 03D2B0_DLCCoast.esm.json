@@ -1,0 +1,32 @@
+{
+  "FormKey": "03D2B0:DLCCoast.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_SkinMutatedWolf05_Glowing01_Glowing01_Alpha",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mutated wolf Glowing"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03D077:DLCCoast.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "03D2AD:DLCCoast.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

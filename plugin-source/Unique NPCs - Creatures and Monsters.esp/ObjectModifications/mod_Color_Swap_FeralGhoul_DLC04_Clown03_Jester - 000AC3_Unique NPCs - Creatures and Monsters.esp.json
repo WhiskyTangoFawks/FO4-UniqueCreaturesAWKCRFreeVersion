@@ -1,0 +1,33 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "000AC3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Color_Swap_FeralGhoul_DLC04_Clown03_Jester",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color DLC04 Clown 03 Jester"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color DLC04 Clown 03"
+  },
+  "AttachPoint": "000A33:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "001838:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "000CB8:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000AD4:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

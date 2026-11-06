@@ -1,0 +1,66 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001C62:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_Cat01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "001160:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001160:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001163:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001164:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001165:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001166:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001167:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001168:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00116A:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00116B:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "001160:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "TargetOmodKeywords": [
+    "001C1A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

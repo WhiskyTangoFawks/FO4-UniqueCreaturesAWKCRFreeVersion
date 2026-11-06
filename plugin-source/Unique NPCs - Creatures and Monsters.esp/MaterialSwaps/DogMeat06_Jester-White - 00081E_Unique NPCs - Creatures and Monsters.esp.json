@@ -1,0 +1,27 @@
+{
+  "FormKey": "00081E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DogMeat06_Jester-White",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBody.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBody_Jester_White.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBodyFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBodyFur_Jester_White.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatEyes_Jester_White.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHead.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHead_Jester_White.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHeadFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHeadFur_Jester_White.BGSM"
+    }
+  ]
+}

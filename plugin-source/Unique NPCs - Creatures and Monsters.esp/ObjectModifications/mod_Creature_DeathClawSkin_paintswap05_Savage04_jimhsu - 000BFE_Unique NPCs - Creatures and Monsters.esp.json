@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000BFE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DeathClawSkin_paintswap05_Savage04_jimhsu",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Deathclaw - Savage - jimhsu"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Deathclaw - Savage - jimhsu"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0011D8:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

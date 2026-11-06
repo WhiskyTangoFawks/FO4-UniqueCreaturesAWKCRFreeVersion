@@ -1,0 +1,28 @@
+{
+  "FormKey": "04C756:DLCNukaWorld.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04_SkinCatBlack",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0C9ACF:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "04C755:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

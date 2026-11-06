@@ -1,0 +1,32 @@
+{
+  "FormKey": "03D2AE:DLCCoast.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_SkinMutatedWolf03_Grey",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mutated wolf Grey"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03D077:DLCCoast.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "03D2AB:DLCCoast.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

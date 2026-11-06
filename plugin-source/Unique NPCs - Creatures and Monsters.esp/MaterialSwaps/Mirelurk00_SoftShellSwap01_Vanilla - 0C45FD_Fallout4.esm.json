@@ -1,0 +1,11 @@
+{
+  "FormKey": "0C45FD:Fallout4.esm",
+  "EditorID": "Mirelurk00_SoftShellSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\SoftShell.BGSM"
+    }
+  ]
+}

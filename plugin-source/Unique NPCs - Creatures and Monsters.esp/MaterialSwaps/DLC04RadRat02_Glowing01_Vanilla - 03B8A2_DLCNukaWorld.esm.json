@@ -1,0 +1,15 @@
+{
+  "FormKey": "03B8A2:DLCNukaWorld.esm",
+  "EditorID": "DLC04RadRat02_Glowing01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRatGlowing.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRatGlowing.bgsm"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "FormKey": "00D35B:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_encRadGazelle",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 4,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 40,
+  "CalcMaxLevel": 60,
+  "DispositionBase": 35,
+  "Unknown": 9634,
+  "Factions": [
+    {
+      "Faction": "0267BF:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "04B418:DLCNukaWorld.esm",
+  "Voice": "08E8C3:Fallout4.esm",
+  "TemplateActors": {},
+  "Race": "07ED1D:Fallout4.esm",
+  "AttackRace": "07ED1D:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 40.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 20.0
+    }
+  ],
+  "EnergyLevel": 50,
+  "AggroRadiusWarn": 1200,
+  "AggroRadiusWarnOrAttack": 750,
+  "AggroRadiusAttack": 750,
+  "Keywords": [
+    "0018AB:Unique NPCs - Creatures and Monsters.esp",
+    "001C3E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CF0:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CF0:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "123E17:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Gazelle"
+  },
+  "CalculatedHealth": 235,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "090E54:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.7,
+  "NAM7": 0.0,
+  "HeightMax": 1.2,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "09DCBC:Fallout4.esm",
+  "DefaultOutfit": "000FB3:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

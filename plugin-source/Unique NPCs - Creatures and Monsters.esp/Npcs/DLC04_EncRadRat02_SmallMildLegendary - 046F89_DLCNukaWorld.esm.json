@@ -1,0 +1,147 @@
+{
+  "FormKey": "046F89:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_EncRadRat02_SmallMildLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 24
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7999",
+  "Unknown": -498,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "031B22:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0138F6:DLCNukaWorld.esm",
+  "Voice": "0138F5:DLCNukaWorld.esm",
+  "DefaultTemplate": "0138F4:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "TraitTemplate": "0138F4:DLCNukaWorld.esm",
+    "StatsTemplate": "0138F4:DLCNukaWorld.esm",
+    "FactionsTemplate": "0138F4:DLCNukaWorld.esm",
+    "SpellListTemplate": "046F8F:DLCNukaWorld.esm",
+    "AiDataTemplate": "0138F4:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "0138F4:DLCNukaWorld.esm",
+    "InventoryTemplate": "0138F4:DLCNukaWorld.esm",
+    "ScriptTemplate": "0138F4:DLCNukaWorld.esm",
+    "DefPackListTemplate": "0138F4:DLCNukaWorld.esm",
+    "AttackDataTemplate": "0138F4:DLCNukaWorld.esm",
+    "KeywordsTemplate": "046F8F:DLCNukaWorld.esm"
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "ActorEffect": [
+    "22642D:Fallout4.esm"
+  ],
+  "AttackRace": "01D810:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 25.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 25.0
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1250,
+  "AggroRadiusWarnOrAttack": 1000,
+  "AggroRadiusAttack": 750,
+  "Keywords": [
+    "22FC80:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "001C40:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96E:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Mangy Radrat Pup"
+  },
+  "CalculatedHealth": 265,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0138F8:DLCNukaWorld.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.6,
+  "NAM7": 0.0,
+  "HeightMax": 0.7,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0418BC:DLCNukaWorld.esm",
+  "DefaultOutfit": "023D5E:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

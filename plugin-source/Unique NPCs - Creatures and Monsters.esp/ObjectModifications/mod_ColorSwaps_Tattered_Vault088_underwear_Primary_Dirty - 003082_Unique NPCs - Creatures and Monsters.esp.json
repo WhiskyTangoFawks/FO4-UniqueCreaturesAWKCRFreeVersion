@@ -1,0 +1,33 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "003082:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_ColorSwaps_Tattered_Vault088_underwear_Primary_Dirty",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vanilla Tattered Vault Suit 088 Dirty texture"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Vanilla Tattered Vault Suit 088 Dirty texture"
+  },
+  "AttachPoint": "000A33:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "003097:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "Keywords",
+      "Record": "000C94:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 660,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "003085:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 660,
+      "FunctionType": "Add"
+    }
+  ]
+}

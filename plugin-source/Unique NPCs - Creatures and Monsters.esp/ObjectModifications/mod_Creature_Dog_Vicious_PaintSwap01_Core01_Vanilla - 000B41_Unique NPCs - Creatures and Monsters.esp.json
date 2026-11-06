@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000B41:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Dog_Vicious_PaintSwap01_Core01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vicous Dog - Core - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Vicous Dog - Core - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001881:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000C19:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

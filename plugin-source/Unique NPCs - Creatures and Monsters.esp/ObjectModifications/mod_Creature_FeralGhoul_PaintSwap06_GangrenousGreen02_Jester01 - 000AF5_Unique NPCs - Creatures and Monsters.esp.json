@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000AF5:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_FeralGhoul_PaintSwap06_GangrenousGreen02_Jester01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Gangrenous Green - Jester01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Gangrenous Green - Jester01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018A0:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0008D4:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

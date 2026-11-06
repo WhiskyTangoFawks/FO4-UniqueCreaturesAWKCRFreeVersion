@@ -1,0 +1,39 @@
+{
+  "FormKey": "02456E:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinBloodbugJuvenile01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "Shield",
+      "Pipboy",
+      "FX"
+    ]
+  },
+  "Race": "02456D:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "02B4D6:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "072D83:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0264AD:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

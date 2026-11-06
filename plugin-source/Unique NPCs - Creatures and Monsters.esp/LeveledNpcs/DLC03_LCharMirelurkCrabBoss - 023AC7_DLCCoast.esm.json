@@ -1,0 +1,44 @@
+{
+  "FormKey": "023AC7:DLCCoast.esm",
+  "EditorID": "DLC03_LCharMirelurkCrabBoss",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "024002:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 12,
+        "Reference": "14237F:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 18,
+        "Reference": "142380:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 26,
+        "Reference": "0190F8:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 34,
+        "Reference": "023AC1:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

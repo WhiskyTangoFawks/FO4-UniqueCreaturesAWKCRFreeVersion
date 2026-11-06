@@ -1,0 +1,35 @@
+{
+  "FormKey": "00091D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_RagStag05_Glowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D41D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D41D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D41D:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00114E:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

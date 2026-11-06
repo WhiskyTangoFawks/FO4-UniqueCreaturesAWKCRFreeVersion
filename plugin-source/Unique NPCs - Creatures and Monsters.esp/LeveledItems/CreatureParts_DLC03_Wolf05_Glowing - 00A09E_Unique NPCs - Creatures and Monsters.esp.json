@@ -1,0 +1,21 @@
+{
+  "FormKey": "00A09E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Wolf05_Glowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D2B0:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00A0E4:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

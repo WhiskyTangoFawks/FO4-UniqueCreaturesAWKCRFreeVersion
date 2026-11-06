@@ -1,0 +1,28 @@
+{
+  "FormKey": "0180A7:DLCCoast.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_SkinHermitCrab01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0180A8:DLCCoast.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0180A9:DLCCoast.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E17:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GlowingRadStagAO_GAEM",
+  "Model": {
+    "File": "glow\\glowM.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

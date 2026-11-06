@@ -1,0 +1,37 @@
+{
+  "FormKey": "00958F:DLCCoast.esm",
+  "EditorID": "DLC03_LCharAnglerLegendary",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "009588:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 25,
+        "Reference": "00958C:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 37,
+        "Reference": "00958D:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 51,
+        "Reference": "00958E:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

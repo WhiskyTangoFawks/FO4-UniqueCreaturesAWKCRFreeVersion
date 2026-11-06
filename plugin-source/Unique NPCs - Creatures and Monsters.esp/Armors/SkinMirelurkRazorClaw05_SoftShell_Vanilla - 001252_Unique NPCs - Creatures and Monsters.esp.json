@@ -1,0 +1,28 @@
+{
+  "FormKey": "001252:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinMirelurkRazorClaw05_SoftShell_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "001259:Unique NPCs - Creatures and Monsters.esp",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "001254:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

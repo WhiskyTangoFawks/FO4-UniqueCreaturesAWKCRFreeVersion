@@ -1,0 +1,11 @@
+{
+  "FormKey": "018FBD:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Radscorpion08_DLC04_Quantum03_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadScorpion\\RadScorpionGlowingQuantum_SavrenX.BGSM"
+    }
+  ]
+}

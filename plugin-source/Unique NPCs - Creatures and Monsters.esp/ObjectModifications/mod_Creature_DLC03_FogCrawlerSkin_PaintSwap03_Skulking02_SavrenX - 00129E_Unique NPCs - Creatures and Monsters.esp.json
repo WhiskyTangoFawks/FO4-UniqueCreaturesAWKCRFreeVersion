@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00129E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_FogCrawlerSkin_PaintSwap03_Skulking02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fog Crawler - Skulking - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Fog Crawler - Skulking - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0022D7:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A13E:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

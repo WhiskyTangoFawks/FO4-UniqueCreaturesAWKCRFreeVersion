@@ -1,0 +1,28 @@
+{
+  "FormKey": "1999FB:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinMirelurkRazorClaw01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "023FFC:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "1999FA:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

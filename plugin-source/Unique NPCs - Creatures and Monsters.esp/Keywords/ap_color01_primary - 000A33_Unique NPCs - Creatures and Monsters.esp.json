@@ -1,0 +1,10 @@
+{
+  "FormKey": "000A33:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "ap_color01_primary",
+  "Color": "#00FFFF00",
+  "Type": "AttachPoint",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Primary Color Swap"
+  }
+}

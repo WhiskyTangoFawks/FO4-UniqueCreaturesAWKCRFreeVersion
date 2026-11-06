@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001C88:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_FeralGhoul05_VeryPink",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "000C65:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000C64:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B3F:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B40:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

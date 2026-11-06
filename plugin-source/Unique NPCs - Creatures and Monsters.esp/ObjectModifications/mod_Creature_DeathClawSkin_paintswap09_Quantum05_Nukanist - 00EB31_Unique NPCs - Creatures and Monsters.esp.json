@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00EB31:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DeathClawSkin_paintswap09_Quantum05_Nukanist",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Deathclaw - Quantum - Nukanist's"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Deathclaw - Quantum - Nukanist's"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00EB41:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

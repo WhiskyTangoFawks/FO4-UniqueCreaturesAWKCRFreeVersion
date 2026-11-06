@@ -1,0 +1,1182 @@
+{
+  "FormKey": "06B4EC:Fallout4.esm",
+  "EditorID": "FeralGhoulRace",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "ActorEffect": [
+    "1CCDA3:Fallout4.esm"
+  ],
+  "Skin": "06B4EE:Fallout4.esm",
+  "BipedBodyTemplate": {},
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "06B4F2:Fallout4.esm",
+    "23954F:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 1000.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.03
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "Playable",
+    "Walks",
+    "NoCombatInWater",
+    "UsesHeadTrackAnims",
+    "AllowPickpocket",
+    "CanPickupItems",
+    "CanDualWield",
+    "HeadAxisBit0",
+    "Ungendered",
+    "0x400000000000",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 1.0,
+  "DecelerationRate": 1.0,
+  "Size": "Medium",
+  "Unknown": "0xFFFFFFFFFFFFFFFF",
+  "FlightRadius": 1.0,
+  "AngularAccelerationRate": 0.1,
+  "AngularTolerance": 1.0,
+  "Unknown2": "0x0000803E0000A04021010000000000000000000000000000000000000000000000000000",
+  "PipboyBipedObject": "HairTop",
+  "ExplodableDebrisCount": 20,
+  "SeverableImpactDataSet": "0F457B:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "09B20A:Fallout4.esm",
+    "Female": "03614E:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1148,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStartCharge_1"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1",
+      "RequiredSlot": "013F42:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_10",
+      "RequiredSlot": "049BE6:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "013F43:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "013F45:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_4",
+      "RequiredSlot": "049BE6:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "RequiredSlot": "0A2710:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "013F42:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "013F43:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_7",
+      "RequiredSlot": "049BE6:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_7_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.1,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.1,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_9",
+      "RequiredSlot": "049BE6:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9_Mirrored"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanMale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "06B4F1:Fallout4.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\FeralGhoul\\FeralGhoulProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\FeralGhoul\\FeralGhoulProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "022954:Fallout4.esm",
+  "MeatCapTextureSet": "0B30B2:Fallout4.esm",
+  "CollarTextureSet": "0B30B2:Fallout4.esm",
+  "SoundOpenCorpse": "0A5013:Fallout4.esm",
+  "SoundCloseCorpse": "0A5014:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": "Hair Top"
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": "Hair Long"
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": "FaceGen Head"
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": "L Hand"
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": "R Hand"
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": "U Torso"
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": "U L Arm"
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": "U R Arm"
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": "U L Leg"
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": "U R Leg"
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": "A Torso"
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": "A L Arm"
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": "A R Arm"
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": "A L Leg"
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": "A R Leg"
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": "Headband"
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": "Eyes"
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": "Beard"
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": "Mouth"
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": "Neck"
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": "Ring"
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    },
+    {
+      "Slot": "04334F:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "0C2C2C:Fallout4.esm",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "Aah"
+    },
+    "BigAah_LipDST": {
+      "Name": "BigAah"
+    },
+    "BMP_LipEee": {
+      "Name": "BMP"
+    },
+    "ChJSh_LipFV": {
+      "Name": "ChJSh"
+    },
+    "DST_LipK": {
+      "Name": "DST"
+    },
+    "Eee_LipL": {
+      "Name": "Eee"
+    },
+    "Eh_LipR": {
+      "Name": "Eh"
+    },
+    "FV_LipTh": {
+      "Name": "FV"
+    },
+    "I": {
+      "Name": "I"
+    },
+    "K": {
+      "Name": "K"
+    },
+    "N": {
+      "Name": "N"
+    },
+    "Oh": {
+      "Name": "Oh"
+    },
+    "OohQ": {
+      "Name": "OohQ"
+    },
+    "R": {
+      "Name": "R"
+    },
+    "Th": {
+      "Name": "th"
+    },
+    "W": {
+      "Name": "W"
+    }
+  },
+  "BaseMovementDefault": "06FAD3:Fallout4.esm",
+  "Subgraphs": [
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Right",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Left",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Ground",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulLeftArmInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulRightArmInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulBothArmsInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "0345AD:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulLeftArmInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Right",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulRightArmInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Right",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulLeftArmInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Left",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulRightArmInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm",
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Left",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulBothArmsInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "0345AD:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Right",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulBothArmsInjuredWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "0345AD:Fallout4.esm",
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Left",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Ground",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm",
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Ground",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\FeralGhoulSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "0345AD:Fallout4.esm",
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Injured\\Ground",
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "09FE69:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\FromUnderAmbush"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "09F970:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\GetUpAmbush\\D"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "09F973:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\GetUpAmbush\\A"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "09F971:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\GetUpAmbush\\B"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "09F972:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\GetUpAmbush\\C"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "083F2A:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\OverWallAmbush"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "0A0F52:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\UnderTableAmbush"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "0EC7AF:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Furniture\\SquatEating"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "0EECF2:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\FromHoleAbove"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "0EF228:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Furniture\\SquatEatingOnTable"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "0F0102:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Furniture\\SitOnFloorEating"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "0F2546:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\FromHoleAboveQuicker"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "0F3EB5:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations\\Ambush\\CrawlUpWall"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureBehavior.hkx",
+      "TargetKeywords": [
+        "249E77:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\SingleAnimFurniture.hkx",
+      "TargetKeywords": [
+        "249E76:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\FeralGhoul\\Animations"
+      ],
+      "Role": "Idle"
+    }
+  ],
+  "IdleChatterTimeMin": 2.0,
+  "IdleChatterTimeMax": 8.0,
+  "MorphValuesLastIndex": 17,
+  "DialogueQuest": "09B207:Fallout4.esm",
+  "BoneData": {
+    "Male": [
+      {
+        "Name": "SpineRoot_skin",
+        "Values": [
+          1.0,
+          0.619357,
+          0.957226,
+          1.0,
+          1.111308,
+          1.081459,
+          1.0,
+          1.562668,
+          1.188824
+        ]
+      },
+      {
+        "Name": "RArmUpperTwist1_skin",
+        "Values": [
+          1.0,
+          0.822916,
+          0.822922,
+          1.0,
+          1.534549,
+          1.277352,
+          1.0,
+          1.258271,
+          1.25827
+        ]
+      },
+      {
+        "Name": "Skull1_skin",
+        "Values": [
+          1.0,
+          0.848435,
+          0.848441,
+          1.0,
+          0.545554,
+          2.410721,
+          1.0,
+          1.0,
+          0.574506
+        ]
+      },
+      {
+        "Name": "RShoulder_skin",
+        "Values": [
+          1.0,
+          0.339018,
+          0.33902,
+          1.0,
+          1.231945,
+          1.118764,
+          1.0,
+          1.019985,
+          1.267494
+        ]
+      },
+      {
+        "Name": "LArmUpperTwist2_skin",
+        "Values": [
+          1.0,
+          0.798764,
+          0.798769,
+          1.0,
+          0.801502,
+          0.999998,
+          1.0,
+          1.31824,
+          1.31824
+        ]
+      },
+      {
+        "Name": "RArmUpperTwist2_skin",
+        "Values": [
+          1.0,
+          0.810182,
+          0.810188,
+          1.0,
+          1.471234,
+          1.133764,
+          1.0,
+          1.296056,
+          1.296057
+        ]
+      },
+      {
+        "Name": "Spine2_skin",
+        "Values": [
+          1.0,
+          0.945726,
+          0.978054,
+          1.0,
+          1.269448,
+          1.230883,
+          1.0,
+          1.132137,
+          1.148093
+        ]
+      },
+      {
+        "Name": "Neck_skin",
+        "Values": [
+          1.0,
+          0.366757,
+          0.777921,
+          1.0,
+          1.365954,
+          0.85482,
+          1.0,
+          1.241901,
+          1.422217
+        ]
+      },
+      {
+        "Name": "LArmUpperTwist1_skin",
+        "Values": [
+          1.0,
+          0.754485,
+          0.75449,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.456441,
+          1.456442
+        ]
+      },
+      {
+        "Name": "Spine1_skin",
+        "Values": [
+          1.0,
+          0.537734,
+          0.718743,
+          1.0,
+          0.947731,
+          0.840264,
+          1.0,
+          1.5199,
+          1.269889
+        ]
+      },
+      {
+        "Name": "LShoulder_skin",
+        "Values": [
+          1.0,
+          0.260702,
+          0.260704,
+          1.0,
+          1.0,
+          1.837501,
+          1.0,
+          1.772671,
+          1.772671
+        ]
+      },
+      {
+        "Name": "Head_skin",
+        "Values": [
+          1.0,
+          1.0,
+          0.513288,
+          1.0,
+          1.57275,
+          1.958177,
+          1.0,
+          0.368054,
+          2.271499
+        ]
+      },
+      {
+        "Name": "Skull2_skin",
+        "Values": [
+          1.0,
+          0.661747,
+          1.000003,
+          1.0,
+          3.456685,
+          2.093771,
+          1.0,
+          0.987689,
+          1.361286
+        ]
+      },
+      {
+        "Name": "Hunch_skin",
+        "Values": [
+          1.0,
+          0.351196,
+          1.000002,
+          1.0,
+          1.816569,
+          1.816569,
+          1.0,
+          1.416721,
+          1.416721
+        ]
+      }
+    ]
+  }
+}

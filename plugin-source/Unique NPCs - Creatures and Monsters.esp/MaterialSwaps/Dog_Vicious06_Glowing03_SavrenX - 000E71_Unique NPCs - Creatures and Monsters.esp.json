@@ -1,0 +1,15 @@
+{
+  "FormKey": "000E71:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Dog_Vicious06_Glowing03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\VDogGlow.BGEM",
+      "ReplacementMaterial": "actors\\ViciousDog\\VDogGlow_SavrenX.BGEM"
+    },
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\ViciousDog\\ViciousDog_glow_SavrenX.BGSM"
+    }
+  ]
+}

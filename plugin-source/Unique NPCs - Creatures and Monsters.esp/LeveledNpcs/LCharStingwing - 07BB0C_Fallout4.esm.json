@@ -1,0 +1,52 @@
+{
+  "FormKey": "07BB0C:Fallout4.esm",
+  "EditorID": "LCharStingwing",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05FBB3:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 18,
+        "Reference": "1423BB:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "1423BC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 42,
+        "Reference": "1423BD:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 54,
+        "Reference": "1423BE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 65,
+        "Reference": "00A295:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

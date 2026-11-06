@@ -1,0 +1,11 @@
+{
+  "FormKey": "012346:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkGlowSwap01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\Nukalurk.BGSM"
+    }
+  ]
+}

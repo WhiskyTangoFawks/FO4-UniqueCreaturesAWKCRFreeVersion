@@ -1,0 +1,21 @@
+{
+  "FormKey": "019105:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_SkinRadChicken03_Jets",
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03FD66:DLCCoast.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "019103:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000"
+}

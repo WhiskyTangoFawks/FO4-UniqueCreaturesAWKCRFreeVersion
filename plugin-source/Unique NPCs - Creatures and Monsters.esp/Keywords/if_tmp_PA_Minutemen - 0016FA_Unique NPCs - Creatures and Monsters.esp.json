@@ -1,0 +1,13 @@
+{
+  "FormKey": "0016FA:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 32768,
+  "EditorID": "if_tmp_PA_Minutemen",
+  "Fallout4MajorRecordFlags": [
+    "VisibleWhenDistant"
+  ],
+  "Color": "#00FFFFFF",
+  "Type": "InstantiationFilter",
+  "MajorFlags": [
+    "0x8000"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "FormKey": "001201:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingwingAA03_Glowing01_GAEL_FX",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "05FBB1:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "ArtObject": "000E1A:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

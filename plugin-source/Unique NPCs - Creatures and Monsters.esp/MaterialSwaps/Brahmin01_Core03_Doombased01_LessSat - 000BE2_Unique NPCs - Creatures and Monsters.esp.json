@@ -1,0 +1,14 @@
+{
+  "FormKey": "000BE2:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Brahmin01_Core03_Doombased01_LessSat",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Brahmin\\Brahmin.BGSM",
+      "ReplacementMaterial": "actors\\Brahmin\\Brahmin_DoomBased01_LessSat.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Brahmin\\BrahminAlpha.BGSM",
+      "ReplacementMaterial": "actors\\Brahmin\\BrahminAlpha_DoomBased01.BGSM"
+    }
+  ]
+}

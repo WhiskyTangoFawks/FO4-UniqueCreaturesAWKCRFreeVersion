@@ -1,0 +1,28 @@
+{
+  "FormKey": "056A22:DLCCoast.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_SkinRedDeathMirelurk01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "023FFC:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "056A21:DLCCoast.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

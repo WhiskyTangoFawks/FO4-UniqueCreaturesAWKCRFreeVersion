@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000BE9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_YaoGuai06_PaintSwap_Dusky02_DoomBased01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Dusky - DoomBased 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Dusky - DoomBased 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018B2:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000D6D:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

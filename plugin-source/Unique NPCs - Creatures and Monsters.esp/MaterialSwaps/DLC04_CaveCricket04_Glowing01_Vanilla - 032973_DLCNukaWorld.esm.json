@@ -1,0 +1,11 @@
+{
+  "FormKey": "032973:DLCNukaWorld.esm",
+  "EditorID": "DLC04_CaveCricket04_Glowing01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "DLC04\\Actors\\CaveCricket\\DLC04_CaveCricket.BGSM",
+      "ReplacementMaterial": "DLC04\\Actors\\CaveCricket\\DLC04_CaveCricketGlowing.bgsm"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000AF1:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_FeralGhoul_PaintSwap08_Charred02_Jester01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Charred - Jester01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Charred - Jester01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018A0:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0008D1:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

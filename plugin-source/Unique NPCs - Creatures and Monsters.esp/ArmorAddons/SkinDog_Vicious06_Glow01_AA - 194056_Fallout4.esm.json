@@ -1,0 +1,29 @@
+{
+  "FormKey": "194056:Fallout4.esm",
+  "EditorID": "SkinDog_Vicious06_Glow01_AA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03578A:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\ViciousDog\\ViciousDogGlow.nif",
+      "Data": "0x040000000C000000000000000600000004000000B1BC93A6646473006EE0271B68D095C5646473006EE0271BB3DD09DC646473006EE0271B501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEADA8E9291646473001CDB88C581A0F8016464730020474569CC6849BC646473006EE0271BE6A11C43646473006EE0271B71D5D693646473001CDB88C5C5A530726267736D170858093A884E0C6267656D352FB97E9D902F226267736D352FB97EF5D45B1F6267736DD550C98A"
+    }
+  },
+  "FootstepSound": "03B2A6:Fallout4.esm",
+  "ArtObject": "000E18:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

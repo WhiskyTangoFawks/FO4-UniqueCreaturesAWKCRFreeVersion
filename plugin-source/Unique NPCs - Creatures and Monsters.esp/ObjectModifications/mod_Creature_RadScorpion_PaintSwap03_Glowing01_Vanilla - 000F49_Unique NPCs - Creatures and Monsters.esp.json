@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F49:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadScorpion_PaintSwap03_Glowing01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radscorpion -  Glowing - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Radscorpion -  Glowing - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00188D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "1BC0E6:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

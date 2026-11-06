@@ -1,0 +1,21 @@
+{
+  "FormKey": "00A098:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Wolf01_Vicious",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D075:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D2AF:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

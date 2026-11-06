@@ -1,0 +1,35 @@
+{
+  "FormKey": "00091F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_RadChicken02_Chicken",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03FD68:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0012A7:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0012A8:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "019105:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

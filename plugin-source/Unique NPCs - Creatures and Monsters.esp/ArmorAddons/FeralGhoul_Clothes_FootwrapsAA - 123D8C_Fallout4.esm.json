@@ -1,0 +1,33 @@
+{
+  "FormKey": "123D8C:Fallout4.esm",
+  "EditorID": "FeralGhoul_Clothes_FootwrapsAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\Footwraps.nif",
+      "Data": "0x040000000400000000000000020000000100000024EBD4306464730020474569FD87D2536464730020474569E36E07B36464730020474569EFBB676C6464730020474569814F327F6267736D7B88DB0C"
+    },
+    "Female": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\Footwraps.nif",
+      "Data": "0x040000000400000000000000020000000100000024EBD4306464730020474569FD87D2536464730020474569E36E07B36464730020474569EFBB676C6464730020474569814F327F6267736D7B88DB0C"
+    }
+  },
+  "FootstepSound": "03E091:Fallout4.esm",
+  "BoneData": {}
+}

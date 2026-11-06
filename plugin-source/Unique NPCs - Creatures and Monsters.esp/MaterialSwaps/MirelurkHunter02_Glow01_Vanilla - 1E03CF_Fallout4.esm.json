@@ -1,0 +1,11 @@
+{
+  "FormKey": "1E03CF:Fallout4.esm",
+  "EditorID": "MirelurkHunter02_Glow01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunter.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkhunter\\MirelurkHunter_glow.BGSM"
+    }
+  ]
+}

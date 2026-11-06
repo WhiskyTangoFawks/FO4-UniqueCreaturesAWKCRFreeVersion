@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "023D46:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_YaoGuai06_PaintSwap_Dusky03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Dusky - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Dusky - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018B2:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000C1F:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001CBF:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_Dog_Vicious05_RabidMongrel",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "000C58:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "023D0E:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00118D:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

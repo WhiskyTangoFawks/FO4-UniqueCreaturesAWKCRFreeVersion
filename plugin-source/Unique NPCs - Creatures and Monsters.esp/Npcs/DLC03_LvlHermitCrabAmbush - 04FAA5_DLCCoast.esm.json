@@ -1,0 +1,202 @@
+{
+  "FormKey": "04FAA5:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_LvlHermitCrabAmbush",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DLC03:DLC03HermitCrabSpawnScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "XMarker",
+            "Object": "00003B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AvailableCondition3",
+            "Object": "000375:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RangedAttack",
+            "Object": "04A675:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC03HermitCrabSpawnSpell",
+            "Object": "04B353:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC03HermitCrabDropSpawn",
+            "Object": "04B356:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC03HermitCrabActiveSpawn",
+            "Object": "04B355:DLCCoast.esm"
+          }
+        ]
+      },
+      {
+        "Name": "MasterAmbushActorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "ambushOnTrigger",
+            "Data": true
+          }
+        ]
+      }
+    ]
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 21
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7599",
+  "Unknown": -3605,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0540A8:DLCCoast.esm",
+  "Voice": "020C30:DLCCoast.esm",
+  "DefaultTemplate": "04B34E:DLCCoast.esm",
+  "LegendaryTemplate": "00A0CE:Unique NPCs - Creatures and Monsters.esp",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "04B34E:DLCCoast.esm",
+    "StatsTemplate": "04B34E:DLCCoast.esm",
+    "FactionsTemplate": "04B34E:DLCCoast.esm",
+    "SpellListTemplate": "04B34E:DLCCoast.esm",
+    "AiPackagesTemplate": "04B34E:DLCCoast.esm",
+    "BaseDataTemplate": "04B34E:DLCCoast.esm",
+    "InventoryTemplate": "04B34E:DLCCoast.esm",
+    "DefPackListTemplate": "04B34E:DLCCoast.esm",
+    "AttackDataTemplate": "04B34E:DLCCoast.esm",
+    "KeywordsTemplate": "04B34E:DLCCoast.esm"
+  },
+  "Race": "0180A8:DLCCoast.esm",
+  "AttackRace": "0180A8:DLCCoast.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 750.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DE:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 150.0
+    }
+  ],
+  "ForcedLocRefType": "040C31:DLCCoast.esm",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "018623:DLCCoast.esm",
+    "05BA48:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "001C31:Unique NPCs - Creatures and Monsters.esp",
+    "002D39:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm",
+    "000A50:Unique NPCs - Creatures and Monsters.esp",
+    "000CC5:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "GearedUpWeapons": 1,
+  "CombatStyle": "04F4AD:DLCCoast.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "05D706:DLCCoast.esm",
+  "DefaultOutfit": "00A051:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#F7EFEE",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A3C9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadAnt04_Black03_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAnt.BGSM",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAntBlack_SavrenX.BGSM"
+    }
+  ]
+}

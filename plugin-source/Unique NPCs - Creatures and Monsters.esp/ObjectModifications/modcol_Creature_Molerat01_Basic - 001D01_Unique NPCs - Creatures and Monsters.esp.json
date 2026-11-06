@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001D01:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_Molerat01_Basic",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "000C46:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000C52:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000C51:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000C4C:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

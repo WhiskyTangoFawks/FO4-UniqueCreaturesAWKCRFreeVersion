@@ -1,0 +1,35 @@
+{
+  "FormKey": "000F00:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_Mirelurk04_NukaGlow",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "012344:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000EF6:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000EFE:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000EFF:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "0011C3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadRabbit01_Core01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\RadRabbit\\eyes.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\RadRabbit\\eyes.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\RadRabbit\\fur.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\RadRabbit\\fur.BGSM"
+    }
+  ]
+}

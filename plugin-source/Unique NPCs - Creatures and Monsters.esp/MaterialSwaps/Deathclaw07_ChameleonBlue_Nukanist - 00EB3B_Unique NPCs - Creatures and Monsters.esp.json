@@ -1,0 +1,18 @@
+{
+  "FormKey": "00EB3B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw07_ChameleonBlue_Nukanist",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\Deathclaw\\DeathclawChameleonMeatballBlue_Nukanist.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\Deathclaw\\DeathclawChameleonBase.BGSM",
+      "ReplacementMaterial": "Actors\\Deathclaw\\DeathclawChameleonBase_Nukanist.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\Deathclaw\\DeathclawChemeleonGreen.BGEM",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawChemeleonBlue_Nukanist.BGEM"
+    }
+  ]
+}

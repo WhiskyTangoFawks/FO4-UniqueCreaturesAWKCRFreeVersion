@@ -1,0 +1,29 @@
+{
+  "FormKey": "0C9AD1:Fallout4.esm",
+  "EditorID": "CatAA01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0C9ACF:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Cat\\CharacterAssets\\Cat.nif",
+      "Data": "0x04000000040000000000000002000000010000006A3CDFFA6464730049706101B350D9996464730049706101ADB90C796464730049706101DA8E9291646473001CDB88C5AED4ECFA6267736DCFACA2BE"
+    },
+    "Female": {
+      "File": "Actors\\Cat\\CharacterAssets\\Cat.nif",
+      "Data": "0x04000000040000000000000002000000010000006A3CDFFA6464730049706101B350D9996464730049706101ADB90C796464730049706101DA8E9291646473001CDB88C5AED4ECFA6267736DCFACA2BE"
+    }
+  },
+  "BoneData": {}
+}

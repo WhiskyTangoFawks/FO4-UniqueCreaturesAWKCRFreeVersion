@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "023D52:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MirelurkHunter_PaintSwap03_Albino03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Hunter - Albino - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Hunter - Albino - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0021F6:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001156:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

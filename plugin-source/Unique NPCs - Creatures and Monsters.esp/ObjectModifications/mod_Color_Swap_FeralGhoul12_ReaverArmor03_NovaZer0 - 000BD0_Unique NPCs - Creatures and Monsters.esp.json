@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "000BD0:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Color_Swap_FeralGhoul12_ReaverArmor03_NovaZer0",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color 12 - Reaver Armor - NovaZer0"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color 12 - Reaver Armor - NovaZer0"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "001838:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000EC6:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

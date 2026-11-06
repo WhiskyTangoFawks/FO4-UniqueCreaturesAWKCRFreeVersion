@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000C40:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Dog_Vicious_PaintSwap07_Glowing02_DoomBased01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vicous Dog - Glowing Mongrel - DoomBased 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Vicous Dog - Glowing Mongrel - DoomBased 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001881:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000DA5:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

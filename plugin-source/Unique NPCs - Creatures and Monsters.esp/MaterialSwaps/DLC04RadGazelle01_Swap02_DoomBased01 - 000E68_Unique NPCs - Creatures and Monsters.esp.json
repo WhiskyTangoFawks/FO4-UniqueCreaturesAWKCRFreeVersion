@@ -1,0 +1,15 @@
+{
+  "FormKey": "000E68:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadGazelle01_Swap02_DoomBased01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGazelle\\RadGazelle_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\albinoeye.BGSM"
+    }
+  ]
+}

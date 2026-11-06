@@ -1,0 +1,30 @@
+{
+  "FormKey": "1FDE68:Fallout4.esm",
+  "EditorID": "LCharMoleratBoss",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1832F6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 7,
+        "Reference": "1832F7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 14,
+        "Reference": "1832F8:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

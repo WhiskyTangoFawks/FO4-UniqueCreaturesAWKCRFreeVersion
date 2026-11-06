@@ -1,0 +1,10 @@
+{
+  "FormKey": "000D40:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Mirelurk00_SoftShellSwap02_DoomBased01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\SoftShell_DoomBased01.BGSM"
+    }
+  ]
+}

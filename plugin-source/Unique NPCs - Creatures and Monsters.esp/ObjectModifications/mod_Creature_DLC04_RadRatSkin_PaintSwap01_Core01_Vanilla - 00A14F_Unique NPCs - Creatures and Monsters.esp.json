@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A14F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC04_RadRatSkin_PaintSwap01_Core01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRat - Core - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRat - Core - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C40:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "ForcedInventory",
+      "Step": 1.0,
+      "Record": "00A191:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 2.0,
+      "Record": "04FC45:DLCNukaWorld.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

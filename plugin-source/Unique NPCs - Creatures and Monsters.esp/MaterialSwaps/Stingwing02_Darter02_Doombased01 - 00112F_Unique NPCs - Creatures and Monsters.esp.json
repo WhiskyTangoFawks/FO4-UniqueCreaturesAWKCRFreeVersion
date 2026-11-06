@@ -1,0 +1,15 @@
+{
+  "FormKey": "00112F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Stingwing02_Darter02_Doombased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\stingwing.bgsm",
+      "ReplacementMaterial": "actors\\stingwing\\StingWing01_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "actors\\stingwing\\StingwingWing01_Doombased01.BGEM"
+    }
+  ]
+}

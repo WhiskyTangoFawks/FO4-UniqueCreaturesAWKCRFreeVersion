@@ -1,0 +1,15 @@
+{
+  "FormKey": "000E65:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04NukalurkQueenGlow02_DoomBased01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\bodyandtail.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukaQueenBody_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\shell.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukaQueenShell_DoomBased01.BGSM"
+    }
+  ]
+}

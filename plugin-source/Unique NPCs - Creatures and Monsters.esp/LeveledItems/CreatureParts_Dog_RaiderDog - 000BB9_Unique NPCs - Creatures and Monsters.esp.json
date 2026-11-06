@@ -1,0 +1,21 @@
+{
+  "FormKey": "000BB9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_Dog_RaiderDog",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0B2BF1:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000805:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

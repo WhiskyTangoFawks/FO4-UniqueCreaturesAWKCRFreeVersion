@@ -1,0 +1,23 @@
+{
+  "FormKey": "000D35:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkKingSwap03_Glowing02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyGlow_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\bodyGlow.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyGlow_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsGlow_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\finsGlow.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsGlow_DoomBased01.BGSM"
+    }
+  ]
+}

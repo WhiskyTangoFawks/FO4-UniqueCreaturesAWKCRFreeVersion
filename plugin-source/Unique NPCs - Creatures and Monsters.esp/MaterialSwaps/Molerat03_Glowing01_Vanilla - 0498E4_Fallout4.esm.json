@@ -1,0 +1,15 @@
+{
+  "FormKey": "0498E4:Fallout4.esm",
+  "EditorID": "Molerat03_Glowing01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\hairs.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\hairsglowing.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "actors\\molerat\\glowingrat.BGSM"
+    }
+  ]
+}

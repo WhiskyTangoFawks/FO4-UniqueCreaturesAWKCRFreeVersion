@@ -1,0 +1,28 @@
+{
+  "FormKey": "0B2BF1:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinDog_Raider01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "187AF9:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0B2BF0:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

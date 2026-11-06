@@ -1,0 +1,23 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00EA34:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_MireLurkKing05_Albino_Secondary",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "Includes": [
+    {
+      "Mod": "000DB3:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

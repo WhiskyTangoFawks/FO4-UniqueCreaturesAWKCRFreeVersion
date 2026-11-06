@@ -1,0 +1,10 @@
+{
+  "FormKey": "000B1D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw02_Alpha_DoomBased01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\Deathclaw\\DeathclawAlpha_DoomBased01.BGSM"
+    }
+  ]
+}

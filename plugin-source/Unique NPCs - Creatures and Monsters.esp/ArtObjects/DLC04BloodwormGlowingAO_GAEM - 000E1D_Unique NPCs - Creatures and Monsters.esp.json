@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E1D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04BloodwormGlowingAO_GAEM",
+  "Model": {
+    "File": "glow\\glowS.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

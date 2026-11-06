@@ -1,0 +1,26 @@
+{
+  "FormKey": "03DDE1:DLCCoast.esm",
+  "EditorID": "DLC03_AARadRabbit01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03DDDE:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC03\\RadRabbit\\CharacterAssets\\radRabbit.nif",
+      "Data": "0x0400000004000000000000000200000002000000D8428384646473003992CEFF012E85E7646473003992CEFF1FC75007646473003992CEFFDA8E9291646473001CDB88C58AEB5E866267736DAB982471312A19A06267736DAB982471"
+    }
+  },
+  "FootstepSound": "05D7E9:DLCCoast.esm",
+  "BoneData": {}
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "00E8E6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadRoach03Swap04_Nukanist",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radroach\\radroach1.bgsm",
+      "ReplacementMaterial": "actors\\Radroach\\Radroach3_Nukanist.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radroach\\RadroachWingAlpha01.BGEM",
+      "ReplacementMaterial": "actors\\radroach\\RadroachWingAlpha03_Nukanist.BGSM"
+    }
+  ]
+}

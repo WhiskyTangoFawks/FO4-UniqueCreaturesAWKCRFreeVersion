@@ -1,0 +1,38 @@
+{
+  "FormKey": "001239:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinBloodbugBaseTeen02_DoomBased01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "Pipboy",
+      "FX"
+    ]
+  },
+  "Race": "02456D:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "001228:Unique NPCs - Creatures and Monsters.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "072D83:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "02B4D6:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

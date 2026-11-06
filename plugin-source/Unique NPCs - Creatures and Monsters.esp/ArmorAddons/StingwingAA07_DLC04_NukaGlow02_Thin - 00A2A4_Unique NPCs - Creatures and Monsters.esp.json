@@ -1,0 +1,29 @@
+{
+  "FormKey": "00A2A4:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingwingAA07_DLC04_NukaGlow02_Thin",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "FX"
+    ]
+  },
+  "Race": "05FBB1:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Stingwing\\CharacterAssets\\StingwingGlow02_Thin.nif",
+      "Data": "0x040000000A000000000000000700000003000000C0F299036464730025DEE54D6A101E046464730025DEE54D199E9F606464730025DEE54D3450ABB06464730038973CEA81A0F8016464730020474569C61DEEFF6464730025DEE54D4F0FBECB646473001CDB88C5A8C96AFC6464730025DEE54D0F2C2A00646473001CDB88C5129863656464730025DEE54DE75F448C6267736D7D43F363BB6857696267736DD550C98A592BDFCE6267656D7D43F363"
+    }
+  },
+  "ArtObject": "00A2A6:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

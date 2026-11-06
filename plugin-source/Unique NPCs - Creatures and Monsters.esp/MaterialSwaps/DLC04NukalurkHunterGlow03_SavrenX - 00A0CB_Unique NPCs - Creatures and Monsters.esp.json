@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A0CB:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04NukalurkHunterGlow03_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunter.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukalurkHunter_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunterEyes.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkHunter\\MirelurkHunterEyes_SavrenX.BGSM"
+    }
+  ]
+}

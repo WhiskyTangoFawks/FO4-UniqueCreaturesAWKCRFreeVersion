@@ -1,0 +1,36 @@
+{
+  "FormKey": "023D76:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadScorpionClass",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadScorpion"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    }
+  ],
+  "Unknown": -262144
+}

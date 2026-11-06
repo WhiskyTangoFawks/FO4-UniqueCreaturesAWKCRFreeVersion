@@ -1,0 +1,30 @@
+{
+  "FormKey": "00AB00:DLCNukaWorld.esm",
+  "EditorID": "DLC04_CaveCricket01_AA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00AAFE:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\CaveCricket\\CharacterAssets\\CaveCricketMesh.nif",
+      "Data": "0x0400000003000000000000000100000001000000C17E8F7F64647300C7C37A221812891C64647300C7C37A2206FB5CFC64647300C7C37A22F635F0496267736D62EE31E4"
+    },
+    "Female": {
+      "File": "Actors\\DLC04\\CaveCricket\\CharacterAssets\\CaveCricketMesh.nif",
+      "Data": "0x0400000003000000000000000100000001000000C17E8F7F64647300C7C37A221812891C64647300C7C37A2206FB5CFC64647300C7C37A22F635F0496267736D62EE31E4"
+    }
+  },
+  "FootstepSound": "03583F:DLCNukaWorld.esm",
+  "BoneData": {}
+}

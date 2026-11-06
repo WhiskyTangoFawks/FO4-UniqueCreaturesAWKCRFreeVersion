@@ -1,0 +1,22 @@
+{
+  "FormKey": "0010BF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadStag06_DLC03GhoulSwap02_SavrenX",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\GhoulDeer\\eyes.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\eyes_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\GhoulDeer\\skin.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\skin_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\skin_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\eyes_SavrenX.BGSM"
+    }
+  ]
+}

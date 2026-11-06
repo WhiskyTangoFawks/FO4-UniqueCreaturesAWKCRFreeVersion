@@ -1,0 +1,35 @@
+{
+  "FormKey": "00125B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_Mirelurk04_SoftShell_Body",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "001250:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "001251:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "001252:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "001253:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

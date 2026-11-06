@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "023CFF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Color_Swap_FeralGhoul12_ReaverArmor02_Jester01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color 12 - Reaver Armor - Jester 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color 12 - Reaver Armor - Jester 01"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "001838:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000963:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

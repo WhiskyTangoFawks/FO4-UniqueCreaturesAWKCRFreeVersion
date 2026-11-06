@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00116B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_CatSkin_PaintSwap12_MountainLion02_Adult_BerndR",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cat - Mountain Lion Adult - BerndR"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Cat - Mountain Lion Adult - BerndR"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000BFA:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

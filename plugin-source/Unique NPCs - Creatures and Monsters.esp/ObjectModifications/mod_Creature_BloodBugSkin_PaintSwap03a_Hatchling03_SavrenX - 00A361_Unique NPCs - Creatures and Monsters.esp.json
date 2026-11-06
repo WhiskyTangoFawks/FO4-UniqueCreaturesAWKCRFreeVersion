@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A361:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BloodBugSkin_PaintSwap03a_Hatchling03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bloodbug - Red Widow Hatchlings - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Bloodbug - Red Widow Hatchlings - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001891:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "ForcedInventory",
+      "Step": 1.0,
+      "Record": "00A3F6:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 2.0,
+      "Record": "00A15E:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "00E8C2:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_LLD_Rabbit_ExtraMeat_Ghoulish",
+  "ChanceNone": 1.0,
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Global": "08E3A7:Fallout4.esm",
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "024075:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

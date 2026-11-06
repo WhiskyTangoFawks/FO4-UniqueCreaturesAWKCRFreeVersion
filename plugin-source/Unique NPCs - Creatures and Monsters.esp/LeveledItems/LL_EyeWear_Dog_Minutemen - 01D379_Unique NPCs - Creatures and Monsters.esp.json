@@ -1,0 +1,28 @@
+{
+  "FormKey": "01D379:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL_EyeWear_Dog_Minutemen",
+  "FormVersion": 124,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01D026:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "ChanceNone": 0.85
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01D037:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "ChanceNone": 0.85
+      }
+    }
+  ]
+}

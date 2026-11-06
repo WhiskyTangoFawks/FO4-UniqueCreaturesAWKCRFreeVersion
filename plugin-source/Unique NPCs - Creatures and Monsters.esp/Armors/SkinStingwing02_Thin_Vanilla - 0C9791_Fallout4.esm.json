@@ -1,0 +1,34 @@
+{
+  "FormKey": "0C9791:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinStingwing02_Thin_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "Shield",
+      "FX"
+    ]
+  },
+  "Race": "05FBB1:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0C978B:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "02B4D6:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

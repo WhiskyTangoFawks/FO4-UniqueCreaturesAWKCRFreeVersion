@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F12:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_WolfSkin_PaintSwap03_Tan02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mutated Wolf - Tan - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Mutated Wolf - Tan - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C32:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A3BF:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

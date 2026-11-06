@@ -1,0 +1,11 @@
+{
+  "FormKey": "14F6D9:Fallout4.esm",
+  "EditorID": "BloodBugswap04a_TeenFurSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugFurAdult.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugFurTeen.BGSM",
+      "ColorRemappingIndex": 0.4
+    }
+  ]
+}

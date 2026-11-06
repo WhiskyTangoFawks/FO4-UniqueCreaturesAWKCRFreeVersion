@@ -1,0 +1,22 @@
+{
+  "FormKey": "00A307:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Angler01_Core02_SavrenX",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Angler.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\Angler_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Barnacles.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\Barnacles_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\DLC03FXAnglerHeadGlow.BGEM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\DLC03FXAnglerHeadGlow_SavrenX.BGEM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\eyes.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\eyes_SavrenX.BGSM"
+    }
+  ]
+}

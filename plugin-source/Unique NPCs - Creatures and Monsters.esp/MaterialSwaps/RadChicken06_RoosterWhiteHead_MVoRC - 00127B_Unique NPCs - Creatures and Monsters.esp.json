@@ -1,0 +1,17 @@
+{
+  "FormKey": "00127B:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "RadChicken06_RoosterWhiteHead_MVoRC",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\RadChicken\\RadChicken.BGSM",
+      "ReplacementMaterial": "MoreVariationsOfRadChickens\\actors\\DLC03\\RadChicken\\RadChickenRoosterWhiteHead.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

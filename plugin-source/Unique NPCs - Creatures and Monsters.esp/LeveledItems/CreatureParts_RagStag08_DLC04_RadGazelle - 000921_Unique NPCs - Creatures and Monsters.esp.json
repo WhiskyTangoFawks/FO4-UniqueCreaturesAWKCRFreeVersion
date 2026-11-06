@@ -1,0 +1,21 @@
+{
+  "FormKey": "000921:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_RagStag08_DLC04_RadGazelle",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00D35A:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00D35A:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

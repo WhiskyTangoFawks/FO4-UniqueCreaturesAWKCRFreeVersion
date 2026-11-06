@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A0CA:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04NukalurkGlowSwap04_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\Nukalurk_SavrenX.BGSM"
+    }
+  ]
+}

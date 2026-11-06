@@ -1,0 +1,33 @@
+{
+  "FormKey": "00EB4C:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04_SkinRadRatTail01_Core02_SavrenX",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "FX"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00C607:DLCNukaWorld.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00A187:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

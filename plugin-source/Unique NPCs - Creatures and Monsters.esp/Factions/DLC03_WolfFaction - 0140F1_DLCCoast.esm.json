@@ -1,0 +1,47 @@
+{
+  "FormKey": "0140F1:DLCCoast.esm",
+  "EditorID": "DLC03_WolfFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Wolf Faction"
+  },
+  "Relations": [
+    {
+      "Target": "01D15B:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "03E0C8:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052407:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052408:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "1E5F60:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0140F1:DLCCoast.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "0567C6:DLCCoast.esm",
+      "Reaction": "Friend"
+    }
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {
+    "EndHour": 24,
+    "BuysStolenItems": true,
+    "BuysNonStolenItems": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "FormKey": "000BB0:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RaiderDogSwap04_Smorris2012v5_ChocolateLab",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\dogmeat\\raiderdog.bgsm",
+      "ReplacementMaterial": "actors\\dogmeat\\RaiderDog_Smorris2012v5.BGSM"
+    }
+  ]
+}

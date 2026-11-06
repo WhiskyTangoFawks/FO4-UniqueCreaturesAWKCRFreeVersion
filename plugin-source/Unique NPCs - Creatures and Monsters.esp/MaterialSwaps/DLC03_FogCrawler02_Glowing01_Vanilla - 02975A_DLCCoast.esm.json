@@ -1,0 +1,11 @@
+{
+  "FormKey": "02975A:DLCCoast.esm",
+  "EditorID": "DLC03_FogCrawler02_Glowing01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOne.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOneGlowing.BGSM"
+    }
+  ]
+}

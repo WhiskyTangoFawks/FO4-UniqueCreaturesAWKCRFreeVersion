@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "0011AE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_RadChickenSkin_PaintSwap00_Core01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadChickenSkin - Core - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadChickenSkin - Core - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C33:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00104C:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

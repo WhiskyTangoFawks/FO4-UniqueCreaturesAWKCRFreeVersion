@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A05E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_HermitCrab05_Albino",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "04885E:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "FormKey": "000BA4:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DogmeatRace_Secondary",
+  "AnimationSound": "247453:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "jumping bite"
+  },
+  "ActorEffect": [
+    "1CCDA3:Fallout4.esm"
+  ],
+  "Skin": "000BA6:Unique NPCs - Creatures and Monsters.esp",
+  "BipedBodyTemplate": {},
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "013798:Fallout4.esm",
+    "021AD0:Fallout4.esm",
+    "160493:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm"
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.03
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "TiltFrontBack",
+    "TiltLeftRight",
+    "Swims",
+    "Walks",
+    "NoCombatInWater",
+    "UsesHeadTrackAnims",
+    "AllowPickpocket",
+    "AlwaysUseProxyController",
+    "NonHostile",
+    "UseIdleChatterDuringCombat",
+    "Ungendered",
+    "0x400000000000",
+    "UseOptimalSpeeds",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 1.0,
+  "DecelerationRate": 3.0,
+  "Size": "Medium",
+  "Unknown": "0x0000000001000000",
+  "AngularAccelerationRate": 0.25,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "SeverableImpactDataSet": "0F457B:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "actors\\Dogmeat\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "actors\\Dogmeat\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "019FE2:Fallout4.esm",
+    "Female": "013ADD:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1139,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_Bite1",
+      "Description": "Bite "
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_Bite2",
+      "Description": "bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_PowerForward1",
+      "Description": "running, jumping bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_PowerStanding1",
+      "Description": "jumping bite"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanMale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "0429BE:Fallout4.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "actors\\Dogmeat\\Dogmeat.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "actors\\Dogmeat\\Dogmeat.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "022954:Fallout4.esm",
+  "MeatCapTextureSet": "064110:Fallout4.esm",
+  "CollarTextureSet": "0B30B2:Fallout4.esm",
+  "SoundOpenCorpse": "0A5013:Fallout4.esm",
+  "SoundCloseCorpse": "0A5014:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": "Head",
+        "Conditions": "00036C:Fallout4.esm"
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": "Hair"
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": "Eyes",
+        "Conditions": "00036D:Fallout4.esm"
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": "L Hand"
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": "R Hand"
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": "[A] Torso"
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": "[A] L Arm"
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": "[A] R Arm"
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": "[A] L Leg"
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": "[A] R Leg"
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": "Headband"
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": "Eyes"
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": "Beard"
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": "Mouth"
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": "Neck"
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": "Unnamed"
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "0C2C2B:Fallout4.esm",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "Aah",
+      "EY": 0.6,
+      "AE": 0.8,
+      "AA": 1.0,
+      "AW": 0.2,
+      "AH": 0.8,
+      "AO": 0.1,
+      "Y": 0.2,
+      "HH": 0.6,
+      "G": 0.4
+    },
+    "BigAah_LipDST": {
+      "Name": "BigAah",
+      "OW": 0.8,
+      "UH": 0.5,
+      "AX": 0.8
+    },
+    "BMP_LipEee": {
+      "Name": "BMP",
+      "M": 1.0,
+      "B": 1.0,
+      "P": 0.9
+    },
+    "ChJSh_LipFV": {
+      "Name": "ChJSh",
+      "SH": 0.8,
+      "ZH": 0.7,
+      "JH": 1.0,
+      "G": 0.3,
+      "CH": 1.0
+    },
+    "DST_LipK": {
+      "Name": "DST",
+      "S": 0.9,
+      "Z": 0.8,
+      "DH": 0.2,
+      "D": 1.0,
+      "T": 0.8
+    },
+    "Eee_LipL": {
+      "Name": "Eee",
+      "IY": 1.0,
+      "IH": 0.2,
+      "EY": 0.3,
+      "AY": 0.2,
+      "OY": 0.3,
+      "Y": 0.4
+    },
+    "Eh_LipR": {
+      "Name": "Eh",
+      "IH": 0.7,
+      "EH": 1.0
+    },
+    "FV_LipTh": {
+      "Name": "FV",
+      "F": 0.8,
+      "V": 1.0
+    },
+    "I": {
+      "Name": "I",
+      "AY": 0.8,
+      "ER": 0.5,
+      "Y": 0.4
+    },
+    "K": {
+      "Name": "K",
+      "K": 1.0
+    },
+    "N": {
+      "Name": "N",
+      "N": 1.0,
+      "NG": 0.9,
+      "L": 0.6
+    },
+    "Oh": {
+      "Name": "Oh",
+      "AW": 0.6,
+      "AH": 0.2,
+      "AO": 0.5,
+      "OY": 0.6,
+      "OW": 0.2,
+      "UH": 0.2
+    },
+    "OohQ": {
+      "Name": "OohQ",
+      "UW": 1.0
+    },
+    "R": {
+      "Name": "R",
+      "ER": 0.3,
+      "R": 1.0
+    },
+    "Th": {
+      "Name": "th",
+      "TH": 1.0,
+      "DH": 0.8,
+      "L": 0.2
+    },
+    "W": {
+      "Name": "W",
+      "AO": 0.2,
+      "W": 1.0
+    }
+  },
+  "ArmorRace": "01D698:Fallout4.esm",
+  "SubgraphTemplateRace": "01D698:Fallout4.esm",
+  "IdleChatterTimeMin": 1.0,
+  "IdleChatterTimeMax": 6.0,
+  "MorphValuesLastIndex": 16384,
+  "BoneData": {}
+}

@@ -1,0 +1,35 @@
+{
+  "FormKey": "01910B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "AAAhhhhRabbitFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Little Hoppers"
+  },
+  "Relations": [
+    {
+      "Target": "01C21C:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "106C2F:Fallout4.esm",
+      "Reaction": "Enemy"
+    },
+    {
+      "Target": "106C30:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "106C31:Fallout4.esm",
+      "Reaction": "Ally"
+    }
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {
+    "EndHour": 24,
+    "BuysStolenItems": true,
+    "BuysNonStolenItems": true
+  }
+}

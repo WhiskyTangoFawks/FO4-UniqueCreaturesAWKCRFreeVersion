@@ -1,0 +1,27 @@
+{
+  "FormKey": "01233D:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkGlowingKingAA01_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0B7F91:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\MirelurkKing\\CharacterAssets\\MirelurkKing.nif",
+      "Data": "0x040000000A0000000000000005000000040000006E30C7D9646473005EA47162B75CC1BA646473005EA47162501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEADA8E9291646473001CDB88C5A9B5145A646473005EA47162530D06E1646473001CDB88C5B8075097646473001CDB88C5C5A530726267736D17085809DF3E396B6267736D7E9AE5308AEB5E866267736D7E9AE530AED4ECFA6267736D7E9AE530"
+    }
+  },
+  "FootstepSound": "0D8E1C:Fallout4.esm",
+  "ArtObject": "000E23:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

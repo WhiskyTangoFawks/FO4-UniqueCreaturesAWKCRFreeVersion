@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000C4D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Molerat_PaintSwap02_Carnivore04_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - Carnivore - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - Carnivore - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000D64:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

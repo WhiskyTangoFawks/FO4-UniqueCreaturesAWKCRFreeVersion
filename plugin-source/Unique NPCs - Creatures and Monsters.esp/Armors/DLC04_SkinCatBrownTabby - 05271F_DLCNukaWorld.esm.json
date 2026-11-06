@@ -1,0 +1,28 @@
+{
+  "FormKey": "05271F:DLCNukaWorld.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04_SkinCatBrownTabby",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0C9ACF:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "05271E:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

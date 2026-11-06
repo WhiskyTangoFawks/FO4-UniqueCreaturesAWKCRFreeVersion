@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00105B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadRoachSkin_PaintSwap04c_GlowingRoach03_savrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Glowing Roach -SavrenX 03"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Glowing Roach -SavrenX 03"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001885:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 1.0,
+      "Record": "001053:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

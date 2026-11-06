@@ -1,0 +1,10 @@
+{
+  "FormKey": "0011CE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw08_Mythic_ma1025_03_Machoke",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawMythic_Machoke_ma1025.BGSM"
+    }
+  ]
+}

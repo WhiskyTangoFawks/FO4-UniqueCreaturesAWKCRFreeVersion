@@ -1,0 +1,32 @@
+{
+  "FormKey": "00098B:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_SkinAngler02_Glowing_GlowingAnimalEmitLight",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00FEEA:DLCCoast.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "000988:Unique NPCs - Creatures and Monsters.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00098E:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

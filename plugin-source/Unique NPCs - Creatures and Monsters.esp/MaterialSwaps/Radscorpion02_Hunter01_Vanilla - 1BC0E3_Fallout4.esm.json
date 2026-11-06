@@ -1,0 +1,11 @@
+{
+  "FormKey": "1BC0E3:Fallout4.esm",
+  "EditorID": "Radscorpion02_Hunter01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "actors\\radscorpion\\RadScorpionHunter1.BGSM"
+    }
+  ]
+}

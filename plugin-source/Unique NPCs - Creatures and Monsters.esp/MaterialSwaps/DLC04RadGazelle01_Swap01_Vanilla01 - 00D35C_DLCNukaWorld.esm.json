@@ -1,0 +1,15 @@
+{
+  "FormKey": "00D35C:DLCNukaWorld.esm",
+  "EditorID": "DLC04RadGazelle01_Swap01_Vanilla01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGazelle\\RadGazelle.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\albinoeye.BGSM"
+    }
+  ]
+}

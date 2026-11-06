@@ -1,0 +1,21 @@
+{
+  "FormKey": "000D99:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_YaoGuai02_Shaggy",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "082904:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "082904:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

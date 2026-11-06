@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000B0C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BloatFlySkin_PaintSwap02_Dark01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "BloatFly - Dark - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "BloatFly - Dark - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00188E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0B03C7:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

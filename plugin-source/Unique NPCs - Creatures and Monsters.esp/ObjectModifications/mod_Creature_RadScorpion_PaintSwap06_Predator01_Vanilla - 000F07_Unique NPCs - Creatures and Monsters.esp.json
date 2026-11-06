@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F07:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadScorpion_PaintSwap06_Predator01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radscorpion -  Predator - Doombased 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Radscorpion -  Predator - Doombased 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00188D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "1BC0E2:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

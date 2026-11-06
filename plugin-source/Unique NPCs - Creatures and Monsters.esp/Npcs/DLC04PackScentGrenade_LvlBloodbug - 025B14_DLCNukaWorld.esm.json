@@ -1,0 +1,227 @@
+{
+  "FormKey": "025B14:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04PackScentGrenade_LvlBloodbug",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "BloodbugScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AmmoBloodBug",
+            "Object": "031FB7:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugSacFilledRed",
+            "Object": "028A63:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AvailableCondition1",
+            "Object": "000373:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugDeathGreenExplosion",
+            "Object": "028A2F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugSacFilledGreen",
+            "Object": "028A62:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugDeathRedExplosion",
+            "Object": "028A2E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ActorTypeIrradiated",
+            "Object": "0294BC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AvailableCondition2",
+            "Object": "000374:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugSacEmpty",
+            "Object": "028A64:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DrinkBloodSpell",
+            "Object": "1504F3:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-34, -29, -57",
+    "Second": "34, 29, 35"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 2
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7615",
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "028670:Fallout4.esm"
+    },
+    {
+      "Faction": "0EDCE2:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "028667:Fallout4.esm",
+  "Voice": "01D967:Fallout4.esm",
+  "DefaultTemplate": "02866D:Fallout4.esm",
+  "LegendaryTemplate": "17E724:Fallout4.esm",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "02866D:Fallout4.esm",
+    "StatsTemplate": "02866D:Fallout4.esm",
+    "FactionsTemplate": "02866D:Fallout4.esm",
+    "SpellListTemplate": "02866D:Fallout4.esm",
+    "AiDataTemplate": "02866D:Fallout4.esm",
+    "AiPackagesTemplate": "02866D:Fallout4.esm",
+    "BaseDataTemplate": "02866D:Fallout4.esm",
+    "InventoryTemplate": "02866D:Fallout4.esm",
+    "DefPackListTemplate": "02866D:Fallout4.esm",
+    "AttackDataTemplate": "02866D:Fallout4.esm",
+    "KeywordsTemplate": "02866D:Fallout4.esm"
+  },
+  "Race": "02456D:Fallout4.esm",
+  "Skin": "02456E:Fallout4.esm",
+  "AttackRace": "02456D:Fallout4.esm",
+  "CombatOverridePackageList": "032A1E:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "032997:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 20.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 5.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "031FB7:Fallout4.esm",
+        "Count": 4
+      }
+    },
+    {
+      "Item": {
+        "Item": "031FB8:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "1504F4:Fallout4.esm",
+    "0F23C5:Fallout4.esm",
+    "001891:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "02866F:Fallout4.esm",
+  "CalculatedHealth": 50,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0289A8:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.15,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0308E3:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

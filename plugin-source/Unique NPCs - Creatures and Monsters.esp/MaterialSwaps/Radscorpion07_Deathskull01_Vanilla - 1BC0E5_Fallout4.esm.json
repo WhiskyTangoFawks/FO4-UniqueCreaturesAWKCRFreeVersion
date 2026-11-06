@@ -1,0 +1,11 @@
+{
+  "FormKey": "1BC0E5:Fallout4.esm",
+  "EditorID": "Radscorpion07_Deathskull01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "actors\\radscorpion\\RadScorpionDeathskull1.BGSM"
+    }
+  ]
+}

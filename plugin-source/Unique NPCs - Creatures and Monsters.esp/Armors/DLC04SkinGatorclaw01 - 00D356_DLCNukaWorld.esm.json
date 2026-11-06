@@ -1,0 +1,28 @@
+{
+  "FormKey": "00D356:DLCNukaWorld.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04SkinGatorclaw01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03637A:DLCNukaWorld.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00D355:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

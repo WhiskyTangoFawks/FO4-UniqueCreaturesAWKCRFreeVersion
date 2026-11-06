@@ -1,0 +1,10 @@
+{
+  "FormKey": "1955B2:Fallout4.esm",
+  "EditorID": "Deathclaw03_Glowing",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawGlowing.BGSM"
+    }
+  ]
+}

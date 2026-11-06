@@ -1,0 +1,21 @@
+{
+  "FormKey": "00A161:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodBugswap04a_SwapTeen03_SavrenX",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugFurAdult.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugFurTeen_SavrenX.BGSM",
+      "ColorRemappingIndex": 0.4
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugRemap.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugRemap_SavrenX.BGSM",
+      "ColorRemappingIndex": 0.495
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugWing_SavrenX.BGEM",
+      "ColorRemappingIndex": 0.495
+    }
+  ]
+}

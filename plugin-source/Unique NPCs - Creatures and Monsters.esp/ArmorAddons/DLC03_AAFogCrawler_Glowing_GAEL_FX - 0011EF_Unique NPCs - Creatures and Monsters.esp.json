@@ -1,0 +1,29 @@
+{
+  "FormKey": "0011EF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_AAFogCrawler_Glowing_GAEL_FX",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "014174:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "04871E:DLCCoast.esm",
+  "ArtObject": "000E25:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

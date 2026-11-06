@@ -1,0 +1,21 @@
+{
+  "FormKey": "0D15ED:Fallout4.esm",
+  "EditorID": "BloodBugswap04a_SwapTeen01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugFurAdult.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugFurTeen.BGSM",
+      "ColorRemappingIndex": 0.4
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugRemap.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugRemap.BGSM",
+      "ColorRemappingIndex": 0.495
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ReplacementMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ColorRemappingIndex": 0.495
+    }
+  ]
+}

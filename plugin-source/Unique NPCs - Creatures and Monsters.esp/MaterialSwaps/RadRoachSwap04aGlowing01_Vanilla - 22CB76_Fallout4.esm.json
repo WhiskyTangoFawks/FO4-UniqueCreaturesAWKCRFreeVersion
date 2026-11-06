@@ -1,0 +1,15 @@
+{
+  "FormKey": "22CB76:Fallout4.esm",
+  "EditorID": "RadRoachSwap04aGlowing01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radroach\\radroach1.bgsm",
+      "ReplacementMaterial": "actors\\Radroach\\Radroach_Glow.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Radroach\\Radroach1Wings.BGSM",
+      "ReplacementMaterial": "actors\\radroach\\Radroach_Glow_Wings.BGSM"
+    }
+  ]
+}

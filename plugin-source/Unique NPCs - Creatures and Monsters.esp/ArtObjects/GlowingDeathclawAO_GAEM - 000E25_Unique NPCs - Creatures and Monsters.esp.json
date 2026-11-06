@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E25:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GlowingDeathclawAO_GAEM",
+  "Model": {
+    "File": "glow\\glowL.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

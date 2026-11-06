@@ -1,0 +1,11 @@
+{
+  "FormKey": "00D358:DLCNukaWorld.esm",
+  "EditorID": "DLC04Gatorclaw01_Core01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\Gatorclaw\\GatorClaw.BGSM"
+    }
+  ]
+}

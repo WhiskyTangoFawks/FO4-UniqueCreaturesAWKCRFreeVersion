@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A33C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_HermitCrab00_VaultTechVanBody02_Blue02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "VaultTech Van - Blue - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "VaultTech Van - Blue - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "002D39:Unique NPCs - Creatures and Monsters.esp",
+    "001C31:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001027:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

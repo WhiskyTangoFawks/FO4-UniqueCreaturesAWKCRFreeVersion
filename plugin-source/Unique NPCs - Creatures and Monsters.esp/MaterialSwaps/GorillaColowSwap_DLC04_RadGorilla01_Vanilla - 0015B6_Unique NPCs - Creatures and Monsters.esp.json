@@ -1,0 +1,30 @@
+{
+  "FormKey": "0015B6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GorillaColowSwap_DLC04_RadGorilla01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadGorilla\\RadGorilla.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGorilla\\RadGorilla.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadGorilla\\RadGorillaAlpha.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGorilla\\RadGorillaAlpha.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadGorilla\\RadGorillaeyes.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGorilla\\RadGorillaeyes.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Gorilla\\body.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGorilla\\RadGorilla.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Gorilla\\bodyhair.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGorilla\\RadGorillaAlpha.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Gorilla\\eyes.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGorilla\\RadGorillaeyes.BGSM"
+    }
+  ]
+}

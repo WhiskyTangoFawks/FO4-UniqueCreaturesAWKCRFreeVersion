@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A04B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC04_BloodWormSkin_PaintSwap05_Core01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bloodworm - Core - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Bloodworm - Core - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018B5:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A1A9:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

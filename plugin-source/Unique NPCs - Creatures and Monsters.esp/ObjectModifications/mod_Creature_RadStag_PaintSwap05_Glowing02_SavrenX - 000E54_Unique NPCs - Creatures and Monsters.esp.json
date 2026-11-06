@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000E54:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadStag_PaintSwap05_Glowing02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - Glowing - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - Glowing - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018AB:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0010BE:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

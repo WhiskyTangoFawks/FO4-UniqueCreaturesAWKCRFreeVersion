@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A1FC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04Gatorclaw03_Glowing01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\Gatorclaw\\GatorClawGlowing.BGSM"
+    }
+  ]
+}

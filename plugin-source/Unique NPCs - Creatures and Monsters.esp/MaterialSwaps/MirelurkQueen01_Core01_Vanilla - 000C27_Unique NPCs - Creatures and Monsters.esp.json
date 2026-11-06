@@ -1,0 +1,15 @@
+{
+  "FormKey": "000C27:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkQueen01_Core01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\bodyandtail.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkQueen\\bodyandtail.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\shell.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkQueen\\shell.BGSM"
+    }
+  ]
+}

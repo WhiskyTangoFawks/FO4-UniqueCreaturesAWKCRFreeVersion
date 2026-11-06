@@ -1,0 +1,32 @@
+{
+  "FormKey": "00A02F:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinDog_Vicious07_Cerberus_4_Leg_Glowing",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03578A:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00A035:Unique NPCs - Creatures and Monsters.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "001200:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

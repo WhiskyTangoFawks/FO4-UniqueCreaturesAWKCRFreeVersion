@@ -1,0 +1,19 @@
+{
+  "FormKey": "000E64:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04NukalurkDeepKingGlowSwap02_DoomBased01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyDeep_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\eyes.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\eyesDeep_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukalurkKing_DoomBased01.BGSM"
+    }
+  ]
+}

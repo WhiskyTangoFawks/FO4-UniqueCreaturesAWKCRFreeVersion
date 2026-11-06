@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000CED:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_FeralGhoul_PaintSwap10_DLC04_Clown02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color DLC04 Clown 02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Feral Ghoul Color DLC04 Clown 02"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018A0:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "019E76:DLCNukaWorld.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

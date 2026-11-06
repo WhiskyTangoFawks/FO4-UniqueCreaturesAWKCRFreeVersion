@@ -1,0 +1,28 @@
+{
+  "FormKey": "012344:DLCNukaWorld.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04SkinNukalurkGlowing01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "023FFC:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "01233B:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

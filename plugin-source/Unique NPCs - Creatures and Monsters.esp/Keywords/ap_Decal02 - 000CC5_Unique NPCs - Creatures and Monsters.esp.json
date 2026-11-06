@@ -1,0 +1,10 @@
+{
+  "FormKey": "000CC5:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "ap_Decal02",
+  "Color": "#00FFFF00",
+  "Type": "AttachPoint",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Decal Swap | Icon / Small Decals (Rectange)"
+  }
+}

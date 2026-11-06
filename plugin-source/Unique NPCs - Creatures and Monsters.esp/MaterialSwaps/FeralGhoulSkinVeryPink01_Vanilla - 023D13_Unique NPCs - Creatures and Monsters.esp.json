@@ -1,0 +1,15 @@
+{
+  "FormKey": "023D13:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulSkinVeryPink01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulbody1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulBodyVeryPink1.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulhead1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulHeadVeryPink1.BGSM"
+    }
+  ]
+}

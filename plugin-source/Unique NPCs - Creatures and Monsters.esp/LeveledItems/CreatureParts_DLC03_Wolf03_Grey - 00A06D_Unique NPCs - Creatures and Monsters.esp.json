@@ -1,0 +1,21 @@
+{
+  "FormKey": "00A06D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Wolf03_Grey",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D075:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03D2AF:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

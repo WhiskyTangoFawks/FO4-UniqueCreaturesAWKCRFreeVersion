@@ -1,0 +1,33 @@
+{
+  "FormKey": "01233F:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkSpawnAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "04716C:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\RadRoach\\CharacterAssets\\Mirelurkspawn.nif",
+      "Data": "0x0400000004000000000000000200000001000000540EE6DD646473006FAB47288D62E0BE646473006FAB4728938B355E646473006FAB4728CC82D579646473001CDB88C5FA382C566267736D991F7B13"
+    },
+    "Female": {
+      "File": "Actors\\RadRoach\\CharacterAssets\\Mirelurkspawn.nif",
+      "Data": "0x0400000004000000000000000200000001000000540EE6DD646473006FAB47288D62E0BE646473006FAB4728938B355E646473006FAB4728CC82D579646473001CDB88C5FA382C566267736D991F7B13"
+    }
+  },
+  "FootstepSound": "1AADFC:Fallout4.esm",
+  "ArtObject": "000E20:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

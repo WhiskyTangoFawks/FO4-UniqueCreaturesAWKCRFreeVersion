@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001171:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_AnglerSkin_PaintSwap03_Albino01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Angler - Albino - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Angler - Albino - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C2E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0540C9:DLCCoast.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

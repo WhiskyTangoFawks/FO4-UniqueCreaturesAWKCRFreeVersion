@@ -1,0 +1,34 @@
+{
+  "FormKey": "1846DA:Fallout4.esm",
+  "EditorID": "LCharMoleratLegendary",
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01D966:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 7,
+        "Reference": "1846D7:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 14,
+        "Reference": "1846D8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 21,
+        "Reference": "1846D9:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

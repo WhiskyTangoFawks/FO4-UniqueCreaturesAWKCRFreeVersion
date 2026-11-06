@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A0C9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadRat06_MoleRat04_Glowing01_Thirdstorm",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat_glowingMoleRat.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat_glowingMoleRat.BGSM"
+    }
+  ]
+}

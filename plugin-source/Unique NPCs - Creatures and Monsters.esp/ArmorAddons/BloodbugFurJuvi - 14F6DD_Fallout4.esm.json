@@ -1,0 +1,27 @@
+{
+  "FormKey": "14F6DD:Fallout4.esm",
+  "EditorID": "BloodbugFurJuvi",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "02456D:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Mosquito\\CharacterAssets\\BloodBugFur.nif",
+      "Data": "0x0400000005000000000000000300000002000000DCDF37536464730060FA697F05B331306464730060FA697F1B5AE4D06464730060FA697F26583FAD6464730060FA697FCC82D579646473001CDB88C5F9E4E1116267736D47A6C56DBB6857696267736DD550C98A"
+    }
+  },
+  "BoneData": {}
+}

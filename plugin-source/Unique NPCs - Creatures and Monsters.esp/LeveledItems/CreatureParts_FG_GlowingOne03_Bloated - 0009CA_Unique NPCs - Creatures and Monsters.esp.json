@@ -1,0 +1,21 @@
+{
+  "FormKey": "0009CA:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_FG_GlowingOne03_Bloated",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0A96BC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0008AE:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "FormKey": "00098E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_AAAnglerGLowing_GAEL",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "00FEEA:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "FootstepSound": "056FDB:DLCCoast.esm",
+  "ArtObject": "000E25:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

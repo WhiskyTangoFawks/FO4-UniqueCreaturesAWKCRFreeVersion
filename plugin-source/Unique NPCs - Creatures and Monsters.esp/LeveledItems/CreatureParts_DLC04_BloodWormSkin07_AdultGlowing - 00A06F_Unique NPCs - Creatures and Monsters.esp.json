@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A06F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_BloodWormSkin07_AdultGlowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03B55C:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

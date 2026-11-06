@@ -1,0 +1,11 @@
+{
+  "FormKey": "029758:DLCCoast.esm",
+  "EditorID": "DLC03_FogCrawler05_Skulking01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOne.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOneVariant.BGSM"
+    }
+  ]
+}

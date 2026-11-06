@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A3D4:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkQueen01_Core03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\bodyandtail.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkQueen\\bodyandtail_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkqueen\\shell_SavrenX.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000DC6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MirelurkQueen_PaintSwap03_DLC04_NukaGlow01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Queen - DLC04 NukaGlow - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Queen - DLC04 NukaGlow - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001886:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "012347:DLCNukaWorld.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

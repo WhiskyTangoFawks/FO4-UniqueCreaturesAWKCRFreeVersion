@@ -1,0 +1,33 @@
+{
+  "FormKey": "001213:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadRoachGlowingAA_GAEL",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "04716C:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "05258A:Fallout4.esm",
+  "ArtObject": "000E15:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

@@ -1,0 +1,28 @@
+{
+  "FormKey": "00D349:DLCNukaWorld.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinBrahmiluff01_DLC04",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead"
+    ]
+  },
+  "Race": "023435:DLCNukaWorld.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00D348:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

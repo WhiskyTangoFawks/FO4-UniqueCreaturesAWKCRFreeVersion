@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000EA9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MirelurkHunter_PaintSwap02_Glowing01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Hunter - Glowing - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Hunter - Glowing - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0021F6:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "1E03CF:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

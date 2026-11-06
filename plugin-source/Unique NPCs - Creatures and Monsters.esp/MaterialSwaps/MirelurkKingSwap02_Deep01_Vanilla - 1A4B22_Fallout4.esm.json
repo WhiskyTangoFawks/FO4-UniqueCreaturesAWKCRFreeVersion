@@ -1,0 +1,19 @@
+{
+  "FormKey": "1A4B22:Fallout4.esm",
+  "EditorID": "MirelurkKingSwap02_Deep01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyDeep.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\eyes.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\eyesDeep.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsDeep.BGSM"
+    }
+  ]
+}

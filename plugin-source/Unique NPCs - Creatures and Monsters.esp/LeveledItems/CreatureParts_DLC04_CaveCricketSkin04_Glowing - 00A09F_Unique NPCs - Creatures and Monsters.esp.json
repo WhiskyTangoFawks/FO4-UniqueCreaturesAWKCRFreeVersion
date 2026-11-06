@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A09F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_CaveCricketSkin04_Glowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03B510:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

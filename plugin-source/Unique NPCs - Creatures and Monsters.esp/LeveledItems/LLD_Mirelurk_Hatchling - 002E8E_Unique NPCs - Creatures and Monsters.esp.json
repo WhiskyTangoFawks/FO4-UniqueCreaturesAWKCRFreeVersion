@@ -1,0 +1,9 @@
+{
+  "FormKey": "002E8E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LLD_Mirelurk_Hatchling",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ]
+}

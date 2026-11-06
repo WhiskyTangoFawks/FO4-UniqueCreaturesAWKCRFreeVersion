@@ -1,0 +1,11 @@
+{
+  "FormKey": "138798:Fallout4.esm",
+  "EditorID": "Mirelurk02_RazorClawSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\razorclaw.bgsm"
+    }
+  ]
+}

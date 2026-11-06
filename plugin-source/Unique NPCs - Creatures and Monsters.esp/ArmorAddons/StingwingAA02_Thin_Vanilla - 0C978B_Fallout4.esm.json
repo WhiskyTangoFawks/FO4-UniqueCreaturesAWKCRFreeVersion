@@ -1,0 +1,28 @@
+{
+  "FormKey": "0C978B:Fallout4.esm",
+  "EditorID": "StingwingAA02_Thin_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "FX"
+    ]
+  },
+  "Race": "05FBB1:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Stingwing\\CharacterAssets\\StingwingThin.nif",
+      "Data": "0x040000000B000000000000000600000003000000501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEAC0F299036464730025DEE54D199E9F606464730025DEE54D3450ABB06464730038973CEA07774A806464730025DEE54D71D5D693646473001CDB88C50F2C2A00646473001CDB88C593C93B6A6464730038973CEADA8E9291646473001CDB88C56376B07F6267736D7D43F3634254D6C46267656D7D43F36338C76B796267736D17085809"
+    }
+  },
+  "BoneData": {}
+}

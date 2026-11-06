@@ -1,0 +1,10 @@
+{
+  "FormKey": "000E6E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Dog_Vicious04_Albino03_SavrenX",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\viciousdog\\AlbinoDog_SavrenX.BGSM"
+    }
+  ]
+}

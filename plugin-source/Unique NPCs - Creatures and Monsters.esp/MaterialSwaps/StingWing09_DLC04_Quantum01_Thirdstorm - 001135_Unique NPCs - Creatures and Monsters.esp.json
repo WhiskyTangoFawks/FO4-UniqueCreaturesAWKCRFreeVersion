@@ -1,0 +1,15 @@
+{
+  "FormKey": "001135:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingWing09_DLC04_Quantum01_Thirdstorm",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\stingwing.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\StingWing\\StingWing09_GlowingQuantum.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "Actors\\DLC04\\StingWing\\StingwingWing09_GlowingQuantum01.BGEM"
+    }
+  ]
+}

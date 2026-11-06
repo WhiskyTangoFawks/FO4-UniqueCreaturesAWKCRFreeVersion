@@ -1,0 +1,30 @@
+{
+  "FormKey": "03B8A1:DLCNukaWorld.esm",
+  "EditorID": "DLC04_RadRatSkinSoresGlowingAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\RadRat\\RadSkinSores.nif",
+      "Data": "0x040000000400000000000000010000000200000005354DD1646473003BC00BB818CBE655646473003BC00BB8DC594BB2646473003BC00BB8A29AEFCC646473003BC00BB8D7C23C8E6267736DAFBE5372BB6857696267736DD550C98A",
+      "MaterialSwap": "03B8A0:DLCNukaWorld.esm"
+    }
+  },
+  "FootstepSound": "040D3A:DLCNukaWorld.esm",
+  "ArtObject": "22CB63:Fallout4.esm",
+  "BoneData": {}
+}

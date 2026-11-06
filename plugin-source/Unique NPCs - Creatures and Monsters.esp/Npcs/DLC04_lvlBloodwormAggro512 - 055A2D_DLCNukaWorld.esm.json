@@ -1,0 +1,269 @@
+{
+  "FormKey": "055A2D:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_lvlBloodwormAggro512",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 1
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "8111",
+  "Unknown": 14587,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "031B22:Fallout4.esm"
+    },
+    {
+      "Faction": "0431AF:DLCNukaWorld.esm"
+    }
+  ],
+  "DeathItem": "0138BE:DLCNukaWorld.esm",
+  "Voice": "01D968:Fallout4.esm",
+  "DefaultTemplate": "0138BB:DLCNukaWorld.esm",
+  "LegendaryTemplate": "038941:DLCNukaWorld.esm",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "0138BB:DLCNukaWorld.esm",
+    "StatsTemplate": "0138BB:DLCNukaWorld.esm",
+    "FactionsTemplate": "0138BB:DLCNukaWorld.esm",
+    "SpellListTemplate": "0138BB:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "0138BB:DLCNukaWorld.esm",
+    "BaseDataTemplate": "0138BB:DLCNukaWorld.esm",
+    "InventoryTemplate": "0138BB:DLCNukaWorld.esm",
+    "ScriptTemplate": "0138BB:DLCNukaWorld.esm",
+    "DefPackListTemplate": "0138BB:DLCNukaWorld.esm",
+    "AttackDataTemplate": "0138BB:DLCNukaWorld.esm",
+    "KeywordsTemplate": "0138BB:DLCNukaWorld.esm"
+  },
+  "Race": "00A1A6:DLCNukaWorld.esm",
+  "Skin": "013834:DLCNukaWorld.esm",
+  "AttackRace": "01D810:Fallout4.esm",
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "OverrideData"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_1",
+      "Description": "Jump Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "OverrideData"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_10",
+      "Description": "Running forward jump attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "Flags": [
+          "PowerAttack",
+          "OverrideData"
+        ],
+        "AttackAngle": 30.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_2",
+      "Description": "Jump Attack Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "Flags": [
+          "PowerAttack",
+          "OverrideData"
+        ],
+        "AttackAngle": -30.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_3",
+      "Description": "Jump Attack Right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "OverrideData"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4",
+      "Description": "Walking Bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "OverrideData"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5",
+      "Description": "Running Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack",
+          "OverrideData"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6",
+      "Description": "Attack 90 Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "OverrideData"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8",
+      "Description": "standing in place ankle bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "OverrideData"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_9",
+      "Description": "jump up and forward attack"
+    }
+  ],
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 15.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 5.0
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusAttack": 512,
+  "Keywords": [
+    "0018B5:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96E:Fallout4.esm",
+  "CalculatedHealth": 15,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0138B3:DLCNukaWorld.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.2,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "02AEF9:DLCNukaWorld.esm",
+  "DefaultOutfit": "00A083:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

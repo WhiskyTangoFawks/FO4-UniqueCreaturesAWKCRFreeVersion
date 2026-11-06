@@ -1,0 +1,11 @@
+{
+  "FormKey": "05271D:DLCNukaWorld.esm",
+  "EditorID": "Cat00_DLC04_BrownTabby",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Cat\\body.BGSM",
+      "ReplacementMaterial": "DLC04\\Actors\\Cat\\DLC04CatBody_TabbyBrown01.bgsm"
+    }
+  ]
+}

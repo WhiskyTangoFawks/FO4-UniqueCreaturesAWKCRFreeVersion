@@ -1,0 +1,10 @@
+{
+  "FormKey": "00EB35:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw03_Glowing_Nukanist",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\Deathclaw\\DeathclawGlowing_Nukanist.BGSM"
+    }
+  ]
+}

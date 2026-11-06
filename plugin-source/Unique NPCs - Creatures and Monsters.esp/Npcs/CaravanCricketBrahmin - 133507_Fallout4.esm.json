@@ -1,0 +1,157 @@
+{
+  "FormKey": "133507:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "CaravanCricketBrahmin",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-50, -105, 0",
+    "Second": "50, 105, 105"
+  },
+  "Flags": [
+    "AutoCalcStats",
+    "Unique",
+    "Protected"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 3
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "19",
+  "Unknown": -9206,
+  "Factions": [
+    {
+      "Faction": "0330BB:Fallout4.esm"
+    },
+    {
+      "Faction": "106C31:Fallout4.esm"
+    },
+    {
+      "Faction": "114A64:Fallout4.esm"
+    },
+    {
+      "Faction": "130B7B:Fallout4.esm"
+    },
+    {
+      "Faction": "1679CA:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "08E3AB:Fallout4.esm",
+  "Voice": "06D6D2:Fallout4.esm",
+  "DefaultTemplate": "14055E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "14055E:Fallout4.esm",
+    "StatsTemplate": "14055E:Fallout4.esm",
+    "AiDataTemplate": "14055E:Fallout4.esm"
+  },
+  "Race": "02047E:Fallout4.esm",
+  "Skin": "1852A7:Fallout4.esm",
+  "AttackRace": "02047E:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 170.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "11002A:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
+        "Item": "2049C3:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "2049C6:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
+        "Item": "2049C7:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "001C1B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "14055F:Fallout4.esm",
+    "140560:Fallout4.esm",
+    "14AE3E:Fallout4.esm",
+    "24A0FA:Fallout4.esm",
+    "000A50:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Class": "1CD0A9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Spot"
+  },
+  "CalculatedHealth": 230,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "102B5D:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0995A6:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "CrimeFaction": "1679CA:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "FormKey": "000EB6:DLCworkshop01.esm",
+  "EditorID": "DLC02LCharYaoGuai",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0295A0:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 26,
+        "Reference": "0A0F33:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 36,
+        "Reference": "1437F2:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 46,
+        "Reference": "000EB5:DLCworkshop01.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 46,
+        "Reference": "02175D:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 56,
+        "Reference": "1437F4:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 66,
+        "Reference": "1437F5:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 66,
+        "Reference": "02175C:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 76,
+        "Reference": "1437F6:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

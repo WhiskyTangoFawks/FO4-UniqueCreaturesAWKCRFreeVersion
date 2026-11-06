@@ -1,0 +1,14 @@
+{
+  "FormKey": "000830:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloatflySwap01_Core02_Jesters01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatfly.bgsm",
+      "ReplacementMaterial": "actors\\bloatfly\\Bloatfly_Jester01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatflywing.bgem",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatFlyWing_Jester01.BGEM"
+    }
+  ]
+}

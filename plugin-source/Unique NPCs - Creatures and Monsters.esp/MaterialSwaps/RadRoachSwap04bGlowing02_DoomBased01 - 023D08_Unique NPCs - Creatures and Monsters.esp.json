@@ -1,0 +1,15 @@
+{
+  "FormKey": "023D08:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadRoachSwap04bGlowing02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radroach\\radroach1.bgsm",
+      "ReplacementMaterial": "actors\\Radroach\\Radroach2_Glow_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Radroach\\Radroach1Wings.BGSM",
+      "ReplacementMaterial": "actors\\radroach\\Radroach2_Glow_Wings_DoomBased01.BGSM"
+    }
+  ]
+}

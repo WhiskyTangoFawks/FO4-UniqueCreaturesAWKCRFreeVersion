@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A1A3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC04_CaveCricketSkin03_Poison02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cave Cricket - Poison - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Cave Cricket - Poison - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C2B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000E75:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

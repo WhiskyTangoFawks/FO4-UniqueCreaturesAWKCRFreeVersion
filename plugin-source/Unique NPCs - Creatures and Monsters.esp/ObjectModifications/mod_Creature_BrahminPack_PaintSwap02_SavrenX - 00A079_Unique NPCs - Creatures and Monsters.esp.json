@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A079:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BrahminPack_PaintSwap02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin Pack - Core - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin Pack - Core - SavrenX"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "001C1B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0011BC:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

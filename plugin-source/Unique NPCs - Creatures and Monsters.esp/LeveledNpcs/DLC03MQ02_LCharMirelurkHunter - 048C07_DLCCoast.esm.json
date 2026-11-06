@@ -1,0 +1,31 @@
+{
+  "FormKey": "048C07:DLCCoast.esm",
+  "EditorID": "DLC03MQ02_LCharMirelurkHunter",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 12,
+        "Reference": "064C5E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 36,
+        "Reference": "142381:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 46,
+        "Reference": "142384:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

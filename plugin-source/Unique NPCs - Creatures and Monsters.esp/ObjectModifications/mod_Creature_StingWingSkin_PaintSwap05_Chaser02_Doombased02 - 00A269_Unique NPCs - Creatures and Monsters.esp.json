@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A269:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_StingWingSkin_PaintSwap05_Chaser02_Doombased02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Chaser - DoomBased 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Chaser - DoomBased 01"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001132:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "FormKey": "029464:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinBloatfly_Base01_Standard",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "LeftHand",
+      "LeftArmUnderArmor",
+      "Shield",
+      "FX"
+    ]
+  },
+  "Race": "029463:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "029477:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "02B4D6:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

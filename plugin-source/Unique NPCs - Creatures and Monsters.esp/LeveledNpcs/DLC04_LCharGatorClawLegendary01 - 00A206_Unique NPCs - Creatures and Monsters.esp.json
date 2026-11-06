@@ -1,0 +1,23 @@
+{
+  "FormKey": "00A206:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04_LCharGatorClawLegendary01",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00A202:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00A204:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

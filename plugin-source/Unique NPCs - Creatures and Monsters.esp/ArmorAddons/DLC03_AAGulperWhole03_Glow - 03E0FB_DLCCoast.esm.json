@@ -1,0 +1,32 @@
+{
+  "FormKey": "03E0FB:DLCCoast.esm",
+  "EditorID": "DLC03_AAGulperWhole03_Glow",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0247C1:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC03\\Gulper\\CharacterAssets\\GulperGlowFX.nif",
+      "Data": "0x040000000B000000000000000600000004000000FA056E1E64647300EA66C7242369687D64647300EA66C724501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEADA8E9291646473001CDB88C587D1B40464647300EA66C7240F2C2A00646473001CDB88C53D80BD9D64647300EA66C724CBDFED52646473001CDB88C5C5A530726267736D1708580903BF30F26267656DCA5853768900E5476267736DCA585376BB6857696267736DD550C98A"
+    }
+  },
+  "AdditionalRaces": [
+    "04E28E:DLCCoast.esm"
+  ],
+  "FootstepSound": "04F57F:DLCCoast.esm",
+  "ArtObject": "071432:Fallout4.esm",
+  "BoneData": {}
+}

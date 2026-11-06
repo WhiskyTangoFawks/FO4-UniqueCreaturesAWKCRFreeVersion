@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A0C5:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Hermitcrab00_Hatchling02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\spawn.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\HermitSpawn_SavrenX.BGSM"
+    }
+  ]
+}

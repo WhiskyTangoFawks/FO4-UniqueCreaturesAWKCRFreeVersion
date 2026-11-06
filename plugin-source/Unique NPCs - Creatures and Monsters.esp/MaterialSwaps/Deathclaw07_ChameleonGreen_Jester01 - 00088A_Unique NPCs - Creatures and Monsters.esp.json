@@ -1,0 +1,18 @@
+{
+  "FormKey": "00088A:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw07_ChameleonGreen_Jester01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\Deathclaw\\DeathclawChameleonMeatball_Jester01.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\Deathclaw\\DeathclawChameleonBase.BGSM",
+      "ReplacementMaterial": "Actors\\Deathclaw\\DeathclawChameleonBase_Jester01.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\Deathclaw\\DeathclawChemeleonGreen.BGEM",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawChemeleonGreen_Jester01.BGEM"
+    }
+  ]
+}

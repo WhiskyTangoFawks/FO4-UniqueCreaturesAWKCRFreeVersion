@@ -1,0 +1,11 @@
+{
+  "FormKey": "001124:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Radscorpion06_Predator03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "actors\\RadScorpion\\RadScorpionPredator1_SavrenX.BGSM"
+    }
+  ]
+}

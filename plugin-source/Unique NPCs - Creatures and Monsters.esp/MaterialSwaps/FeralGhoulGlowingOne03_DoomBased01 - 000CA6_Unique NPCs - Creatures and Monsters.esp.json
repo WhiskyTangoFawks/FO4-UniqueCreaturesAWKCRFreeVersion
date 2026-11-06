@@ -1,0 +1,15 @@
+{
+  "FormKey": "000CA6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulGlowingOne03_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\GlowingOneBody1.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\GlowingOneBody1_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\GlowingOneHead1.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\GlowingOneHead1_DoomBased.BGSM"
+    }
+  ]
+}

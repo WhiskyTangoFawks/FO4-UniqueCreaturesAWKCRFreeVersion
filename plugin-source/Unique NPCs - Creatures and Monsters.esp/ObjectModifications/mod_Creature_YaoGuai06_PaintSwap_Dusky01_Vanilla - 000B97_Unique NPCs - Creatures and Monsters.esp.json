@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000B97:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_YaoGuai06_PaintSwap_Dusky01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Dusky - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Dusky - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018B2:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "082908:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

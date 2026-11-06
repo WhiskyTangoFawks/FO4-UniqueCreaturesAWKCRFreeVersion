@@ -1,0 +1,15 @@
+{
+  "FormKey": "0C9795:Fallout4.esm",
+  "EditorID": "Stingwing05_Chaser01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\stingwing.bgsm",
+      "ReplacementMaterial": "actors\\stingwing\\StingWing03.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "actors\\stingwing\\StingwingWing03.BGEM"
+    }
+  ]
+}

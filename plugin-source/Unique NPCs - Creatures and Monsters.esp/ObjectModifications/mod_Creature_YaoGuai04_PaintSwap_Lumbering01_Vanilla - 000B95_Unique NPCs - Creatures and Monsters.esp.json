@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000B95:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_YaoGuai04_PaintSwap_Lumbering01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Lumbering - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Lumbering - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018B2:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "082905:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

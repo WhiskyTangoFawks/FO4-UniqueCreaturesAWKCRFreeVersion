@@ -1,0 +1,15 @@
+{
+  "FormKey": "000CCC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_FeralGhoul_ClothesPantsOnly_DLC04",
+  "ChanceNone": 0.01,
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "023D26:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

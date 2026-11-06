@@ -1,0 +1,11 @@
+{
+  "FormKey": "04FC45:DLCNukaWorld.esm",
+  "EditorID": "DLC04RadRat01_Core01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat.BGSM"
+    }
+  ]
+}

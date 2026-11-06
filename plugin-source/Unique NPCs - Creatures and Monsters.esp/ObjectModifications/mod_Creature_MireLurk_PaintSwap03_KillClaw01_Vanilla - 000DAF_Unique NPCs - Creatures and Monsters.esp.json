@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000DAF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MireLurk_PaintSwap03_KillClaw01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk - KillClaw - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk - KillClaw - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018A4:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "1999F6:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

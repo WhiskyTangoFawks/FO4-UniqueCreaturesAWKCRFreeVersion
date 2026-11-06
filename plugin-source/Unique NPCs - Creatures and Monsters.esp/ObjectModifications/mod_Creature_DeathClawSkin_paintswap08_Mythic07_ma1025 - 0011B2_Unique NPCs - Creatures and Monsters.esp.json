@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "0011B2:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DeathClawSkin_paintswap08_Mythic07_ma1025",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DeathClaw - Mythic - Machoke ma1025"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "DeathClaw - Mythic - Machoke ma1025"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0011CE:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

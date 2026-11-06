@@ -1,0 +1,11 @@
+{
+  "FormKey": "03B55A:DLCNukaWorld.esm",
+  "EditorID": "DLC04_Bloodworm07_Glowing01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWorm.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWormGlowing.bgsm"
+    }
+  ]
+}

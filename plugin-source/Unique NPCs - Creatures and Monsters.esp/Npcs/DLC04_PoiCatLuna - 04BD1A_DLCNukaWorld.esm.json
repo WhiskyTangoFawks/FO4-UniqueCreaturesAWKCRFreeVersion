@@ -1,0 +1,108 @@
+{
+  "FormKey": "04BD1A:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_PoiCatLuna",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "Unique"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 10
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7963",
+  "Unknown": 12,
+  "DeathItem": "0939B9:Fallout4.esm",
+  "Voice": "0F0671:Fallout4.esm",
+  "DefaultTemplate": "04C757:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "TraitTemplate": "04C757:DLCNukaWorld.esm",
+    "StatsTemplate": "04C757:DLCNukaWorld.esm",
+    "SpellListTemplate": "04C757:DLCNukaWorld.esm",
+    "AiDataTemplate": "04C757:DLCNukaWorld.esm",
+    "InventoryTemplate": "04C757:DLCNukaWorld.esm",
+    "ScriptTemplate": "04C757:DLCNukaWorld.esm",
+    "DefPackListTemplate": "04C757:DLCNukaWorld.esm",
+    "AttackDataTemplate": "04C757:DLCNukaWorld.esm",
+    "KeywordsTemplate": "04C757:DLCNukaWorld.esm"
+  },
+  "Race": "0C9ACF:Fallout4.esm",
+  "Skin": "04C756:DLCNukaWorld.esm",
+  "AttackRace": "0C9ACF:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "AggroRadiusWarn": 1024,
+  "AggroRadiusWarnOrAttack": 512,
+  "AggroRadiusAttack": 256,
+  "Packages": [
+    "1BE410:Fallout4.esm"
+  ],
+  "Keywords": [
+    "001C1A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96E:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Luna"
+  },
+  "CalculatedHealth": 190,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.15,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "00107C:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

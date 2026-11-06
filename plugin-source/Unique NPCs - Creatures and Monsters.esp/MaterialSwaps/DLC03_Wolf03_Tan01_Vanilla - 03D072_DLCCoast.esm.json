@@ -1,0 +1,30 @@
+{
+  "FormKey": "03D072:DLCCoast.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "DLC03_Wolf03_Tan01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_Tan.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_TanAlpha.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_White.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_Tan.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_WhiteAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_TanAlpha.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

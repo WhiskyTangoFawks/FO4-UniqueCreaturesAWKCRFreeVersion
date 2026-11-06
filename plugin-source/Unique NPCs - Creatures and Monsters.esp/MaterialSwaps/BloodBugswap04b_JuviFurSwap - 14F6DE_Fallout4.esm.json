@@ -1,0 +1,11 @@
+{
+  "FormKey": "14F6DE:Fallout4.esm",
+  "EditorID": "BloodBugswap04b_JuviFurSwap",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugFurAdult.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugFurJuvi.BGSM",
+      "ColorRemappingIndex": 0.4
+    }
+  ]
+}

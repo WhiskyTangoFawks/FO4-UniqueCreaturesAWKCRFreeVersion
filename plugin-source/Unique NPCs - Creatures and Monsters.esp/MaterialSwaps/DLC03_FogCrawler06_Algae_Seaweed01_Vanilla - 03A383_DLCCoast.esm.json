@@ -1,0 +1,11 @@
+{
+  "FormKey": "03A383:DLCCoast.esm",
+  "EditorID": "DLC03_FogCrawler06_Algae_Seaweed01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOne.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOneSeaweed.BGSM"
+    }
+  ]
+}

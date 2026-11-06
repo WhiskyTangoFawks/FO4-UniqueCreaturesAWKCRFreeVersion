@@ -1,0 +1,10 @@
+{
+  "FormKey": "000F14:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "ap_Armor_Condition",
+  "Color": "#00FF8000",
+  "Type": "AttachPoint",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Condition"
+  }
+}

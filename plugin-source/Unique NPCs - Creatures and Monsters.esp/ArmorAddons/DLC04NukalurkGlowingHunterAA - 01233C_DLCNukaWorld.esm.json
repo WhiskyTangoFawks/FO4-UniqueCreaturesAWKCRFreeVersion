@@ -1,0 +1,29 @@
+{
+  "FormKey": "01233C:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkGlowingHunterAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "064C60:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\MirelurkHunter\\CharacterAssets\\MirelurkHunter.nif",
+      "Data": "0x040000000900000000000000040000000100000016A3E44E64647300ACEFE66E7FCC6BDD64647300ACEFE66E839C30DC6464730038973CEA2DC9B3276464730038973CEAC8C8534B64647300A0B863059610660864647300A0B86305DA8E9291646473001CDB88C56125BE3D64647300ACEFE66E71D5D693646473001CDB88C585CB8DB66267736D3184033A"
+    }
+  },
+  "FootstepSound": "1644BE:Fallout4.esm",
+  "ArtObject": "000E22:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

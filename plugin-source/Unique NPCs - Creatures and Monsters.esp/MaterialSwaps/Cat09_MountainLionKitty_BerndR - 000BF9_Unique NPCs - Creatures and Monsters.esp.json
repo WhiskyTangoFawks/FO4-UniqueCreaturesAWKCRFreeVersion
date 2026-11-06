@@ -1,0 +1,10 @@
+{
+  "FormKey": "000BF9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Cat09_MountainLionKitty_BerndR",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Cat\\body.BGSM",
+      "ReplacementMaterial": "actors\\Cat\\body_BerndR_Kitten01.BGSM"
+    }
+  ]
+}

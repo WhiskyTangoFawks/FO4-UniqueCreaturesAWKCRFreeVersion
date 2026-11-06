@@ -1,0 +1,34 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001CEF:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_DLC04_RadAnt02_Red",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "00A170:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00A1DE:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00A20C:Unique NPCs - Creatures and Monsters.esp",
+      "DoNotUseAll": true
+    }
+  ],
+  "TargetOmodKeywords": [
+    "001C3D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

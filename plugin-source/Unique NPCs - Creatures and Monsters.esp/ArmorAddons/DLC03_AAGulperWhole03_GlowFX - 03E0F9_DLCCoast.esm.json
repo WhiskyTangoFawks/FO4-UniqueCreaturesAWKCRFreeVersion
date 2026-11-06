@@ -1,0 +1,26 @@
+{
+  "FormKey": "03E0F9:DLCCoast.esm",
+  "EditorID": "DLC03_AAGulperWhole03_GlowFX",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "0247C1:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "AdditionalRaces": [
+    "04E28E:DLCCoast.esm"
+  ],
+  "FootstepSound": "04F57F:DLCCoast.esm",
+  "ArtObject": "000E25:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

@@ -1,0 +1,44 @@
+{
+  "FormKey": "00EA4A:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "UnarmedDeathclaw_SeaClaw",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Unarmed Sea Claw"
+  },
+  "ObjectEffect": "0550A5:Fallout4.esm",
+  "EquipmentType": "043350:Fallout4.esm",
+  "Keywords": [
+    "02405E:Fallout4.esm",
+    "05240E:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Speed": 1.0,
+  "ReloadSpeed": 1.0,
+  "Reach": 1.06,
+  "MinRange": 500.0,
+  "MaxRange": 2000.0,
+  "DamageOutOfRangeMult": 0.5,
+  "Flags": [
+    "CritEffectOnDeath",
+    "CannotDrop",
+    "NotPlayable"
+  ],
+  "SoundLevel": "Normal",
+  "AnimationAttackSeconds": 1.258333,
+  "ActionPointCost": 20.0,
+  "Stagger": "Small",
+  "Unknown3": 2139095039,
+  "CritDamageMult": 2.0,
+  "CritChargeBonus": 1.0,
+  "ImpactDataSet": "0B1CEC:Fallout4.esm",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

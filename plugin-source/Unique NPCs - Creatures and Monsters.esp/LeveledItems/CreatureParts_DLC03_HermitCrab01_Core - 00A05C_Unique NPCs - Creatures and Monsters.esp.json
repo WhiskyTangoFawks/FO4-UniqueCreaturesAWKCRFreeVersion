@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A05C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_HermitCrab01_Core",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0180A7:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

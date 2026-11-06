@@ -1,0 +1,24 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Unique\ Creatures\ -\ AWKCR\ Free\ Version.manifest.json
+/Sound/Voice/Processing/FonixData.cdf
+/Textures/Actors/Mosquito/DoomBased/Mosquito_Lgrad.DDS
+/meshes/Critters/Crow/CharacterAssets/CrowBody.nif
+/meshes/Critters/Crow/CharacterAssets/CrowHead.nif
+/meshes/Critters/Crow/CharacterAssets/CrowSynthChip01.nif
+/meshes/Critters/Crow/CharacterAssets/CrowSynthChip02.nif
+/meshes/Critters/Crow/CharacterAssets/CrowWing01.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_armwraps_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_dress_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_footwraps_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_pants_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_reaverarmor01_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_reaverarmor02_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_reaverarmor03_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_shirtbig_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_shirtsmall_go.nif
+/meshes/awkcr/thirdstorm/feralghoul/feralghoul_shorts_go.nif

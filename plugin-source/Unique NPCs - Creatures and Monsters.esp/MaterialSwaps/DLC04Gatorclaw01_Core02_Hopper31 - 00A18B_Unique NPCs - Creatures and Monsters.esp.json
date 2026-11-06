@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A18B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04Gatorclaw01_Core02_Hopper31",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\Gatorclaw\\GatorClaw_Hopper31.BGSM"
+    }
+  ]
+}

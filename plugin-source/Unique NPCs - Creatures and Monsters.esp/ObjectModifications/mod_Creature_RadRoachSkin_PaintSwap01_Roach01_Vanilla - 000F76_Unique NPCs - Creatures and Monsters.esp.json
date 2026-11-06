@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F76:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadRoachSkin_PaintSwap01_Roach01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Roach 01 - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Roach 01 - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001885:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 1.0,
+      "Record": "000F3A:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

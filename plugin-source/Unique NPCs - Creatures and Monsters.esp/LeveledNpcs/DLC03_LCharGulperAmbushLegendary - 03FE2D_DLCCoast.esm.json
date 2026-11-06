@@ -1,0 +1,38 @@
+{
+  "FormKey": "03FE2D:DLCCoast.esm",
+  "EditorID": "DLC03_LCharGulperAmbushLegendary",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03FE29:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 22,
+        "Reference": "03FE2A:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 34,
+        "Reference": "03FE2B:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 46,
+        "Reference": "03FE2C:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

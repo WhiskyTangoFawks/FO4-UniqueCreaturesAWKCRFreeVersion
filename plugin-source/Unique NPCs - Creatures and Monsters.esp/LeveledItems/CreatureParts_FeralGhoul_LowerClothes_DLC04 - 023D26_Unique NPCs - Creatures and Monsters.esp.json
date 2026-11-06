@@ -1,0 +1,21 @@
+{
+  "FormKey": "023D26:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_FeralGhoul_LowerClothes_DLC04",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "019E73:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "019E75:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

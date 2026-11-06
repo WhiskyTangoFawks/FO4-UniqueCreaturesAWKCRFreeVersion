@@ -1,0 +1,15 @@
+{
+  "FormKey": "01968A:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadChicken00_Core02_jet4571",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\RadChicken\\RadChicken.BGSM",
+      "ReplacementMaterial": "Jets\\RadChicken\\RadChicken.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\RadChicken\\RadChicken_Tail.BGSM",
+      "ReplacementMaterial": "Jets\\RadChicken\\RadChickenTail.BGSM"
+    }
+  ]
+}

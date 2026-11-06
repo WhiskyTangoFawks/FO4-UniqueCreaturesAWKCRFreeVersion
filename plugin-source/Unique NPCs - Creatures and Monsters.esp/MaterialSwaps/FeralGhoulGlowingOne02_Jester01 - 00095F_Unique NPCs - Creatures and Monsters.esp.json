@@ -1,0 +1,15 @@
+{
+  "FormKey": "00095F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulGlowingOne02_Jester01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\GlowingOneBody1.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\GlowingOneBody1_Jester01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\GlowingOneHead1.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\GlowingOneHead1_Jester01.BGSM"
+    }
+  ]
+}

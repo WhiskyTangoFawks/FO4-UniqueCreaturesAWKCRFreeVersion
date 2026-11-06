@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A247:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_StingWingSkin_PaintSwap07_Albino01_Thirdstorm02_Secondary",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Albino - Thirdstorm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Albino - Thirdstorm"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001137:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

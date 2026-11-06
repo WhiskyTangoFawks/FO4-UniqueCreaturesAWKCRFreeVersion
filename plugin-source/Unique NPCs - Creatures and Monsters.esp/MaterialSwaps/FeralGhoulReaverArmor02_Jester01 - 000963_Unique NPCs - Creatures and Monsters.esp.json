@@ -1,0 +1,11 @@
+{
+  "FormKey": "000963:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulReaverArmor02_Jester01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\ReaverArmor.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\ReaverArmor_DoomBased01.BGSM"
+    }
+  ]
+}

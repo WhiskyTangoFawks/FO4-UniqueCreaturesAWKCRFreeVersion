@@ -1,0 +1,10 @@
+{
+  "FormKey": "0011BC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BrahminPack01_Core02_SavrenX",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Brahmin\\pack.BGSM",
+      "ReplacementMaterial": "actors\\Brahmin\\pack_SavrenX.BGSM"
+    }
+  ]
+}

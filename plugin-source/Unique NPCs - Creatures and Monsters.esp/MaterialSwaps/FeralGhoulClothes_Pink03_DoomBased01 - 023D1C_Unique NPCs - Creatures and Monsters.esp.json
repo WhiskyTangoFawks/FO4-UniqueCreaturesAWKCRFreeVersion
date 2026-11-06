@@ -1,0 +1,17 @@
+{
+  "FormKey": "023D1C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulClothes_Pink03_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FGClothes1pink_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.874
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes2.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FGClothes2pink_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.874
+    }
+  ]
+}

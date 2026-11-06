@@ -1,0 +1,25 @@
+{
+  "FormKey": "0190F5:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_Mirelurk05_DLC03_RedDeath",
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "056A22:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0190F6:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

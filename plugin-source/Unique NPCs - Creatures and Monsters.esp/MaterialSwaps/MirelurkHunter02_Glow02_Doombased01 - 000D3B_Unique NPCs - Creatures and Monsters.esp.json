@@ -1,0 +1,15 @@
+{
+  "FormKey": "000D3B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkHunter02_Glow02_Doombased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunter.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkhunter\\MirelurkHunter_glow_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunterEyes.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkHunter\\MirelurkHunterEyes_DoomBased01.BGSM"
+    }
+  ]
+}

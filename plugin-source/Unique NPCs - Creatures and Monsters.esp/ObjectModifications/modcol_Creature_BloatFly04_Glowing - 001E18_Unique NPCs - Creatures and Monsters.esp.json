@@ -1,0 +1,57 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001E18:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_Creature_BloatFly04_Glowing",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "Includes": [
+    {
+      "Mod": "000B09:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B08:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B07:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B06:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B05:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000B91:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "00EB46:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    }
+  ],
+  "TargetOmodKeywords": [
+    "00188E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

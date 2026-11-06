@@ -1,0 +1,18 @@
+{
+  "FormKey": "0540CA:DLCCoast.esm",
+  "EditorID": "DLC03_Angler02_Glowing01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Angler.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\AnglerGlowing.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Barnacles.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\barnaclesGlowing.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\eyes.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\AnglerGlowing.BGSM"
+    }
+  ]
+}

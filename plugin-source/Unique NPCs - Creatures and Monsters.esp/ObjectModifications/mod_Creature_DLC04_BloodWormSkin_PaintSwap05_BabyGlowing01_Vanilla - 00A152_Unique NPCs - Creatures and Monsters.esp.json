@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A152:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC04_BloodWormSkin_PaintSwap05_BabyGlowing01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bloodworm - Glowing Baby - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Bloodworm - Glowing Baby - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018B5:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "03E55F:DLCNukaWorld.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

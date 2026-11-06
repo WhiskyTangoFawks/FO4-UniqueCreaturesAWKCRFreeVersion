@@ -1,0 +1,153 @@
+{
+  "FormKey": "0394E6:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_EncCaveCricketGlowing01Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 3,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 60
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7991",
+  "Unknown": -18675,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "028670:Fallout4.esm"
+    },
+    {
+      "Faction": "0EDCE1:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0138BF:DLCNukaWorld.esm",
+  "Voice": "0138B1:DLCNukaWorld.esm",
+  "DefaultTemplate": "0201E5:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "TraitTemplate": "0201E5:DLCNukaWorld.esm",
+    "StatsTemplate": "0201E5:DLCNukaWorld.esm",
+    "FactionsTemplate": "0201E5:DLCNukaWorld.esm",
+    "AiDataTemplate": "0201E5:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "0201E5:DLCNukaWorld.esm",
+    "InventoryTemplate": "0201E5:DLCNukaWorld.esm",
+    "ScriptTemplate": "0201E5:DLCNukaWorld.esm",
+    "DefPackListTemplate": "0201E5:DLCNukaWorld.esm",
+    "AttackDataTemplate": "0201E5:DLCNukaWorld.esm",
+    "KeywordsTemplate": "03E58B:DLCNukaWorld.esm"
+  },
+  "Race": "00AAFE:DLCNukaWorld.esm",
+  "ActorEffect": [
+    "1FE6AC:Fallout4.esm",
+    "21C007:Fallout4.esm",
+    "057071:DLCNukaWorld.esm"
+  ],
+  "AttackRace": "00AAFE:DLCNukaWorld.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 105.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 75,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "001C2B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F971:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Glowing Cave Cricket"
+  },
+  "CalculatedHealth": 750,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0138B4:DLCNukaWorld.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.75,
+  "NAM7": 0.0,
+  "HeightMax": 0.75,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "02EBB2:DLCNukaWorld.esm",
+  "DefaultOutfit": "00A089:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

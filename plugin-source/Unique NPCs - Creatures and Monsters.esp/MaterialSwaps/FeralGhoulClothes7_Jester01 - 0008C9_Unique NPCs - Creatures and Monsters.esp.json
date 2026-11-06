@@ -1,0 +1,22 @@
+{
+  "FormKey": "0008C9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulClothes7_Jester01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\FeralGhoulClothes2.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulClothes2.BGSM",
+      "ColorRemappingIndex": 0.25
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FGClothes1_Jester01.BGSM",
+      "ColorRemappingIndex": 0.25
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes2.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FGClothes2_Jester01.BGSM",
+      "ColorRemappingIndex": 0.25
+    }
+  ]
+}

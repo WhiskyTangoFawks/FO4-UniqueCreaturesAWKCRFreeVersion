@@ -1,0 +1,10 @@
+{
+  "FormKey": "1C88AC:Fallout4.esm",
+  "EditorID": "Deathclaw07_ChameleonGreen",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\Deathclaw\\DeathclawChameleonMeatball.BGSM"
+    }
+  ]
+}

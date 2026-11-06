@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000A43:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DeathClawSkin_paintswap07_ChameleonRed02_Jester",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Deathclaw - Chameleon Red - Jester's"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Deathclaw - Chameleon Red - Jester's"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00088B:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

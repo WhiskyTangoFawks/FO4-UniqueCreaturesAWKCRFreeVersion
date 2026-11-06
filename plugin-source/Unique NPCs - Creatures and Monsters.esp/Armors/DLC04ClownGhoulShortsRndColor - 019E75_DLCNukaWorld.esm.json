@@ -1,0 +1,97 @@
+{
+  "FormKey": "019E75:DLCNukaWorld.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04ClownGhoulShortsRndColor",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "PreviewTransform": "248D71:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Clown Shorts"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "AWKCR\\Thirdstorm\\FeralGhoul\\feralGhoul_Shorts_GO.nif",
+        "Data": "0x0400000003000000000000000100000000000000F0B488676464730083D322BA29D88E046464730083D322BA37315BE46464730083D322BA"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Keywords": [
+    "001838:Unique NPCs - Creatures and Monsters.esp",
+    "001871:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "123D8B:Fallout4.esm"
+    }
+  ],
+  "Weight": 1.0,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "000A33:Unique NPCs - Creatures and Monsters.esp",
+    "000F14:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001875:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001875:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "001875:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

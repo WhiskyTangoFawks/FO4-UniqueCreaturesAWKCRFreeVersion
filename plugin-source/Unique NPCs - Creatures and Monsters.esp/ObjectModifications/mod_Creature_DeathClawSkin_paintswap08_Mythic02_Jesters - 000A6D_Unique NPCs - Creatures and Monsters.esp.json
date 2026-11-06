@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000A6D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DeathClawSkin_paintswap08_Mythic02_Jesters",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "DeathClaw - Mythic - Jester's"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "DeathClaw - Mythic - Jester's"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0011D2:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

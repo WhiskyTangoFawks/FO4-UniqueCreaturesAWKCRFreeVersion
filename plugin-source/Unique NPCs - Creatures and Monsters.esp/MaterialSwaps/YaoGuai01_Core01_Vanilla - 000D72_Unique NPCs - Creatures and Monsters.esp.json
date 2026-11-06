@@ -1,0 +1,15 @@
+{
+  "FormKey": "000D72:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai01_Core01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\body.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\fur.bgsm"
+    }
+  ]
+}

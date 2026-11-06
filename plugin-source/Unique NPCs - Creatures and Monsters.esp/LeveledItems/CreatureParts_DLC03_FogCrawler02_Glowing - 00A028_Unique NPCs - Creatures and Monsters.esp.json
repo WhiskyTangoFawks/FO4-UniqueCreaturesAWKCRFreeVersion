@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A028:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_FogCrawler02_Glowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "02E12A:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

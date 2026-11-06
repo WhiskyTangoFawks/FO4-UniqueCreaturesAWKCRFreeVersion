@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A0A8:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_GorillaSkin_PaintSwap02_DLC04_RadGorilla02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Gorilla  - RadGorilla - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Gorilla  - RadGorilla - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C2D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0015B8:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

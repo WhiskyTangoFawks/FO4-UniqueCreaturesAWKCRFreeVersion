@@ -1,0 +1,29 @@
+{
+  "FormKey": "00A45E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "AAJackalope_Horns03",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Headband"
+    ]
+  },
+  "Race": "03DDDE:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC03\\RadRabbit\\CharacterAssets\\Jackalope_Horns03.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\DLC03\\RadRabbit\\CharacterAssets\\Jackalope_Horns03.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "BoneData": {}
+}

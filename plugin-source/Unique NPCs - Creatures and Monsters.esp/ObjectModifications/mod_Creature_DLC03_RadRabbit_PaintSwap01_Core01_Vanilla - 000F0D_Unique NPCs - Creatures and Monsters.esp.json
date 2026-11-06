@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F0D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_RadRabbit_PaintSwap01_Core01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRabbit - Core - Vanailla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRabbit - Core - Vanailla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C34:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0011C3:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000B39:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Dog_Dogmeat08_Boris_BellyAche01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Dogmeat - Boris - Bellyache/wrig675"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Black and tan with white chest"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1C:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000BBE:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

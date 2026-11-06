@@ -1,0 +1,17 @@
+{
+  "FormKey": "194045:Fallout4.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "Dog_Vicious04_Albino01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\viciousdog\\AlbinoDog.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

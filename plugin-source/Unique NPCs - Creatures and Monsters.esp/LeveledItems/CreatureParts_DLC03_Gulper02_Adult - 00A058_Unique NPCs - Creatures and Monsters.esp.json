@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A058:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Gulper02_Adult",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0247C2:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

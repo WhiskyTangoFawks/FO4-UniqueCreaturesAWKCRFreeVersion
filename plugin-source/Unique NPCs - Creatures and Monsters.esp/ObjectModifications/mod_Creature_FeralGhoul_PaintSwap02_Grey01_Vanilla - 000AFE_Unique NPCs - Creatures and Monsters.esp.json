@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000AFE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_FeralGhoul_PaintSwap02_Grey01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Grey - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Grey - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018A0:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "05E141:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

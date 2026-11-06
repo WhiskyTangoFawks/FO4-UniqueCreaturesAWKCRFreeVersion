@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000DBF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MirelurkKing_PaintSwap02_Deep01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk King - Deep - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk King - Deep - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0021F3:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "1A4B22:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

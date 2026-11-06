@@ -1,0 +1,29 @@
+{
+  "FormKey": "00D355:DLCNukaWorld.esm",
+  "EditorID": "DLC04GatorclawWhole01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03637A:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\Gatorclaw\\GatorClaw.nif",
+      "Data": "0x0400000008000000000000000300000002000000501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA974A31F864647300EB3638654E26379B64647300EB36386550CFE27B64647300EB3638659798BABE6464730038973CEADA8E9291646473001CDB88C5AD9E6D576267736DB3AB2E4BC5A530726267736D17085809"
+    }
+  },
+  "FootstepSound": "036378:DLCNukaWorld.esm",
+  "ArtObject": "071432:Fallout4.esm",
+  "BoneData": {}
+}

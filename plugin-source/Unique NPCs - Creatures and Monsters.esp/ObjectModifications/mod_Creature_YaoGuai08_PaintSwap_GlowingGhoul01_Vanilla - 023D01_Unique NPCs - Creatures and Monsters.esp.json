@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "023D01:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_YaoGuai08_PaintSwap_GlowingGhoul01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Glowing Ghoul - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "YaoGuai - Glowing Ghoul - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C37:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000D6C:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

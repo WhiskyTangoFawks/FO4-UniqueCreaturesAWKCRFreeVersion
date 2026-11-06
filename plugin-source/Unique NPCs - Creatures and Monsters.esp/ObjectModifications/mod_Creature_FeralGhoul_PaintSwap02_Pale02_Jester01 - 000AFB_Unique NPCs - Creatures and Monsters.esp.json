@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000AFB:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_FeralGhoul_PaintSwap02_Pale02_Jester01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Pale - Jester01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "FeralGhoul - Pale - Jester01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018A0:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0008D6:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

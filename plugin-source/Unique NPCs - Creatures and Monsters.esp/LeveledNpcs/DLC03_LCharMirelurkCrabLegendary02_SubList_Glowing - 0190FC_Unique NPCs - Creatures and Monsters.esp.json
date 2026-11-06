@@ -1,0 +1,30 @@
+{
+  "FormKey": "0190FC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_LCharMirelurkCrabLegendary02_SubList_Glowing",
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "17E6D2:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "17E6D2:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0190FA:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

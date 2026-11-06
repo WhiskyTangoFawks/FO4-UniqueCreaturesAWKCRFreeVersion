@@ -1,0 +1,49 @@
+{
+  "FormKey": "00E976:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 512,
+  "EditorID": "AAAVault111Suit_Tattered_SM",
+  "Fallout4MajorRecordFlags": [
+    "0x200"
+  ],
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "01A009:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "PerpetualBeta\\Clothes\\VaultSuit_Tattered\\VaultSuit_Tattered_SM_Male.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "PerpetualBeta\\Clothes\\VaultSuit_Tattered\\VaultSuit_Tattered_SM_Male.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FirstPersonModel": {
+    "Male": {
+      "File": "Actors\\Character\\CharacterAssets\\1stPersonMaleBody.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\Character\\CharacterAssets\\1stPersonFemaleBody.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "03E091:Fallout4.esm",
+  "BoneData": {},
+  "MajorFlags": [
+    "0x200"
+  ]
+}

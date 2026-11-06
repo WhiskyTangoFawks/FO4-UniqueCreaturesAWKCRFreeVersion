@@ -1,0 +1,23 @@
+{
+  "FormKey": "00A212:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Wolf01_Black02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofAlpha_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_White.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_WhiteAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofAlpha_SavrenX.BGSM"
+    }
+  ]
+}

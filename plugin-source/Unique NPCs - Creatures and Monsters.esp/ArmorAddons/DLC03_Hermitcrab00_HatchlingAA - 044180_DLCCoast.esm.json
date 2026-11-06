@@ -1,0 +1,34 @@
+{
+  "FormKey": "044180:DLCCoast.esm",
+  "EditorID": "DLC03_Hermitcrab00_HatchlingAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "04716C:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\RadRoach\\CharacterAssets\\Mirelurkspawn.nif",
+      "Data": "0x0400000003000000000000000100000002000000D458F28C646473000BB99F540D34F4EF646473000BB99F5413DD210F646473000BB99F546B98D3906267736D2B870B06BB6857696267736DD550C98A",
+      "MaterialSwap": "04417E:DLCCoast.esm"
+    },
+    "Female": {
+      "File": "Actors\\RadRoach\\CharacterAssets\\Mirelurkspawn.nif",
+      "Data": "0x0400000003000000000000000100000002000000D458F28C646473000BB99F540D34F4EF646473000BB99F5413DD210F646473000BB99F546B98D3906267736D2B870B06BB6857696267736DD550C98A",
+      "MaterialSwap": "04417E:DLCCoast.esm"
+    }
+  },
+  "FootstepSound": "05D3DE:DLCCoast.esm",
+  "BoneData": {}
+}

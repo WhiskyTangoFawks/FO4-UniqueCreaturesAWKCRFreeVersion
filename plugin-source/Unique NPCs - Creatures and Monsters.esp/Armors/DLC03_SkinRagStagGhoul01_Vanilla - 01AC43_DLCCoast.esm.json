@@ -1,0 +1,32 @@
+{
+  "FormKey": "01AC43:DLCCoast.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_SkinRagStagGhoul01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "07ED1D:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "01AC42:DLCCoast.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0011ED:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

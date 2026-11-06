@@ -1,0 +1,40 @@
+{
+  "FormKey": "01CF34:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL_DogTorsoItems_Armor_Medium",
+  "FormVersion": 130,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "1B5ACC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 14,
+        "Reference": "1C32C8:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 21,
+        "Reference": "1C32C7:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "FilterKeywordChances": [
+    {
+      "FilterKeyword": "182E79:Fallout4.esm",
+      "Chance": 2.3283064370807974E-08
+    }
+  ],
+  "EpicLootChance": "03F1E4:Fallout4.esm"
+}

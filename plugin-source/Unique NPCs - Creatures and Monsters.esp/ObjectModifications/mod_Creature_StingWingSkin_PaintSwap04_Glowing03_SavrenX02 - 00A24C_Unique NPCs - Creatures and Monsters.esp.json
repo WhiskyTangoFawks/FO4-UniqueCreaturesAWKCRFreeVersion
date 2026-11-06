@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A24C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_StingWingSkin_PaintSwap04_Glowing03_SavrenX02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Glowing - SavrenX 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Glowing - SavrenX 01"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001138:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

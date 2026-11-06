@@ -1,0 +1,19 @@
+{
+  "FormKey": "00A273:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingWing08_ChameleonRed01_Thirdstorm",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "actors\\stingwing\\StingwingWing02.BGEM"
+    },
+    {
+      "OriginalMaterial": "Actors\\StingWing\\StingwingWing05_ChameleonBase.BGSM",
+      "ReplacementMaterial": "Actors\\StingWing\\StingwingWing05_ChameleonBase.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\StingWing\\StingwingWing05_ChemeleonGreen.BGEM",
+      "ReplacementMaterial": "Actors\\StingWing\\StingwingWing05_ChemeleonRed.BGEM"
+    }
+  ]
+}

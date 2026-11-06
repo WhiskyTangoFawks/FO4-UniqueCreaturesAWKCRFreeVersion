@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A178:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC04_GatorclawSkin_PaintSwap01_Core01_Hopper31",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Gatorclaw - Core - Hopper31"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Gatorclaw - Core - Hopper31"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C3A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A18B:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

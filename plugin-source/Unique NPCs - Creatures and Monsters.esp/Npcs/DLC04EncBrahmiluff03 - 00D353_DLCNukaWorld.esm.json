@@ -1,0 +1,153 @@
+{
+  "FormKey": "00D353:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04EncBrahmiluff03",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 40
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7998",
+  "Unknown": 9634,
+  "Factions": [
+    {
+      "Faction": "0330BB:Fallout4.esm"
+    },
+    {
+      "Faction": "04A5BD:DLCNukaWorld.esm"
+    }
+  ],
+  "DeathItem": "08E3AB:Fallout4.esm",
+  "Voice": "06D6D2:Fallout4.esm",
+  "DefaultTemplate": "00D34A:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "StatsTemplate": "00D34A:DLCNukaWorld.esm",
+    "FactionsTemplate": "00D34A:DLCNukaWorld.esm",
+    "SpellListTemplate": "00D34A:DLCNukaWorld.esm",
+    "AiDataTemplate": "00D34A:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "00D34A:DLCNukaWorld.esm",
+    "InventoryTemplate": "00D34A:DLCNukaWorld.esm",
+    "ScriptTemplate": "00D34A:DLCNukaWorld.esm",
+    "DefPackListTemplate": "00D34A:DLCNukaWorld.esm",
+    "AttackDataTemplate": "00D34A:DLCNukaWorld.esm",
+    "KeywordsTemplate": "00D34A:DLCNukaWorld.esm"
+  },
+  "Race": "023435:DLCNukaWorld.esm",
+  "Skin": "00D349:DLCNukaWorld.esm",
+  "AttackRace": "02047E:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 170.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1200,
+  "AggroRadiusWarnOrAttack": 750,
+  "AggroRadiusAttack": 750,
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "001C1B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "14055F:Fallout4.esm",
+    "140560:Fallout4.esm",
+    "14AE3E:Fallout4.esm",
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Lg"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "00D34E:DLCNukaWorld.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "00D34B:DLCNukaWorld.esm",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "003072:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "1CD0A9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Brahmiluff Longhorn"
+  },
+  "CalculatedHealth": 415,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "102B5D:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0995A6:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

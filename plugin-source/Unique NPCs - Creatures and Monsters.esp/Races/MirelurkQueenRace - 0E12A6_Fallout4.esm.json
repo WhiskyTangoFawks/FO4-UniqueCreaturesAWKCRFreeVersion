@@ -1,0 +1,889 @@
+{
+  "FormKey": "0E12A6:Fallout4.esm",
+  "EditorID": "MirelurkQueenRace",
+  "AnimationSound": "178B69:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mirelurk Queen"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Left side attack only"
+  },
+  "ActorEffect": [
+    "102797:Fallout4.esm",
+    "1CCDA3:Fallout4.esm"
+  ],
+  "Skin": "0E12A7:Fallout4.esm",
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "LeftLegUnderArmor"
+    ]
+  },
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "05BA48:Fallout4.esm",
+    "0F23C5:Fallout4.esm",
+    "108178:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm",
+      "Value": 300.0
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.03
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "Swims",
+    "Walks",
+    "NotPunishable",
+    "UsesHeadTrackAnims",
+    "SpellsAlignWithMagicNode",
+    "UseWorldRaycastsForFootIK",
+    "CantOpenDoors",
+    "NoKnockdowns",
+    "DontShowWeaponBlood",
+    "CanDualWield",
+    "CanMeleeWhenKnockedDown",
+    "Ungendered",
+    "UseLargeActorPathing",
+    "0x400000000000",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 2.0,
+  "DecelerationRate": 0.25,
+  "Size": "ExtraLarge",
+  "Unknown": "0xFFFFFFFFFFFFFFFF",
+  "AimAngleTolerance": 20.0,
+  "AngularAccelerationRate": 0.25,
+  "AngularTolerance": 5.0,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "XPValue": 100,
+  "SeverableExplosion": "0824EF:Fallout4.esm",
+  "SeverableImpactDataSet": "07D6AE:Fallout4.esm",
+  "ExplodableExplosion": "0824EF:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\MirelurkQueen\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\MirelurkQueen\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "108179:Fallout4.esm",
+    "Female": "013ADD:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1139,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "Flags": [
+          "ChargeAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStartCharge_1"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.25,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": -1
+      },
+      "AttackEvent": "meleeStart_1",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "Front Leg Attack - Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.25,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": -1
+      },
+      "AttackEvent": "meleeStart_1_Mirrored",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "Front Leg Attack - Right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 0.25,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "013F43:Fallout4.esm",
+      "Description": "Front Claw Attack - Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 0.25,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2_Mirrored",
+      "RequiredSlot": "013F42:Fallout4.esm",
+      "Description": "Front Claw Attack - Right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.6,
+        "Chance": 0.7,
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "Side Leg Attack - Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.6,
+        "Chance": 0.7,
+        "AttackAngle": 90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3_Mirrored",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "Side Leg Attack - Right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.2,
+        "Chance": 0.25,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_4",
+      "RequiredSlot": "0A2710:Fallout4.esm",
+      "Description": "Turning Claw Attack Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.2,
+        "Chance": 0.25,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "AttackAngle": 90.0,
+        "StrikeAngle": 60.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "Turning Claw Attack Right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.25,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "AttackAngle": -90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "013F43:Fallout4.esm",
+      "Description": "Left side attack only"
+    },
+    {
+      "AttackData": {
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_5_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "AttackAngle": -25.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 2.0
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Run Forward Attack Left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "AttackAngle": 25.0,
+        "StrikeAngle": 70.0,
+        "ActionPointsMult": 2.0
+      },
+      "AttackEvent": "meleeStart_6_Mirrored",
+      "Description": "Run Forward Attack Right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.25,
+        "AttackAngle": 90.0,
+        "StrikeAngle": 45.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_7",
+      "RequiredSlot": "013F42:Fallout4.esm",
+      "Description": "Right side attack only"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_7_Mirrored"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_8"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_8_Mirrored"
+    },
+    {
+      "AttackData": {
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9"
+    },
+    {
+      "AttackData": {},
+      "AttackEvent": "meleeStart_9_Mirrored"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanMale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "0E12AA:Fallout4.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\MirelurkQueen\\MirelurkQueenProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\MirelurkQueen\\MirelurkQueenProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "02295A:Fallout4.esm",
+  "MeatCapTextureSet": "07D6B5:Fallout4.esm",
+  "CollarTextureSet": "0C32D2:Fallout4.esm",
+  "SoundOpenCorpse": "0F7B66:Fallout4.esm",
+  "SoundCloseCorpse": "0F7B67:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": "TAIL"
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": "Spit"
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Gun",
+    "Spell",
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    },
+    {
+      "Slot": "136255:Fallout4.esm",
+      "Node": "RSpitter"
+    },
+    {
+      "Slot": "136256:Fallout4.esm",
+      "Node": "LSpitter"
+    },
+    {
+      "Slot": "04334F:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "102796:Fallout4.esm",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "Aah"
+    },
+    "BigAah_LipDST": {
+      "Name": "BigAah"
+    },
+    "BMP_LipEee": {
+      "Name": "BMP"
+    },
+    "ChJSh_LipFV": {
+      "Name": "ChJSh"
+    },
+    "DST_LipK": {
+      "Name": "DST"
+    },
+    "Eee_LipL": {
+      "Name": "Eee"
+    },
+    "Eh_LipR": {
+      "Name": "Eh"
+    },
+    "FV_LipTh": {
+      "Name": "FV"
+    },
+    "I": {
+      "Name": "I"
+    },
+    "K": {
+      "Name": "K"
+    },
+    "N": {
+      "Name": "N"
+    },
+    "Oh": {
+      "Name": "Oh"
+    },
+    "OohQ": {
+      "Name": "OohQ"
+    },
+    "R": {
+      "Name": "R"
+    },
+    "Th": {
+      "Name": "th"
+    },
+    "W": {
+      "Name": "W"
+    }
+  },
+  "BaseMovementDefault": "0EBE70:Fallout4.esm",
+  "Subgraphs": [
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\RightLegs",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\BothLegs",
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\LeftArm"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\LeftArm",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\RightLegs",
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\LeftArm",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AE:Fallout4.esm",
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\leftLegs",
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\LeftArm",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\RightLegs",
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\RightArm",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\RightArm",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm",
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\leftLegs",
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\RightArm",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\BothLegs"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "0345AD:Fallout4.esm",
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\BothLegs",
+        "Actors\\MirelurkQueen\\Animations\\Injured\\Arms\\RightArm"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\MirelurkQueenCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Injured\\leftLegs",
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureBehavior.hkx",
+      "TargetKeywords": [
+        "1262EF:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Furniture\\CastleWall"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "1182C1:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Ambush\\AmbushWater"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "0A95E1:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations\\Ambush\\AmbushMud"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "249E74:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\SingleAnimFurniture.hkx",
+      "TargetKeywords": [
+        "249E76:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\MirelurkQueen\\Animations"
+      ],
+      "Role": "Idle"
+    }
+  ],
+  "IdleChatterTimeMin": 3.0,
+  "IdleChatterTimeMax": 12.0,
+  "MorphValuesLastIndex": 15531,
+  "DialogueQuest": "1790CF:Fallout4.esm",
+  "BoneData": {}
+}

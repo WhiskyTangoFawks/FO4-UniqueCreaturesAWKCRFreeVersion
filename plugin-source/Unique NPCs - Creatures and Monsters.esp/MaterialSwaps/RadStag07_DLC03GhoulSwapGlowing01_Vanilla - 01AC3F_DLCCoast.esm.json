@@ -1,0 +1,22 @@
+{
+  "FormKey": "01AC3F:DLCCoast.esm",
+  "EditorID": "RadStag07_DLC03GhoulSwapGlowing01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\GhoulDeer\\eyes.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\GhoulDeer\\skinGlowing.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\GhoulDeer\\skin.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\GhoulDeer\\skinGlowing.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\DLC03\\GhoulDeer\\skinGlowing.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "Actors\\DLC03\\GhoulDeer\\skinGlowing.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "FormKey": "1955AC:Fallout4.esm",
+  "EditorID": "Deathclaw04_Matriarch",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawMatriarch.BGSM"
+    }
+  ]
+}

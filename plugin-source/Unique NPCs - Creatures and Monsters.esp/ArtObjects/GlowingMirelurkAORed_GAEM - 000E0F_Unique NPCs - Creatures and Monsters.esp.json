@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E0F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GlowingMirelurkAORed_GAEM",
+  "Model": {
+    "File": "glow\\glowMred.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

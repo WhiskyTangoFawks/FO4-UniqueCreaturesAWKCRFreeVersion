@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F0B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadScorpion_PaintSwap01_Core03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radscorpion -  Core - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Radscorpion -  Core - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00188D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001126:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

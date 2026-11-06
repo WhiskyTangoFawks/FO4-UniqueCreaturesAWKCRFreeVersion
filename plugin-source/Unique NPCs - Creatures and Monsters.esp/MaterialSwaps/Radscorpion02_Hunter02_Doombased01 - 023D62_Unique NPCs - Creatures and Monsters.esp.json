@@ -1,0 +1,11 @@
+{
+  "FormKey": "023D62:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Radscorpion02_Hunter02_Doombased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "actors\\RadScorpion\\RadScorpionHunter1_DoomBased01.BGSM"
+    }
+  ]
+}

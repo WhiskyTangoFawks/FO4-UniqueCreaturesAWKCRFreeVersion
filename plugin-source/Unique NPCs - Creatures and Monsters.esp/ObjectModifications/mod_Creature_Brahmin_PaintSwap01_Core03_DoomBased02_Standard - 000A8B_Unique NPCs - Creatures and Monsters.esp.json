@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000A8B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Brahmin_PaintSwap01_Core03_DoomBased02_Standard",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin - WastelandRedone - DoomBased"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin - WastelandRedone - DoomBased"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000BE1:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

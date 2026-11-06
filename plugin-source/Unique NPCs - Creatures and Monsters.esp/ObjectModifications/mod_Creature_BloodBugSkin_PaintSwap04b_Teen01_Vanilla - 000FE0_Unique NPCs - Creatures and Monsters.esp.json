@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000FE0:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BloodBugSkin_PaintSwap04b_Teen01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bloodbug - Infected Teen - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Bloodbug - Infected Teen - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001891:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "ForcedInventory",
+      "Step": 1.0,
+      "Record": "14F6DB:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 2.0,
+      "Record": "0D15ED:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "FormKey": "000BD9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Cat01_Core01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Cat\\body.BGSM",
+      "ReplacementMaterial": "actors\\Cat\\body.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "FormKey": "019106:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "AAAAworkshop_co_FoodChookNesticles",
+  "PickUpSound": "02B018:Fallout4.esm",
+  "PutDownSound": "02B019:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "019110:Unique NPCs - Creatures and Monsters.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "01910C:Unique NPCs - Creatures and Monsters.esp",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "118F61:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "012348:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkDeepKingGlowSwap01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyDeep.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\eyes.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\eyesDeep.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukalurkKing.BGSM"
+    }
+  ]
+}

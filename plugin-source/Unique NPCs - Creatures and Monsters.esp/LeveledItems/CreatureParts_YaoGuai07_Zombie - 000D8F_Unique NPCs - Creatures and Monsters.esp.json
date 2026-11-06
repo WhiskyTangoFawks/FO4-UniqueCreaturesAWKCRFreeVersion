@@ -1,0 +1,42 @@
+{
+  "FormKey": "000D8F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_YaoGuai07_Zombie",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "082904:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0A0F31:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "02F3FC:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "02F3FC:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "02F3FC:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

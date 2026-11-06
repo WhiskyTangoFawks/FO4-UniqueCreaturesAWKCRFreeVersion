@@ -1,0 +1,10 @@
+{
+  "FormKey": "000BDA:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Cat02_Black01_WolfLady500",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Cat\\body.BGSM",
+      "ReplacementMaterial": "actors\\Cat\\body_WolfLady500_Black01.BGSM"
+    }
+  ]
+}

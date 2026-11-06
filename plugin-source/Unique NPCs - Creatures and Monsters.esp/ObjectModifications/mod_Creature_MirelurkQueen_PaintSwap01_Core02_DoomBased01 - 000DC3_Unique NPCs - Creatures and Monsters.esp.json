@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000DC3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_MirelurkQueen_PaintSwap01_Core02_DoomBased01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Queen - Core - Doombased 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "MireLurk Queen - Core - Doombased 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001886:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000C28:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

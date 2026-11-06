@@ -1,0 +1,27 @@
+{
+  "FormKey": "000BBF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DogMeat09_BellyAche03_Carmen",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBody.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBody_BellyAche01_Carmen.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBodyFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBodyFur_BellyAche01_Carmen.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatEyes_Jester_White.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHead.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHead_BellyAche01_Carmen.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHeadFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHeadFur_BellyAche01_Carmen.BGSM"
+    }
+  ]
+}

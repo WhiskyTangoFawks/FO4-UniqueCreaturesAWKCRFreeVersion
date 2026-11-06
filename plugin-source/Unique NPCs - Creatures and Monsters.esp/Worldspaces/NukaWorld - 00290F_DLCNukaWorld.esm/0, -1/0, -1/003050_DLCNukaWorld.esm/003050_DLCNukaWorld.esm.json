@@ -1,0 +1,169 @@
+{
+  "FormKey": "003050:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8501,
+  "InPreVisFileOf": "003091:DLCNukaWorld.esm",
+  "PreCombinedFilesTimestamp": 8501,
+  "Grid": {
+    "Point": "4, -3"
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Regions": [
+    "028A27:DLCNukaWorld.esm",
+    "028A28:DLCNukaWorld.esm",
+    "00B907:DLCNukaWorld.esm"
+  ],
+  "PhysicsReferences": [
+    "02C982:DLCNukaWorld.esm"
+  ],
+  "CombinedMeshes": [
+    28861806,
+    425316049,
+    524771173,
+    662107564,
+    850632099,
+    883756055,
+    942779081,
+    1043282813,
+    2016520905,
+    4164004553
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "0107E2:DLCNukaWorld.esm",
+      "CombinedMesh": 4164004553
+    },
+    {
+      "Reference": "01021B:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "010206:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0107E0:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "02D02E:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0107D1:DLCNukaWorld.esm",
+      "CombinedMesh": 4164004553
+    },
+    {
+      "Reference": "010209:DLCNukaWorld.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "0101B2:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "0101B9:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01024E:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0101F5:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "010258:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01021D:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00F5D9:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0107D2:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0107E1:DLCNukaWorld.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "00F5D7:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "010259:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0107AB:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0101B3:DLCNukaWorld.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "00F5D8:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01021C:DLCNukaWorld.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "0101F7:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0101F6:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "053BAF:DLCNukaWorld.esm",
+      "Base": "00A294:Unique NPCs - Creatures and Monsters.esp",
+      "LevelModifier": "Medium",
+      "LinkedReferences": [
+        {
+          "Reference": "053BB1:DLCNukaWorld.esm"
+        }
+      ],
+      "LocationReference": "008060:DLCNukaWorld.esm",
+      "Position": "19322.643, -9379.103, 832.33484",
+      "Rotation": "0, 0, 5.753982"
+    },
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "053BB4:DLCNukaWorld.esm",
+      "Base": "00A294:Unique NPCs - Creatures and Monsters.esp",
+      "LevelModifier": "Medium",
+      "LinkedReferences": [
+        {
+          "Reference": "053BB6:DLCNukaWorld.esm"
+        }
+      ],
+      "LocationReference": "008060:DLCNukaWorld.esm",
+      "Position": "20026.602, -9683.158, 909.1974",
+      "Rotation": "0, 0, 1.5707964"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

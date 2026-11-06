@@ -1,0 +1,25 @@
+{
+  "FormKey": "019110:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "ChookNestWild",
+  "ObjectBounds": {
+    "First": "-13, -13, 0",
+    "Second": "13, 13, 7"
+  },
+  "PreviewTransform": "215062:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Wild Chicken Nest"
+  },
+  "Model": {
+    "File": "Jets\\RadChicken\\MiscNest.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Value": 1,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

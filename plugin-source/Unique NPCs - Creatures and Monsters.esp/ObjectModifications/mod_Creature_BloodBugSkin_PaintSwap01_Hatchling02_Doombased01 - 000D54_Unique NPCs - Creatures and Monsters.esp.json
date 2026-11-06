@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000D54:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BloodBugSkin_PaintSwap01_Hatchling02_Doombased01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bloodbug - Hatchling - Doombased 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Bloodbug - Hatchling - Doombased 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001891:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "ForcedInventory",
+      "Step": 1.0,
+      "Record": "00123A:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 2.0,
+      "Record": "1CF01B:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

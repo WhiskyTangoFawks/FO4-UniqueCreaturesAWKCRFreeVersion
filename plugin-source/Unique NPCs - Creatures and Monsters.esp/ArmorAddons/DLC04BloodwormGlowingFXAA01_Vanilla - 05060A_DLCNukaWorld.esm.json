@@ -1,0 +1,28 @@
+{
+  "FormKey": "05060A:DLCNukaWorld.esm",
+  "EditorID": "DLC04BloodwormGlowingFXAA01_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "00A1A6:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ArtObject": "000E1D:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

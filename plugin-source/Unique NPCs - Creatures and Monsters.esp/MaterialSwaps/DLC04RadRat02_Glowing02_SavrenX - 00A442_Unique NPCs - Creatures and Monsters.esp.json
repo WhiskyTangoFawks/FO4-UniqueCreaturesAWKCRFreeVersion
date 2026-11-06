@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A442:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadRat02_Glowing02_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRatGlowing_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRatGlowing_SavrenX.BGSM"
+    }
+  ]
+}

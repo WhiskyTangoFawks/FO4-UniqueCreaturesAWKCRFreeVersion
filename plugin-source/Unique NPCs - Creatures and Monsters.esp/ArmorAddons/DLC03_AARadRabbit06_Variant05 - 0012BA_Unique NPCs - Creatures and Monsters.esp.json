@@ -1,0 +1,26 @@
+{
+  "FormKey": "0012BA:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_AARadRabbit06_Variant05",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03DDDE:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC03\\RadRabbit\\CharacterAssets\\RadRabbit05.nif",
+      "Data": "0x04000000030000000000000001000000010000006E46F523646473007D6D678CB72AF340646473007D6D678CA9C326A0646473007D6D678CE10F4FF86267736D1F75E892"
+    }
+  },
+  "FootstepSound": "05D7E9:DLCCoast.esm",
+  "BoneData": {}
+}

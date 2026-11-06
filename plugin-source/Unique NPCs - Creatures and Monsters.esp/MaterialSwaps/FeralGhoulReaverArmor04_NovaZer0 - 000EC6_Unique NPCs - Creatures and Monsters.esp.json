@@ -1,0 +1,11 @@
+{
+  "FormKey": "000EC6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulReaverArmor04_NovaZer0",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\ReaverArmor.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\ReaverArmor_NovaZer0.BGSM"
+    }
+  ]
+}

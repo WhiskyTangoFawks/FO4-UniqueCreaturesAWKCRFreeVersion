@@ -1,0 +1,500 @@
+{
+  "FormKey": "00E975:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 512,
+  "EditorID": "AAAVault111Suit_Tattered_Human",
+  "Fallout4MajorRecordFlags": [
+    "0x200"
+  ],
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "013746:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "PerpetualBeta\\Clothes\\VaultSuit_Tattered\\VaultSuit_Tattered_Male01.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "PerpetualBeta\\Clothes\\VaultSuit_Tattered\\VaultSuit_Tattered_Female01.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FirstPersonModel": {
+    "Male": {
+      "File": "Actors\\Character\\CharacterAssets\\1stPersonMaleBody.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\Character\\CharacterAssets\\1stPersonFemaleBody.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "AdditionalRaces": [
+    "0E8D09:Fallout4.esm",
+    "0EAFB6:Fallout4.esm",
+    "10BD65:Fallout4.esm",
+    "2261A4:Fallout4.esm"
+  ],
+  "FootstepSound": "03E091:Fallout4.esm",
+  "BoneData": {
+    "Male": [
+      {
+        "Name": "RLeg_Calf_skin",
+        "Values": [
+          0.0,
+          0.114387,
+          0.096982
+        ]
+      },
+      {
+        "Name": "RArm_UpperTwist1_skin",
+        "Values": [
+          -8E-06,
+          0.433559,
+          8E-06
+        ]
+      },
+      {
+        "Name": "LButtFat_skin",
+        "Values": [
+          0.0,
+          0.080976,
+          0.0
+        ]
+      },
+      {
+        "Name": "RArm_ForeArm1_skin",
+        "Values": [
+          -4.5E-05,
+          0.518288,
+          0.173067
+        ]
+      },
+      {
+        "Name": "RLeg_Thigh_skin",
+        "Values": [
+          0.0,
+          0.010927,
+          0.0
+        ]
+      },
+      {
+        "Name": "LArm_ForeArm2_skin",
+        "Values": [
+          2E-06,
+          0.106428,
+          0.119465
+        ]
+      },
+      {
+        "Name": "LLeg_Thigh_Low_skin",
+        "Values": [
+          0.0,
+          0.010529,
+          0.046548
+        ]
+      },
+      {
+        "Name": "Spine1_Rear_skin",
+        "Values": [
+          0.0,
+          0.05,
+          0.05
+        ]
+      },
+      {
+        "Name": "LLeg_Calf_Low_skin",
+        "Values": [
+          0.0,
+          0.18662,
+          0.163222
+        ]
+      },
+      {
+        "Name": "LArm_UpperFat_skin",
+        "Values": [
+          0.0,
+          0.502949,
+          0.242877
+        ]
+      },
+      {
+        "Name": "RLeg_Thigh_Fat_skin",
+        "Values": [
+          0.0,
+          0.182601,
+          0.0
+        ]
+      },
+      {
+        "Name": "LArm_ForeArm3_skin",
+        "Values": [
+          2E-06,
+          0.281039,
+          0.236786
+        ]
+      },
+      {
+        "Name": "Spine2_skin",
+        "Values": [
+          0.0,
+          0.246411,
+          0.0
+        ]
+      },
+      {
+        "Name": "LArm_ForeArm1_skin",
+        "Values": [
+          2E-06,
+          0.518224,
+          0.173062
+        ]
+      },
+      {
+        "Name": "RArm_ForeArm2_skin",
+        "Values": [
+          -3.4E-05,
+          0.106463,
+          0.119468
+        ]
+      },
+      {
+        "Name": "RArm_ForeArm3_skin",
+        "Values": [
+          -3.1E-05,
+          0.281076,
+          0.236788
+        ]
+      },
+      {
+        "Name": "LArm_UpperTwist1_skin",
+        "Values": [
+          0.0,
+          0.433559,
+          0.0
+        ]
+      },
+      {
+        "Name": "RArm_UpperFat_skin",
+        "Values": [
+          0.0,
+          0.502948,
+          0.242877
+        ]
+      },
+      {
+        "Name": "Chest_Rear_Skin",
+        "Values": [
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "Name": "LLeg_Calf_skin",
+        "Values": [
+          0.0,
+          0.114386,
+          0.096982
+        ]
+      },
+      {
+        "Name": "Chest_Upper_skin",
+        "Values": [
+          0.0,
+          0.134722,
+          0.0
+        ]
+      },
+      {
+        "Name": "RLeg_Thigh_Low_skin",
+        "Values": [
+          0.0,
+          0.010529,
+          0.046548
+        ]
+      },
+      {
+        "Name": "Spine2_Rear_skin",
+        "Values": [
+          0.0,
+          0.109813,
+          0.0
+        ]
+      },
+      {
+        "Name": "Spine1_skin",
+        "Values": [
+          0.0,
+          0.145309,
+          0.073569
+        ]
+      },
+      {
+        "Name": "RButtFat_skin",
+        "Values": [
+          0.0,
+          0.080976,
+          0.0
+        ]
+      },
+      {
+        "Name": "RLeg_Calf_Low_skin",
+        "Values": [
+          0.0,
+          0.186621,
+          0.163221
+        ]
+      },
+      {
+        "Name": "LLeg_Thigh_Fat_skin",
+        "Values": [
+          0.0,
+          0.182601,
+          0.0
+        ]
+      },
+      {
+        "Name": "LLeg_Thigh_skin",
+        "Values": [
+          0.0,
+          0.010927,
+          0.0
+        ]
+      }
+    ],
+    "Female": [
+      {
+        "Name": "LArm_UpperTwist2_skin",
+        "Values": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "Name": "RArm_UpperTwist1_skin",
+        "Values": [
+          0.0,
+          0.185236,
+          0.190115
+        ]
+      },
+      {
+        "Name": "RArm_ForeArm1_skin",
+        "Values": [
+          0.0,
+          0.11468,
+          0.074851
+        ]
+      },
+      {
+        "Name": "RLeg_Thigh_skin",
+        "Values": [
+          0.0,
+          0.129571,
+          0.046463
+        ]
+      },
+      {
+        "Name": "LArm_ForeArm2_skin",
+        "Values": [
+          0.0,
+          0.474754,
+          0.420258
+        ]
+      },
+      {
+        "Name": "LLeg_Thigh_Low_skin",
+        "Values": [
+          0.0,
+          0.073352,
+          0.128227
+        ]
+      },
+      {
+        "Name": "Spine1_Rear_skin",
+        "Values": [
+          0.0,
+          0.170386,
+          0.078005
+        ]
+      },
+      {
+        "Name": "LLeg_Calf_Low_skin",
+        "Values": [
+          0.0,
+          0.234146,
+          0.282557
+        ]
+      },
+      {
+        "Name": "LArm_UpperFat_skin",
+        "Values": [
+          1E-06,
+          0.169281,
+          0.138094
+        ]
+      },
+      {
+        "Name": "RLeg_Thigh_Fat_skin",
+        "Values": [
+          0.0,
+          0.269387,
+          0.0
+        ]
+      },
+      {
+        "Name": "LArm_ForeArm3_skin",
+        "Values": [
+          0.0,
+          0.255183,
+          0.238994
+        ]
+      },
+      {
+        "Name": "RArm_ForeArm3_skin",
+        "Values": [
+          0.0,
+          0.255182,
+          0.238994
+        ]
+      },
+      {
+        "Name": "LArm_ForeArm1_skin",
+        "Values": [
+          0.0,
+          0.11468,
+          0.074851
+        ]
+      },
+      {
+        "Name": "LArm_UpperArm_skin",
+        "Values": [
+          0.0,
+          0.124674,
+          0.088999
+        ]
+      },
+      {
+        "Name": "RLeg_Calf_skin",
+        "Values": [
+          0.0,
+          0.080119,
+          0.0
+        ]
+      },
+      {
+        "Name": "LArm_UpperTwist1_skin",
+        "Values": [
+          0.0,
+          0.185235,
+          0.190115
+        ]
+      },
+      {
+        "Name": "RArm_UpperFat_skin",
+        "Values": [
+          0.0,
+          0.169281,
+          0.138094
+        ]
+      },
+      {
+        "Name": "Chest_Rear_Skin",
+        "Values": [
+          0.0,
+          0.1,
+          0.0
+        ]
+      },
+      {
+        "Name": "LLeg_Calf_skin",
+        "Values": [
+          0.0,
+          0.080118,
+          0.0
+        ]
+      },
+      {
+        "Name": "RArm_UpperTwist2_skin",
+        "Values": [
+          0.0,
+          0.2,
+          0.0
+        ]
+      },
+      {
+        "Name": "RArm_UpperArm_skin",
+        "Values": [
+          0.0,
+          0.124674,
+          0.088999
+        ]
+      },
+      {
+        "Name": "Spine2_Rear_skin",
+        "Values": [
+          0.0,
+          0.075227,
+          0.0
+        ]
+      },
+      {
+        "Name": "RLeg_Thigh_Low_skin",
+        "Values": [
+          0.0,
+          0.125027,
+          0.221657
+        ]
+      },
+      {
+        "Name": "RArm_ForeArm2_skin",
+        "Values": [
+          0.0,
+          0.474755,
+          0.420259
+        ]
+      },
+      {
+        "Name": "RLeg_Calf_Low_skin",
+        "Values": [
+          1E-06,
+          0.234147,
+          0.282558
+        ]
+      },
+      {
+        "Name": "LLeg_Thigh_Fat_skin",
+        "Values": [
+          0.0,
+          0.269387,
+          0.0
+        ]
+      },
+      {
+        "Name": "LLeg_Thigh_skin",
+        "Values": [
+          1E-06,
+          0.103214,
+          0.079237
+        ]
+      }
+    ]
+  },
+  "MajorFlags": [
+    "0x200"
+  ]
+}

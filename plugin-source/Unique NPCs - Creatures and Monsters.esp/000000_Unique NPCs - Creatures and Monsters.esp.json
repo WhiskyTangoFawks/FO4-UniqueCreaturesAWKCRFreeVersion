@@ -1,0 +1,34 @@
+{
+  "ModKey": "Unique NPCs - Creatures and Monsters.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "Version": 0.95,
+      "NextFormID": 146876
+    },
+    "Author": "Merge Plugins Script v1.9",
+    "Description": "Merged Plugin:\r\n  AWKCR-UniqueCreatures.esm\r\n  Unique NPCs - Creatures and Monsters.esp",
+    "OverriddenForms": [
+      "0424F8:DLCNukaWorld.esm",
+      "04252E:DLCNukaWorld.esm",
+      "043223:DLCNukaWorld.esm",
+      "043228:DLCNukaWorld.esm",
+      "04327A:DLCNukaWorld.esm",
+      "04327B:DLCNukaWorld.esm",
+      "04327C:DLCNukaWorld.esm",
+      "04327D:DLCNukaWorld.esm",
+      "04327E:DLCNukaWorld.esm",
+      "04331E:DLCNukaWorld.esm",
+      "04339D:DLCNukaWorld.esm",
+      "04339E:DLCNukaWorld.esm",
+      "043AC8:DLCNukaWorld.esm",
+      "044486:DLCNukaWorld.esm",
+      "044489:DLCNukaWorld.esm",
+      "053715:DLCNukaWorld.esm",
+      "053717:DLCNukaWorld.esm",
+      "05371E:DLCNukaWorld.esm",
+      "053BAF:DLCNukaWorld.esm",
+      "053BB4:DLCNukaWorld.esm"
+    ]
+  }
+}

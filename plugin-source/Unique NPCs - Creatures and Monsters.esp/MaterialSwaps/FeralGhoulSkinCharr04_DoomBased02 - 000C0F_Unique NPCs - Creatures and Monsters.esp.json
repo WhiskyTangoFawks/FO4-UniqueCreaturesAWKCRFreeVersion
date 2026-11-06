@@ -1,0 +1,19 @@
+{
+  "FormKey": "000C0F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulSkinCharr04_DoomBased02",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulbody1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulBodyCharr1_DoomBased02.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\FeralGhoulEyeball.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulEyeball_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulhead1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulHeadCharr1_DoomBased02.BGSM"
+    }
+  ]
+}

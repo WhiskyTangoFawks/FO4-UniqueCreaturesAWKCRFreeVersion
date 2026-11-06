@@ -1,0 +1,14 @@
+{
+  "FormKey": "023D3E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Brahmin01_Core06_Ceanos02_Light",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Brahmin\\Brahmin.BGSM",
+      "ReplacementMaterial": "actors\\Brahmin\\Brahmin_Ceanos02.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Brahmin\\BrahminAlpha.BGSM",
+      "ReplacementMaterial": "actors\\Brahmin\\BrahminAlpha_Ceanos02.BGSM"
+    }
+  ]
+}

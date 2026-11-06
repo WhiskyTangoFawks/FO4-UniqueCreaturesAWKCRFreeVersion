@@ -1,0 +1,11 @@
+{
+  "FormKey": "04885C:DLCCoast.esm",
+  "EditorID": "DLC03_Hermitcrab05_Albino01",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Hermit\\hermit.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\hermit_albino.BGSM"
+    }
+  ]
+}

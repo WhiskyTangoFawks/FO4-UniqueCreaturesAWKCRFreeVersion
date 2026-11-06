@@ -1,0 +1,8 @@
+{
+  "FormKey": "018FC6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GlowingRadscorpion02AO_GAEM_DLC04",
+  "Model": {
+    "File": "glow\\glowM - nuka.nif"
+  },
+  "Type": "MagicHitEffect"
+}

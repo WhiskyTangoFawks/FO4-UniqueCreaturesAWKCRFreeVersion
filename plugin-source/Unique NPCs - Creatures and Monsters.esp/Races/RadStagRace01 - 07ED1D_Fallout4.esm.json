@@ -1,0 +1,762 @@
+{
+  "FormKey": "07ED1D:Fallout4.esm",
+  "EditorID": "RadStagRace01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radstag"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Warn charge attack"
+  },
+  "ActorEffect": [
+    "1955B7:Fallout4.esm",
+    "1CCDA3:Fallout4.esm"
+  ],
+  "Skin": "07ED1B:Fallout4.esm",
+  "BipedBodyTemplate": {},
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "013798:Fallout4.esm",
+    "090E55:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.0
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "TiltFrontBack",
+    "TiltLeftRight",
+    "Walks",
+    "NoCombatInWater",
+    "UsesHeadTrackAnims",
+    "CantOpenDoors",
+    "CanDualWield",
+    "CanMeleeWhenKnockedDown",
+    "0x400000000000",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 1.0,
+  "DecelerationRate": 3.0,
+  "Size": "Medium",
+  "Unknown": "0xFFFFFFFFFFFFFFFF",
+  "AimAngleTolerance": 20.0,
+  "AngularAccelerationRate": 0.15,
+  "AngularTolerance": 5.0,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "SeverableImpactDataSet": "0F457B:Fallout4.esm",
+  "OnCrippleDecalCount": 100,
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\RadStag\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\RadStag\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "08E8C3:Fallout4.esm",
+    "Female": "08E8C3:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1139,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "Flags": [
+          "PowerAttack",
+          "ChargeAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStartCharge_1"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Running Horn Charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.5,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_10",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Warn charge attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_10_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Running Horn Charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Running Stand up charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Running Stand up charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "From Idle, Stand up charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "From Idle, Stand up charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.5,
+        "Chance": 1.0,
+        "Spell": "115EA3:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "From Idle, Stand up Hoof Punch"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.5,
+        "Spell": "115EA3:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "RecoveryTime": 1.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "Description": "From Idle, Stand up Hoof Punch"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "In place head ram"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Standing head charge"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_7",
+      "Description": "Two heads butting each other"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_7_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.5,
+        "Chance": 1.0,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8",
+      "Description": "NoRootMotion, Standing hoof hit"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.5,
+        "Spell": "115A93:Fallout4.esm",
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.75,
+        "AttackAngle": 180.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9",
+      "Description": "RearKick"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9_Mirrored"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanMale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "07ED1E:Fallout4.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\RadStag\\RadStagProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\RadStag\\RadStagProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "022954:Fallout4.esm",
+  "MeatCapTextureSet": "064110:Fallout4.esm",
+  "CollarTextureSet": "0B30B2:Fallout4.esm",
+  "SoundOpenCorpse": "0A5013:Fallout4.esm",
+  "SoundCloseCorpse": "0A5014:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Spell",
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "0C2C33:Fallout4.esm",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "Aah"
+    },
+    "BigAah_LipDST": {
+      "Name": "BigAah"
+    },
+    "BMP_LipEee": {
+      "Name": "BMP"
+    },
+    "ChJSh_LipFV": {
+      "Name": "ChJSh"
+    },
+    "DST_LipK": {
+      "Name": "DST"
+    },
+    "Eee_LipL": {
+      "Name": "Eee"
+    },
+    "Eh_LipR": {
+      "Name": "Eh"
+    },
+    "FV_LipTh": {
+      "Name": "FV"
+    },
+    "I": {
+      "Name": "I"
+    },
+    "K": {
+      "Name": "K"
+    },
+    "N": {
+      "Name": "N"
+    },
+    "Oh": {
+      "Name": "Oh"
+    },
+    "OohQ": {
+      "Name": "OohQ"
+    },
+    "R": {
+      "Name": "R"
+    },
+    "Th": {
+      "Name": "Th"
+    },
+    "W": {
+      "Name": "W"
+    }
+  },
+  "BaseMovementDefault": "08F4F7:Fallout4.esm",
+  "Subgraphs": [
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\RadstagSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\Radstag\\Animations\\Injured\\MobilityLeft",
+        "Actors\\RadStag\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\RadstagSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\Radstag\\Animations\\Injured\\MobilityDown",
+        "Actors\\RadStag\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\RadstagSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\Radstag\\Animations\\Injured\\MobilityRight",
+        "Actors\\RadStag\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\RadstagSharedCoreWrappingBehavior.hkx",
+      "AnimationPaths": [
+        "Actors\\RadStag\\Animations",
+        "Actors\\Radstag\\Animations\\DynamicAnimation"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureBehavior.hkx",
+      "TargetKeywords": [
+        "221195:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadStag\\Animations\\Furniture"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "249E74:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadStag\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\SingleAnimFurniture.hkx",
+      "TargetKeywords": [
+        "249E76:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadStag\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "249E75:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadStag\\Animations"
+      ],
+      "Role": "Idle"
+    }
+  ],
+  "IdleChatterTimeMin": 2.0,
+  "IdleChatterTimeMax": 12.0,
+  "MorphValuesLastIndex": 1,
+  "DialogueQuest": "08F606:Fallout4.esm",
+  "BoneData": {}
+}

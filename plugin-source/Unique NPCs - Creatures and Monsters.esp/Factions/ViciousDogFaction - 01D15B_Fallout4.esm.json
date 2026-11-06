@@ -1,0 +1,46 @@
+{
+  "FormKey": "01D15B:Fallout4.esm",
+  "EditorID": "ViciousDogFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vicious Dog Pack"
+  },
+  "Relations": [
+    {
+      "Target": "01D15B:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "03E0C8:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052407:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052408:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "06E269:Fallout4.esm",
+      "Reaction": "Enemy"
+    },
+    {
+      "Target": "1E5F60:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0140F1:DLCCoast.esm",
+      "Reaction": "Friend"
+    }
+  ],
+  "Flags": [
+    "HiddenFromPC"
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {}
+}

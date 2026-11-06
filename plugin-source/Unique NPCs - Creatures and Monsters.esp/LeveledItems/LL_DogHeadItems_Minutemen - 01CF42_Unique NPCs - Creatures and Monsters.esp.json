@@ -1,0 +1,31 @@
+{
+  "FormKey": "01CF42:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL_DogHeadItems_Minutemen",
+  "FormVersion": 124,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 14,
+        "Reference": "1C67B3:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 21,
+        "Reference": "1C67B4:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "FilterKeywordChances": [
+    {
+      "FilterKeyword": "0016FA:Unique NPCs - Creatures and Monsters.esp",
+      "Chance": 2.3283064370807974E-08
+    }
+  ]
+}

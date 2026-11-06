@@ -1,0 +1,35 @@
+{
+  "FormKey": "022B31:Fallout4.esm",
+  "EditorID": "CreatureFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "CreatureFaction"
+  },
+  "Relations": [
+    {
+      "Target": "01C21C:Fallout4.esm"
+    },
+    {
+      "Target": "01CBED:Fallout4.esm"
+    },
+    {
+      "Target": "022B31:Fallout4.esm"
+    },
+    {
+      "Target": "0267BF:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "03E0C8:Fallout4.esm",
+      "Reaction": "Friend"
+    }
+  ],
+  "Flags": [
+    "HiddenFromPC"
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {}
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "001024:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_HermitCrab00_VaultTecVanBody03_White_Automotive",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Hermit\\hermitvan.BGSM",
+      "ReplacementMaterial": "Vehicles\\Automotive\\VaultTecVan01a.BGSM"
+    }
+  ]
+}

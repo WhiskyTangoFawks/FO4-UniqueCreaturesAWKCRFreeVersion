@@ -1,0 +1,15 @@
+{
+  "FormKey": "000E1C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodbugButtAdultGlow_GAEM",
+  "ObjectBounds": {
+    "First": "-5, -50, -8",
+    "Second": "5, -6, 11"
+  },
+  "Model": {
+    "File": "glow\\glowS - float.nif",
+    "ColorRemappingIndex": 1.0,
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "1E03CC:Fallout4.esm"
+  },
+  "Type": "MagicHitEffect"
+}

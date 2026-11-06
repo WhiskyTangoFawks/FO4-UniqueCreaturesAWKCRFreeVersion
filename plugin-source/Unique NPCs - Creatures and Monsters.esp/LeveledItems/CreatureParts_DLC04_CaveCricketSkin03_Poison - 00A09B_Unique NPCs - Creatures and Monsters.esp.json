@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A09B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_CaveCricketSkin03_Poison",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03B511:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

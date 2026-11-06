@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A0C0:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_GulperSwap04_Devourer02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\Gulper.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\Gulper\\Gulper02_SavrenX.BGSM"
+    }
+  ]
+}

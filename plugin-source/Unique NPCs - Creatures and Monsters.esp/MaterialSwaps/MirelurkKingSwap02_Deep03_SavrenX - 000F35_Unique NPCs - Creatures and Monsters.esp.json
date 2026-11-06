@@ -1,0 +1,19 @@
+{
+  "FormKey": "000F35:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkKingSwap02_Deep03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyDeep_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\eyes.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\eyesDeep_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsDeep_SavrenX.BGSM"
+    }
+  ]
+}

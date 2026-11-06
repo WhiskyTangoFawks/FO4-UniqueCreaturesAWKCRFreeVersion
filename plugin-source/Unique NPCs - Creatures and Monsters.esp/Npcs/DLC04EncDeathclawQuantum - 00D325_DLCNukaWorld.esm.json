@@ -1,0 +1,182 @@
+{
+  "FormKey": "00D325:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04EncDeathclawQuantum",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 64,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 41
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3892",
+  "Factions": [
+    {
+      "Faction": "01E722:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6C:Fallout4.esm",
+  "Voice": "0219CA:Fallout4.esm",
+  "DefaultTemplate": "01DB4C:Fallout4.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "01DB4C:Fallout4.esm",
+    "AiDataTemplate": "01DB4C:Fallout4.esm",
+    "AiPackagesTemplate": "01DB4C:Fallout4.esm",
+    "InventoryTemplate": "01DB4C:Fallout4.esm",
+    "ScriptTemplate": "01DB4C:Fallout4.esm",
+    "DefPackListTemplate": "01DB4C:Fallout4.esm",
+    "AttackDataTemplate": "01DB4C:Fallout4.esm"
+  },
+  "Race": "00D329:DLCNukaWorld.esm",
+  "ActorEffect": [
+    "183300:Fallout4.esm",
+    "21C007:Fallout4.esm"
+  ],
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 490.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 90.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 250.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0FC3EC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0FC3EE:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "1437EB:Fallout4.esm",
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C63:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C63:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Quantum Deathclaw"
+  },
+  "CalculatedHealth": 3300,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04D8AE:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0320A1:Fallout4.esm",
+  "DefaultOutfit": "0009BF:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "018FBB:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Radscorpion08_DLC04_Quantum01_Thirdstorm",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadScorpion\\RadScorpionGlowingQuantum.BGSM"
+    }
+  ]
+}

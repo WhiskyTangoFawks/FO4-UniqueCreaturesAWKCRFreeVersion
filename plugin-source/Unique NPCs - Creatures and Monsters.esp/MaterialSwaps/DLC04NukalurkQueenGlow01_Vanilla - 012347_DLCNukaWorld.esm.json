@@ -1,0 +1,15 @@
+{
+  "FormKey": "012347:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkQueenGlow01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\bodyandtail.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukaQueenBody.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\shell.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukaQueenShell.BGSM"
+    }
+  ]
+}

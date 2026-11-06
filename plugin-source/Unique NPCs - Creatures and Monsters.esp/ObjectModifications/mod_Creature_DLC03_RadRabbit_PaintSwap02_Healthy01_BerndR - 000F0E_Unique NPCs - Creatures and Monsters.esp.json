@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F0E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_RadRabbit_PaintSwap02_Healthy01_BerndR",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRabbit - Healthy - BerndR"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRabbit - Healthy - BerndR"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C34:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0011C4:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

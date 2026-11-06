@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A1B2:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_RadAntSkin01_Core",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00CE5F:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

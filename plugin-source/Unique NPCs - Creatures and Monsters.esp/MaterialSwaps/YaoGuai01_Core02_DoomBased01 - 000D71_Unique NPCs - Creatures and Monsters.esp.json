@@ -1,0 +1,15 @@
+{
+  "FormKey": "000D71:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai01_Core02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\body_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\fur_DoomBased01.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "FormKey": "1CB0B8:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SynthGen1Head1",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "ObjectBounds": {
+    "First": "-24, -31, -2",
+    "Second": "26, 22, 23"
+  },
+  "PreviewTransform": "0276A7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Gen 1 Synth"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Armor\\RaiderHeavy\\ArmorHeavyGO.nif",
+        "Data": "0x0400000007000000000000000300000002000000CB0DB1886464730040C2AEE21261B7EB6464730040C2AEE2205A2A9D6464730040C2AEE2F9362CFE6464730040C2AEE2E7DFF91E6464730040C2AEE20F2C2A00646473001CDB88C50C88620B6464730040C2AEE249A8684B6267736D1B0D3087F7DAFE2E6267736D1B0D3087"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Headband"
+    ]
+  },
+  "Race": "0E8D09:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "1CB0B4:Fallout4.esm"
+    }
+  ],
+  "Weight": 25.0,
+  "ArmorRating": 20,
+  "Unused": "0x000000",
+  "ObjectTemplates": [
+    {
+      "Default": true
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Raider Metal Armor"
+      }
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Raider Heavy Metal Armor"
+      }
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

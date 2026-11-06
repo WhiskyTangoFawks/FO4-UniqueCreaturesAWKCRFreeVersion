@@ -1,0 +1,23 @@
+{
+  "FormKey": "000D6B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai07_Ghoul01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\YaoGuaiGhoul\\Fur.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\Fur.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\YaoGuaiGhoul\\skin.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\skin.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\skin.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\Fur.BGSM"
+    }
+  ]
+}

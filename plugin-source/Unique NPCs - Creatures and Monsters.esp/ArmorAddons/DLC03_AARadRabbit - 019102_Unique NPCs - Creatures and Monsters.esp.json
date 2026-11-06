@@ -1,0 +1,26 @@
+{
+  "FormKey": "019102:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_AARadRabbit",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03DDDE:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Jets\\RadRabbit\\RadRabbit.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "05D7E9:DLCCoast.esm",
+  "BoneData": {}
+}

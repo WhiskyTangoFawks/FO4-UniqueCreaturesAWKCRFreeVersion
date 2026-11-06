@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A059:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Gulper03_Glowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03E0FA:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

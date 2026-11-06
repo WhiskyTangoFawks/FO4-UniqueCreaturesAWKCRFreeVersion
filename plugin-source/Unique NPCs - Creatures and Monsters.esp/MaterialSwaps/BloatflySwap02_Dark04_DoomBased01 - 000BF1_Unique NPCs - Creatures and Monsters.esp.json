@@ -1,0 +1,14 @@
+{
+  "FormKey": "000BF1:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloatflySwap02_Dark04_DoomBased01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatfly.bgsm",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatflyDark_Doom01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatflywing.bgem",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatFlyDarkWing_Doom01.BGEM"
+    }
+  ]
+}

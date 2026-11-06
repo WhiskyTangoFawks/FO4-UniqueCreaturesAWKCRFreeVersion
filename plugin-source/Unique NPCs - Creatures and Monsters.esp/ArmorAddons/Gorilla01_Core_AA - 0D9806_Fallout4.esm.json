@@ -1,0 +1,33 @@
+{
+  "FormKey": "0D9806:Fallout4.esm",
+  "EditorID": "Gorilla01_Core_AA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0D9804:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Gorilla\\CharacterAssets\\UniqueNPCS\\Gorilla.nif",
+      "Data": "0x040000000400000000000000020000000000000017D3CDF564647300FC5A170CCEBFCB9664647300FC5A170CD0561E7664647300FC5A170CDA8E9291646473001CDB88C5"
+    },
+    "Female": {
+      "File": "Actors\\Gorilla\\CharacterAssets\\UniqueNPCS\\Gorilla.nif",
+      "Data": "0x040000000400000000000000020000000000000017D3CDF564647300FC5A170CCEBFCB9664647300FC5A170CD0561E7664647300FC5A170CDA8E9291646473001CDB88C5"
+    }
+  },
+  "AdditionalRaces": [
+    "0D9804:Fallout4.esm"
+  ],
+  "FootstepSound": "0FC822:Fallout4.esm",
+  "BoneData": {}
+}

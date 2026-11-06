@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A049:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_WolfSkin_PaintSwap05_Glowing01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mutated Wolf - Glowing - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Mutated Wolf - Glowing - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C32:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "03D074:DLCCoast.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

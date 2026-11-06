@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00EB45:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BloatFlySkin_PaintSwap03_Color04_SavrenX01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "BloatFly - Color - SavrenX 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "BloatFly - Color - SavrenX 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00188E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001015:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

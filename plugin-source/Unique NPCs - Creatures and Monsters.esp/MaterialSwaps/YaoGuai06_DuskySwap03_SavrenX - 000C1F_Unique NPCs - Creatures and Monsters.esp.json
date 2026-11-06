@@ -1,0 +1,15 @@
+{
+  "FormKey": "000C1F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai06_DuskySwap03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\bodyDusky_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\furDusky_SavrenX.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "FormKey": "001278:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "RadChicken04_Brown_MVoRC",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\RadChicken\\RadChicken.BGSM",
+      "ReplacementMaterial": "MoreVariationsOfRadChickens\\actors\\DLC03\\RadChicken\\RadChickenBrown.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

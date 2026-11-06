@@ -1,0 +1,10 @@
+{
+  "FormKey": "1C6BD8:Fallout4.esm",
+  "EditorID": "RaiderDogSwap02_Black_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\dogmeat\\raiderdog.bgsm",
+      "ReplacementMaterial": "actors\\dogmeat\\RaiderDogBlack.BGSM"
+    }
+  ]
+}

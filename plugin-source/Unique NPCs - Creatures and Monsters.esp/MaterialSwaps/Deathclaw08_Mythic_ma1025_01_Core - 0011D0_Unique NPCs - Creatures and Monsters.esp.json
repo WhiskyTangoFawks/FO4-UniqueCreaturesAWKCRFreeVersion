@@ -1,0 +1,10 @@
+{
+  "FormKey": "0011D0:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw08_Mythic_ma1025_01_Core",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawMythic_ma1025.BGSM"
+    }
+  ]
+}

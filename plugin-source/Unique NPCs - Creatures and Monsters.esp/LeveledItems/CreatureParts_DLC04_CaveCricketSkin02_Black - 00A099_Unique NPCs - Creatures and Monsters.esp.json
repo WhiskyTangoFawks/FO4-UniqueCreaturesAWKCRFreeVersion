@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A099:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_CaveCricketSkin02_Black",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03B50F:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

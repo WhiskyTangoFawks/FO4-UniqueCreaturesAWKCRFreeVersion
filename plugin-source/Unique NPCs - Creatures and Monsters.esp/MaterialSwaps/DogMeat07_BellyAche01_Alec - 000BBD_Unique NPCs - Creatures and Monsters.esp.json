@@ -1,0 +1,27 @@
+{
+  "FormKey": "000BBD:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DogMeat07_BellyAche01_Alec",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBody.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBody_BellyAche01_Alec.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBodyFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBodyFur_BellyAche01_Alec.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHead.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHead_BellyAche01_Alec.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHeadFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHeadFur_BellyAche01_Alec.BGSM"
+    }
+  ]
+}

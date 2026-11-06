@@ -1,0 +1,33 @@
+{
+  "FormKey": "1BC0E7:Fallout4.esm",
+  "EditorID": "RadscorpionGlowingAA01_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0636AB:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Radscorpion\\CharacterAssets\\Radscorpion.nif",
+      "Data": "0x04000000070000000000000003000000010000004E3F7B6D64647300F44F6BF297537D0E64647300F44F6BF2F270011164647300F700AD612B1C077264647300F700AD6135F5D29264647300F700AD6171D5D693646473001CDB88C5BE8192C364647300F700AD615FA8AE7B6267736D4416719D"
+    },
+    "Female": {
+      "File": "Actors\\Radscorpion\\CharacterAssets\\Radscorpion.nif",
+      "Data": "0x04000000070000000000000003000000010000004E3F7B6D64647300F44F6BF297537D0E64647300F44F6BF2F270011164647300F700AD612B1C077264647300F700AD6135F5D29264647300F700AD6171D5D693646473001CDB88C5BE8192C364647300F700AD615FA8AE7B6267736D4416719D"
+    }
+  },
+  "FootstepSound": "13A2AB:Fallout4.esm",
+  "ArtObject": "000E16:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

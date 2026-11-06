@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000AE7:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Dog_Raider01_Brown_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RaiderDog - Brown - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RaiderDog - Brown - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00187D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000807:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A20F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadGazelle01_Swap04_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadGazelle\\RadGazelle_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\albinoeye.BGSM"
+    }
+  ]
+}

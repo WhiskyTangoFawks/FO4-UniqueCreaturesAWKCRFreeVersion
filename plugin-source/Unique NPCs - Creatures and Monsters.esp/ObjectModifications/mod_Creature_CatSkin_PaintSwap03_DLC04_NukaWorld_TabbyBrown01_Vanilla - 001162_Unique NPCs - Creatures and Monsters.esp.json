@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001162:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_CatSkin_PaintSwap03_DLC04_NukaWorld_TabbyBrown01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cat - NukaWorld Brown Tabby - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Cat - NukaWorld Brown Tabby - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "05271D:DLCNukaWorld.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "FormKey": "03E0F3:DLCCoast.esm",
+  "EditorID": "DLC03_GulperSwap03_Glowing01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\Gulper.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\Gulper\\Gulper04.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\GulperGlow.BGEM",
+      "ReplacementMaterial": "actors\\DLC03\\Gulper\\GulperGlow.BGEM"
+    }
+  ]
+}

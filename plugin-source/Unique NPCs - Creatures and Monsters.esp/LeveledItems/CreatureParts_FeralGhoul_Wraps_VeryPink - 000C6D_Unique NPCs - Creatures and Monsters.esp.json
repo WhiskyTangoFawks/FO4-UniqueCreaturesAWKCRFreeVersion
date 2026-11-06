@@ -1,0 +1,22 @@
+{
+  "FormKey": "000C6D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_FeralGhoul_Wraps_VeryPink",
+  "ChanceNone": 0.2,
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0A0751:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "002114:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A02B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Angler01_Core",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00FEEB:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

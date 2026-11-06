@@ -1,0 +1,146 @@
+{
+  "FormKey": "03E3A4:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_EncRadAnt09LargeGlowingAmbushLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 3,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 30
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "8127",
+  "Unknown": 9175,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "028670:Fallout4.esm"
+    },
+    {
+      "Faction": "0EDCE1:Fallout4.esm"
+    },
+    {
+      "Faction": "0431BC:DLCNukaWorld.esm"
+    },
+    {
+      "Faction": "04B063:DLCNukaWorld.esm"
+    }
+  ],
+  "DeathItem": "0138F0:DLCNukaWorld.esm",
+  "Voice": "0138EB:DLCNukaWorld.esm",
+  "DefaultTemplate": "03E3A1:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "TraitTemplate": "03E3A1:DLCNukaWorld.esm",
+    "StatsTemplate": "03E3A1:DLCNukaWorld.esm",
+    "FactionsTemplate": "03E3A1:DLCNukaWorld.esm",
+    "SpellListTemplate": "03E3A1:DLCNukaWorld.esm",
+    "AiDataTemplate": "03E39C:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "03E3A1:DLCNukaWorld.esm",
+    "BaseDataTemplate": "03E3A1:DLCNukaWorld.esm",
+    "InventoryTemplate": "03E3A1:DLCNukaWorld.esm",
+    "ScriptTemplate": "03E3A1:DLCNukaWorld.esm",
+    "DefPackListTemplate": "03E3A1:DLCNukaWorld.esm",
+    "AttackDataTemplate": "03E3A1:DLCNukaWorld.esm",
+    "KeywordsTemplate": "03E3A1:DLCNukaWorld.esm"
+  },
+  "Race": "00CE5E:DLCNukaWorld.esm",
+  "ActorEffect": [
+    "1FE6AC:Fallout4.esm",
+    "21C007:Fallout4.esm",
+    "057072:DLCNukaWorld.esm"
+  ],
+  "AttackRace": "00CE5E:DLCNukaWorld.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 247.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 75.0
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 75,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "001C3D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F971:Fallout4.esm",
+  "CalculatedHealth": 395,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0138F1:DLCNukaWorld.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.2,
+  "NAM7": 0.0,
+  "HeightMax": 1.3,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "00A1AB:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

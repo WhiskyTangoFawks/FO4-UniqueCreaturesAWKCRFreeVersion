@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000C51:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Molerat_PaintSwap01_Core03_DoomBased02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - Core - DoomBased 02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - Core - DoomBased 02"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000C15:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

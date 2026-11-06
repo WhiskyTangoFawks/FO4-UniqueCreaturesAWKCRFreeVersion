@@ -1,0 +1,37 @@
+{
+  "FormKey": "00A192:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04_SkinRadRatTail02_Glowing01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "FX"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "03B8A3:DLCNukaWorld.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00A17C:Unique NPCs - Creatures and Monsters.esp"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "050608:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

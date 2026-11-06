@@ -1,0 +1,15 @@
+{
+  "FormKey": "0828D1:Fallout4.esm",
+  "EditorID": "YaoGuai03_GlowingSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\GlowingBody.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\GlowingFur.BGSM"
+    }
+  ]
+}

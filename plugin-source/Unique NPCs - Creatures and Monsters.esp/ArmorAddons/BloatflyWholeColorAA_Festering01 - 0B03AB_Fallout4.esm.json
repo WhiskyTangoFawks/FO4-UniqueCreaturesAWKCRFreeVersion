@@ -1,0 +1,31 @@
+{
+  "FormKey": "0B03AB:Fallout4.esm",
+  "EditorID": "BloatflyWholeColorAA_Festering01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "Body",
+      "LeftHand",
+      "LeftArmUnderArmor",
+      "FX"
+    ]
+  },
+  "Race": "029463:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Bloatfly\\CharacterAssets\\BloatflySkinny.nif",
+      "Data": "0x0400000006000000000000000400000003000000F8E471136464730063AA7A46218877706464730063AA7A463450ABB06464730038973CEA3DA65C116464730063AA7A4671D5D693646473001CDB88C50F2C2A00646473001CDB88C5A5BD7AC56267736D1E73EAE4BB6857696267736DD550C98A6FF9AB106267656D1E73EAE4"
+    }
+  },
+  "BoneData": {}
+}

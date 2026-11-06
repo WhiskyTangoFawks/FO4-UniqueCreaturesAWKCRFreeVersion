@@ -1,0 +1,32 @@
+{
+  "FormKey": "0247C3:DLCCoast.esm",
+  "EditorID": "DLC03_AAGulper02_Adult",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0247C1:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC03\\Gulper\\CharacterAssets\\Gulper.nif",
+      "Data": "0x0400000009000000000000000400000002000000D2A3384D64647300EA66C7240BCF3E2E64647300EA66C724501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEADA8E9291646473001CDB88C51526EBCE64647300EA66C724CBDFED52646473001CDB88C5C5A530726267736D1708580944FF43A76267736DCA585376"
+    }
+  },
+  "AdditionalRaces": [
+    "04E28E:DLCCoast.esm"
+  ],
+  "FootstepSound": "04F57F:DLCCoast.esm",
+  "ArtObject": "071432:Fallout4.esm",
+  "BoneData": {}
+}

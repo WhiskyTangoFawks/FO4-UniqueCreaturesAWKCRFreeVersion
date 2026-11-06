@@ -1,0 +1,15 @@
+{
+  "FormKey": "0010C1:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingWing01_Core01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\stingwing.bgsm",
+      "ReplacementMaterial": "actors\\stingwing\\stingwing.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "actors\\stingwing\\StingwingWing.BGEM"
+    }
+  ]
+}

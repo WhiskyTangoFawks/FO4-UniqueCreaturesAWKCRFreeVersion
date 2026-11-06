@@ -1,0 +1,16 @@
+{
+  "FormKey": "0D15EE:Fallout4.esm",
+  "EditorID": "BloodBugSwap03c_RedAdult01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugRemap.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugRemap01.BGSM",
+      "ColorRemappingIndex": 1.0
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ReplacementMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ColorRemappingIndex": 1.0
+    }
+  ]
+}

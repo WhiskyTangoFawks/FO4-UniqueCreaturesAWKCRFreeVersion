@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000D2B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Molerat_PaintSwap04_BroodMother04_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - BroodMother - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - BroodMother - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "023D45:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

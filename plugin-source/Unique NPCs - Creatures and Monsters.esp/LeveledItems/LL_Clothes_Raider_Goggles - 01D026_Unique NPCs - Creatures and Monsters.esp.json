@@ -1,0 +1,22 @@
+{
+  "FormKey": "01D026:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL_Clothes_Raider_Goggles",
+  "FormVersion": 71,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Unused": 15171,
+        "Reference": "0787D9:Fallout4.esm",
+        "Count": 1,
+        "Unused2": 3
+      }
+    }
+  ],
+  "EpicLootChance": "03F1E4:Fallout4.esm"
+}

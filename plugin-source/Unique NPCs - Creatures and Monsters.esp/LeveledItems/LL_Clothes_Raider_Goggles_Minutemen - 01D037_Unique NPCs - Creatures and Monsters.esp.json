@@ -1,0 +1,27 @@
+{
+  "FormKey": "01D037:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL_Clothes_Raider_Goggles_Minutemen",
+  "FormVersion": 71,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Unused": 15171,
+        "Reference": "01D026:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "Unused2": 3
+      }
+    }
+  ],
+  "FilterKeywordChances": [
+    {
+      "FilterKeyword": "0016FA:Unique NPCs - Creatures and Monsters.esp",
+      "Chance": 2.3283064370807974E-08
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "FormKey": "00E998:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DeathclawWhole09_Aku_Glowing_DLC04_GlowingQuantum",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Deathclaw\\Hopper31\\Deathclaw_Aku.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "AdditionalRaces": [
+    "00D329:DLCNukaWorld.esm",
+    "00A231:Unique NPCs - Creatures and Monsters.esp",
+    "00EA39:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "FootstepSound": "01FAD4:Fallout4.esm",
+  "ArtObject": "000E1F:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

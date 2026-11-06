@@ -1,0 +1,31 @@
+{
+  "FormKey": "000D9E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai10_GlowingCrystalsAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "HairLong"
+    ]
+  },
+  "Race": "0A0F2F:Fallout4.esm",
+  "Priority": {
+    "Male": 10,
+    "Female": 10
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "actors\\DLC03\\GhoulYaoGuai\\CharacterAssets\\GhoulYaoGuaiGlowing_Parts.nif",
+      "Data": "0x0400000004000000000000000100000001000000C4EE9717646473003587AAF3B93A4D0D646473003587AAF31D829174646473003587AAF3036B4494646473003587AAF3B767DBB96267736D16880204"
+    }
+  },
+  "AdditionalRaces": [
+    "018FE9:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "FootstepSound": "033F20:Fallout4.esm",
+  "BoneData": {}
+}

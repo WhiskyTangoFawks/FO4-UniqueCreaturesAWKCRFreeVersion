@@ -1,0 +1,155 @@
+{
+  "FormKey": "0207E3:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_LvlMirelurkCrab",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 9,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 5
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7103",
+  "Factions": [
+    {
+      "Faction": "019F7E:Fallout4.esm"
+    },
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0207E5:DLCCoast.esm",
+  "Voice": "03614E:Fallout4.esm",
+  "DefaultTemplate": "023AC2:DLCCoast.esm",
+  "LegendaryTemplate": "023AC5:DLCCoast.esm",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "023AC2:DLCCoast.esm",
+    "StatsTemplate": "023AC2:DLCCoast.esm",
+    "FactionsTemplate": "023AC2:DLCCoast.esm",
+    "SpellListTemplate": "023AC2:DLCCoast.esm",
+    "AiDataTemplate": "023AC2:DLCCoast.esm",
+    "AiPackagesTemplate": "023AC2:DLCCoast.esm",
+    "BaseDataTemplate": "023AC2:DLCCoast.esm",
+    "InventoryTemplate": "023AC2:DLCCoast.esm",
+    "ScriptTemplate": "023AC2:DLCCoast.esm",
+    "AttackDataTemplate": "023AC2:DLCCoast.esm",
+    "KeywordsTemplate": "023AC2:DLCCoast.esm"
+  },
+  "Race": "023FFC:Fallout4.esm",
+  "AttackRace": "023FFC:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 25.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 45.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 30.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0986CA:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 2000,
+  "AggroRadiusWarnOrAttack": 1500,
+  "AggroRadiusAttack": 1000,
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "0018A4:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "CalculatedHealth": 1045,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "0F0B87:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.15,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "033F49:Fallout4.esm",
+  "DefaultOutfit": "00125C:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

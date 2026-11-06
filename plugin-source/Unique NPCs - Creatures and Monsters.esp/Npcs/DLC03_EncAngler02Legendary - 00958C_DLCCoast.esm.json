@@ -1,0 +1,163 @@
+{
+  "FormKey": "00958C:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncAngler02Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 37,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 25
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3895",
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "00958A:DLCCoast.esm"
+    }
+  ],
+  "DeathItem": "00958B:DLCCoast.esm",
+  "Voice": "020C2F:DLCCoast.esm",
+  "DefaultTemplate": "009584:DLCCoast.esm",
+  "TemplateActors": {
+    "TraitTemplate": "009584:DLCCoast.esm",
+    "StatsTemplate": "009584:DLCCoast.esm",
+    "FactionsTemplate": "009584:DLCCoast.esm",
+    "AiDataTemplate": "009584:DLCCoast.esm",
+    "AiPackagesTemplate": "009584:DLCCoast.esm",
+    "InventoryTemplate": "009584:DLCCoast.esm",
+    "ScriptTemplate": "009584:DLCCoast.esm",
+    "DefPackListTemplate": "009584:DLCCoast.esm",
+    "AttackDataTemplate": "009584:DLCCoast.esm"
+  },
+  "Race": "00FEEA:DLCCoast.esm",
+  "ActorEffect": [
+    "1423A4:Fallout4.esm",
+    "1FA242:Fallout4.esm",
+    "21C007:Fallout4.esm"
+  ],
+  "AttackRace": "00FEEA:DLCCoast.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 800.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 70.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 135.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "048EC7:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "049BA3:DLCCoast.esm",
+        "Count": 100
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "04D3A0:DLCCoast.esm",
+    "1C5020:Fallout4.esm",
+    "009589:DLCCoast.esm",
+    "1F31B7:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "001C2E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Glowing Angler"
+  },
+  "CalculatedHealth": 420,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04AED9:DLCCoast.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.05,
+  "Weight": {
+    "Thin": 0.05,
+    "Muscular": 0.05,
+    "Fat": 0.9
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "056F64:DLCCoast.esm",
+  "DefaultOutfit": "000EE6:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

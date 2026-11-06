@@ -1,0 +1,11 @@
+{
+  "FormKey": "1999F6:Fallout4.esm",
+  "EditorID": "Mirelurk03_KillClawSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\KillClaw.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "FormKey": "036148:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinMoleratHairBack",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "HairLong"
+    ]
+  },
+  "Race": "01D810:Fallout4.esm",
+  "Keywords": [
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "036147:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000C4F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Molerat_PaintSwap02_Carnivore03_DoomBased02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - Carnivore - DoomBased 02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - Carnivore - DoomBased 02"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000C17:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

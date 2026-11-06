@@ -1,0 +1,165 @@
+{
+  "FormKey": "0015EF:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncRaiderDog06_Raider_Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 31,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 0.95
+  },
+  "CalcMinLevel": 21,
+  "CalcMaxLevel": 48,
+  "DispositionBase": 35,
+  "UseTemplateActors": "7996",
+  "Factions": [
+    {
+      "Faction": "01CBED:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6B:Fallout4.esm",
+  "Voice": "19433E:Fallout4.esm",
+  "DefaultTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp",
+  "TemplateActors": {
+    "FactionsTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp",
+    "SpellListTemplate": "0015EA:Unique NPCs - Creatures and Monsters.esp",
+    "AiDataTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp",
+    "AiPackagesTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp",
+    "InventoryTemplate": "1CF28C:Fallout4.esm",
+    "ScriptTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp",
+    "DefPackListTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp",
+    "AttackDataTemplate": "019818:Unique NPCs - Creatures and Monsters.esp",
+    "KeywordsTemplate": "0015E8:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Race": "187AF9:Fallout4.esm",
+  "ActorEffect": [
+    "1FA242:Fallout4.esm"
+  ],
+  "CombatOverridePackageList": "0782A7:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 350.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 80.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 35.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "024593:Fallout4.esm",
+    "1909D7:Fallout4.esm",
+    "00187D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001D17:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Swap"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001D17:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Attack Dog"
+  },
+  "CalculatedHealth": 460,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 194,
+  "HairColor": "0A042D:Fallout4.esm",
+  "CombatStyle": "03F2F2:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.4,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38,
+    "Fat": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1A5CF0:Fallout4.esm",
+  "DefaultOutfit": "187AFD:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

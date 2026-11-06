@@ -1,0 +1,18 @@
+{
+  "FormKey": "0011D4:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw07_ChameleonRed_jimhsu",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\Deathclaw\\DeathclawChameleonMeatballBlueRed_jimhsu.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\Deathclaw\\DeathclawChameleonBase.BGSM",
+      "ReplacementMaterial": "Actors\\Deathclaw\\DeathclawChameleonBase_jimhsu.BGSM"
+    },
+    {
+      "OriginalMaterial": "Actors\\Deathclaw\\DeathclawChemeleonGreen.BGEM",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawChemeleonRed_jimhsu.BGEM"
+    }
+  ]
+}

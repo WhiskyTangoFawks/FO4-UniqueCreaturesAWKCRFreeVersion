@@ -1,0 +1,15 @@
+{
+  "FormKey": "03D415:Fallout4.esm",
+  "EditorID": "RadStag04_RabidCorruptedSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\corrupted.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\corruptedEye.BGSM"
+    }
+  ]
+}

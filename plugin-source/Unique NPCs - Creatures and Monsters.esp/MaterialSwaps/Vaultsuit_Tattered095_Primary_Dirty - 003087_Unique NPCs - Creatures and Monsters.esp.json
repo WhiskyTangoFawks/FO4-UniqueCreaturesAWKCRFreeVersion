@@ -1,0 +1,10 @@
+{
+  "FormKey": "003087:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Vaultsuit_Tattered095_Primary_Dirty",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "clothes\\vaultsuit\\vaultsuit111tattered.bgsm",
+      "ReplacementMaterial": "clothes\\vaultsuit\\VaultSuit95tattered.BGSM"
+    }
+  ]
+}

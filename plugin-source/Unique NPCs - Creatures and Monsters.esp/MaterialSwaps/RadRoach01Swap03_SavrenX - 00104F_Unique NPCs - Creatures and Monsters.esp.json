@@ -1,0 +1,15 @@
+{
+  "FormKey": "00104F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadRoach01Swap03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radroach\\radroach1.bgsm",
+      "ReplacementMaterial": "actors\\radroach\\Radroach1_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radroach\\RadroachWingAlpha01.BGEM",
+      "ReplacementMaterial": "actors\\radroach\\RadroachWingAlpha01_SavrenX.BGSM"
+    }
+  ]
+}

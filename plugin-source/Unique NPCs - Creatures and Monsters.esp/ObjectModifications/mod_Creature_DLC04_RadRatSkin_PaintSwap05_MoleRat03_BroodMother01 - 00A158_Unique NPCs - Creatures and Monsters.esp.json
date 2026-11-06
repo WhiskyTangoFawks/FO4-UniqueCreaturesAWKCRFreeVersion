@@ -1,0 +1,35 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A158:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC04_RadRatSkin_PaintSwap05_MoleRat03_BroodMother01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRat - MoleRat BroodMother - Thirdstorm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRat - MoleRat BroodMother - Thirdstorm"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C40:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "ForcedInventory",
+      "Step": 1.0,
+      "Record": "00A195:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    },
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 2.0,
+      "Record": "00A0C8:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

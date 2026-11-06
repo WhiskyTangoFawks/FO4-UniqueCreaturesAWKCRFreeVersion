@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000E53:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadStag_PaintSwap04_Rabid03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - Rabid - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - Rabid - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018AB:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "0010BC:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

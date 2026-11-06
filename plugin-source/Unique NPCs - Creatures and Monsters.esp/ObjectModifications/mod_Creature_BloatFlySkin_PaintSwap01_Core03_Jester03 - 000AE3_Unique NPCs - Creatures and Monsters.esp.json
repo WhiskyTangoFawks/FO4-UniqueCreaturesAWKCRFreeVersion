@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000AE3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_BloatFlySkin_PaintSwap01_Core03_Jester03",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "BloatFly - Jester 02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "BloatFly - Jester 02"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00188E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000842:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

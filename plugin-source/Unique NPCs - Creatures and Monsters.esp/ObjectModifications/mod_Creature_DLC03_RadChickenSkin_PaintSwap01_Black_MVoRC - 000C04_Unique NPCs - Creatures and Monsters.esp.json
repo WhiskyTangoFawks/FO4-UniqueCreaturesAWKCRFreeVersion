@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000C04:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_RadChickenSkin_PaintSwap01_Black_MVoRC",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadChickenSkin - Black - MVoRC"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadChickenSkin - Black - MVoRC"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C33:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001276:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

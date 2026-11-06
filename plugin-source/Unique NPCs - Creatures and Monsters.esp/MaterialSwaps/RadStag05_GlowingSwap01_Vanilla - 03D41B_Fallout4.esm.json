@@ -1,0 +1,15 @@
+{
+  "FormKey": "03D41B:Fallout4.esm",
+  "EditorID": "RadStag05_GlowingSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\glowing.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\glowing.bgsm"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "FormKey": "0544CB:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "LvlRadRoachAmbush",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "MasterAmbushActorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "ambushOnTrigger",
+            "Data": true
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-18, -32, 0",
+    "Second": "18, 32, 33"
+  },
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 1
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7343",
+  "Unknown": 1307,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "028670:Fallout4.esm"
+    },
+    {
+      "Faction": "0EDCE1:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "04D8F9:Fallout4.esm",
+  "Voice": "0480FC:Fallout4.esm",
+  "DefaultTemplate": "16CA45:Fallout4.esm",
+  "LegendaryTemplate": "00A2FB:Unique NPCs - Creatures and Monsters.esp",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "16CA45:Fallout4.esm",
+    "StatsTemplate": "16CA45:Fallout4.esm",
+    "FactionsTemplate": "16CA45:Fallout4.esm",
+    "SpellListTemplate": "16CA45:Fallout4.esm",
+    "AiPackagesTemplate": "16CA45:Fallout4.esm",
+    "BaseDataTemplate": "16CA45:Fallout4.esm",
+    "DefPackListTemplate": "16CA45:Fallout4.esm",
+    "AttackDataTemplate": "16CA45:Fallout4.esm",
+    "KeywordsTemplate": "16CA45:Fallout4.esm"
+  },
+  "Race": "04716C:Fallout4.esm",
+  "AttackRace": "04716C:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "001885:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F971:Fallout4.esm",
+  "CalculatedHealth": 3,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04A094:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.5,
+  "NAM7": 0.0,
+  "HeightMax": 1.45,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "000FA0:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

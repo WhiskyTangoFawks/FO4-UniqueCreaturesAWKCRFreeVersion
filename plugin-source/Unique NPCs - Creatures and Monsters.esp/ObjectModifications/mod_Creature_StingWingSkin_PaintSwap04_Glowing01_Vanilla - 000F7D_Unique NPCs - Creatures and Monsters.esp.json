@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F7D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_StingWingSkin_PaintSwap04_Glowing01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Glowing - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Glowing - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "1E03CB:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

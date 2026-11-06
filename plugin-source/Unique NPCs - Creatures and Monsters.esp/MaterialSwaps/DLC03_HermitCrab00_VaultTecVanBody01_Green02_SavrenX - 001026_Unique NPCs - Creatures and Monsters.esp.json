@@ -1,0 +1,11 @@
+{
+  "FormKey": "001026:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_HermitCrab00_VaultTecVanBody01_Green02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Hermit\\hermitvan.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\hermitvan_SavrenX.BGSM"
+    }
+  ]
+}

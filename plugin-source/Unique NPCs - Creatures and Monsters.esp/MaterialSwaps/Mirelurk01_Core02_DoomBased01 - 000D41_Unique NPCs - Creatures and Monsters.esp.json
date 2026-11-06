@@ -1,0 +1,10 @@
+{
+  "FormKey": "000D41:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Mirelurk01_Core02_DoomBased01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\Shell_DoomBased01.BGSM"
+    }
+  ]
+}

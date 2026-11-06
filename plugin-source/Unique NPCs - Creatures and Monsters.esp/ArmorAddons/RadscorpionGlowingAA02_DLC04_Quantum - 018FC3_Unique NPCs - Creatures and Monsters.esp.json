@@ -1,0 +1,31 @@
+{
+  "FormKey": "018FC3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadscorpionGlowingAA02_DLC04_Quantum",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "0636AB:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Radscorpion\\CharacterAssets\\Radscorpion.nif"
+    },
+    "Female": {
+      "File": "Actors\\Radscorpion\\CharacterAssets\\Radscorpion.nif"
+    }
+  },
+  "FootstepSound": "13A2AB:Fallout4.esm",
+  "ArtObject": "018FC6:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

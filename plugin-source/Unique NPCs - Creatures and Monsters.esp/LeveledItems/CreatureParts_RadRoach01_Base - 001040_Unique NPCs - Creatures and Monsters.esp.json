@@ -1,0 +1,14 @@
+{
+  "FormKey": "001040:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_RadRoach01_Base",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0475DD:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

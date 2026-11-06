@@ -1,0 +1,19 @@
+{
+  "FormKey": "000D65:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Molerat03_Glowing03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\hairs.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\hairsglowing_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "actors\\molerat\\glowingrat_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\teeth.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\teeth_SavrenX.BGSM"
+    }
+  ]
+}

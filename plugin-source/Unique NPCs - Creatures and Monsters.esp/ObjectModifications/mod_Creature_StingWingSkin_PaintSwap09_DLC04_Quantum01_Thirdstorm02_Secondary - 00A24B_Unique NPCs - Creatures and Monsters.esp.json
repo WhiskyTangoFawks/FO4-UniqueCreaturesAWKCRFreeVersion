@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A24B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_StingWingSkin_PaintSwap09_DLC04_Quantum01_Thirdstorm02_Secondary",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Glowing Quantum - Thirdstorm"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "StingWing - Glowing Quantum - Thirdstorm"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001135:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

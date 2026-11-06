@@ -1,0 +1,19 @@
+{
+  "FormKey": "023D06:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Molerat02_Carnivore02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\hairs.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\hairs_Carnivore_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "actors\\molerat\\carnivore_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\teeth.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\teeth.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "FormKey": "002E50:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL0_DogGearSet_Minutemen",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01CF1A:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "ChanceNone": 0.2
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01CF42:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "ChanceNone": 0.2
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01CF43:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "ChanceNone": 0.2
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01D379:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1,
+        "ChanceNone": 0.75
+      }
+    }
+  ]
+}

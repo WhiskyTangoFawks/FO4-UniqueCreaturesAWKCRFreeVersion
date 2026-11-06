@@ -1,0 +1,11 @@
+{
+  "FormKey": "03E0F2:DLCCoast.esm",
+  "EditorID": "DLC03_GulperSwap01_Newt01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\Gulper.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\Gulper\\Gulper03.BGSM"
+    }
+  ]
+}

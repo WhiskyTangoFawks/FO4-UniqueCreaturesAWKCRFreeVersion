@@ -1,0 +1,18 @@
+{
+  "FormKey": "0540C9:DLCCoast.esm",
+  "EditorID": "DLC03_Angler03_Albino01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Angler.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\albino.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Barnacles.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\barnaclesAlbino.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\eyes.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\eyesAlbino.BGSM"
+    }
+  ]
+}

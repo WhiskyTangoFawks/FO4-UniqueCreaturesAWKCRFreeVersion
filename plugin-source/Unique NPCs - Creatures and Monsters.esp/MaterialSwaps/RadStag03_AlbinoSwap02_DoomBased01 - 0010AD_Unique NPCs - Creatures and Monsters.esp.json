@@ -1,0 +1,15 @@
+{
+  "FormKey": "0010AD:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadStag03_AlbinoSwap02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\Radstag\\albino_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "Actors\\Radstag\\albinoeye_Doombased01.BGSM"
+    }
+  ]
+}

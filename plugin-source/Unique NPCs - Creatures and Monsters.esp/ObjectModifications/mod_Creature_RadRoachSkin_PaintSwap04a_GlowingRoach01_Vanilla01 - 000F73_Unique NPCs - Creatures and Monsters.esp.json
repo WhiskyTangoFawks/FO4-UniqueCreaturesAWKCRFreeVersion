@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F73:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadRoachSkin_PaintSwap04a_GlowingRoach01_Vanilla01",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Glowing Roach - Vanilla 01"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Glowing Roach - Vanilla 01"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001885:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 1.0,
+      "Record": "22CB76:Fallout4.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

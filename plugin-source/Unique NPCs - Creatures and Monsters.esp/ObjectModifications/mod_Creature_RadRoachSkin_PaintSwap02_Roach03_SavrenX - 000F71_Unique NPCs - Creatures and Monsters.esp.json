@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000F71:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadRoachSkin_PaintSwap02_Roach03_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Roach 02 - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach - Roach 02 - SavrenX"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001885:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Step": 1.0,
+      "Record": "001050:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

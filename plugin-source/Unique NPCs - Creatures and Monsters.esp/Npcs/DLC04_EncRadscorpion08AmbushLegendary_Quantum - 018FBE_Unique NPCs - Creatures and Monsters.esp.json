@@ -1,0 +1,174 @@
+{
+  "FormKey": "018FBE:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_EncRadscorpion08AmbushLegendary_Quantum",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 96,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 28,
+  "CalcMaxLevel": 35,
+  "DispositionBase": 35,
+  "UseTemplateActors": "3878",
+  "Factions": [
+    {
+      "Faction": "020B89:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "074D11:Fallout4.esm",
+  "Voice": "0636A5:Fallout4.esm",
+  "DefaultTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+  "TemplateActors": {
+    "StatsTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+    "FactionsTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+    "AiPackagesTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+    "InventoryTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+    "ScriptTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+    "DefPackListTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp",
+    "AttackDataTemplate": "018FC7:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Race": "0636AB:Fallout4.esm",
+  "ActorEffect": [
+    "1FE6B6:Fallout4.esm"
+  ],
+  "FarAwayModel": "018FC2:Unique NPCs - Creatures and Monsters.esp",
+  "AttackRace": "0636AB:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 300.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 120.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 800.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 115.0
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusWarnOrAttack": 3000,
+  "AggroRadiusAttack": 1024,
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "115EB6:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "00188D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001E60:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001E60:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "023D76:Unique NPCs - Creatures and Monsters.esp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Quantum Radscorpion"
+  },
+  "CalculatedHealth": 1115,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 63,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0636A6:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.25,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1443D8:Fallout4.esm",
+  "DefaultOutfit": "000FA9:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

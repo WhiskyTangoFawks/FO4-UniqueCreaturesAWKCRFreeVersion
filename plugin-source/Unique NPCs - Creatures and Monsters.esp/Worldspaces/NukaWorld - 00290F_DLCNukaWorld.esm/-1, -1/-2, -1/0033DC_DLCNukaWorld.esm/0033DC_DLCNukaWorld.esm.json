@@ -1,0 +1,221 @@
+{
+  "FormKey": "0033DC:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8501,
+  "InPreVisFileOf": "00339A:DLCNukaWorld.esm",
+  "PreCombinedFilesTimestamp": 8501,
+  "Grid": {
+    "Point": "-10, -1"
+  },
+  "WaterHeight": 3.4028235E+38,
+  "Regions": [
+    "00B907:DLCNukaWorld.esm",
+    "028A27:DLCNukaWorld.esm"
+  ],
+  "PhysicsReferences": [
+    "02F7C1:DLCNukaWorld.esm"
+  ],
+  "CombinedMeshes": [
+    425316049,
+    524771173,
+    563641934,
+    662107564,
+    850632099,
+    942779081,
+    1499057873,
+    1735849388,
+    2809591212,
+    3090262729
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "02F6E3:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01E22B:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02D620:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01E076:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "01E15F:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01E13D:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02D619:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F6DA:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02D61B:DLCNukaWorld.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "02F76F:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01E141:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01E22C:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01E16D:DLCNukaWorld.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "01E13B:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02D613:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02D618:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F6DB:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02D61A:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F76E:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01E16E:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01E142:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01E22D:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01E140:DLCNukaWorld.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "01E160:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F64B:DLCNukaWorld.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "01CC40:DLCNukaWorld.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "02D621:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01CC3B:DLCNukaWorld.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "01E13E:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02F6BB:DLCNukaWorld.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "01E13C:DLCNukaWorld.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "02F6BA:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02F693:DLCNukaWorld.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01E1D0:DLCNukaWorld.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01E231:DLCNukaWorld.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "01E13F:DLCNukaWorld.esm",
+      "CombinedMesh": 662107564
+    }
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "043228:DLCNukaWorld.esm",
+      "Base": "00A2AA:Unique NPCs - Creatures and Monsters.esp",
+      "LevelModifier": "Hard",
+      "LinkedReferences": [
+        {
+          "Reference": "04322B:DLCNukaWorld.esm"
+        },
+        {
+          "KeywordOrReference": "02C967:Fallout4.esm",
+          "Reference": "04322A:DLCNukaWorld.esm"
+        },
+        {
+          "KeywordOrReference": "066510:Fallout4.esm",
+          "Reference": "04322A:DLCNukaWorld.esm"
+        },
+        {
+          "KeywordOrReference": "1812F6:Fallout4.esm",
+          "Reference": "05367C:DLCNukaWorld.esm"
+        }
+      ],
+      "ActivateParents": {
+        "Parents": [
+          {
+            "Reference": "043229:DLCNukaWorld.esm"
+          }
+        ]
+      },
+      "LocationReference": "008060:DLCNukaWorld.esm",
+      "Position": "-40463.242, -3923.4985, 2937.0757",
+      "Rotation": "0, 0, 4.712391"
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

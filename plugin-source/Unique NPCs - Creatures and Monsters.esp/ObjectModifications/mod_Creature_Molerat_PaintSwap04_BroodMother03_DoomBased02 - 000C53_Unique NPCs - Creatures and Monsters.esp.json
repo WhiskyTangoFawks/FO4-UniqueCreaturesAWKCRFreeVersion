@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000C53:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Molerat_PaintSwap04_BroodMother03_DoomBased02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - BroodMother - DoomBased 02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Molerat - BroodMother - DoomBased 02"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000C13:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

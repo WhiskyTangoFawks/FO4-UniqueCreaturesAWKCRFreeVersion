@@ -1,0 +1,15 @@
+{
+  "FormKey": "001139:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Stingwing05_Chaser03_SavrenX01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\stingwing.bgsm",
+      "ReplacementMaterial": "actors\\stingwing\\StingWing03_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "actors\\stingwing\\StingwingWing03_SavrenX.BGEM"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "FormKey": "000818:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DogMeat04_Jester-Doge",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBody.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBody_Jester_Doge.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBodyFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBodyFur_Jester_Doge.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatEyes_Jester_Doge.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHead.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHead_Jester_Doge.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHeadFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHeadFur_Jester_Doge.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E15:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GlowingRadroachAO_GAEM",
+  "Model": {
+    "File": "glow\\glowS.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

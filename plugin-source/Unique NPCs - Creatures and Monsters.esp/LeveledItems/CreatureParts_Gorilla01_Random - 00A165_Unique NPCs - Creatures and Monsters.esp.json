@@ -1,0 +1,28 @@
+{
+  "FormKey": "00A165:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_Gorilla01_Random",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0D9805:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0D9805:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0D9805:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

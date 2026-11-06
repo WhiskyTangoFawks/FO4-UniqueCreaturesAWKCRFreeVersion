@@ -1,0 +1,21 @@
+{
+  "FormKey": "00D328:DLCNukaWorld.esm",
+  "EditorID": "SkinDeathclaw09_DLC04_GlowingQuantum",
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00D329:DLCNukaWorld.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00D327:DLCNukaWorld.esm"
+    }
+  ],
+  "Unused": "0x000000"
+}

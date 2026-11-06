@@ -1,0 +1,33 @@
+{
+  "FormKey": "00A194:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC04_SkinRadRatTail04_MoleRat02_Carnivore01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Body",
+      "FX"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00C607:DLCNukaWorld.esm"
+    },
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00A17E:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "001042:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_RadRoach03_Glowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "22CB59:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "FormKey": "00E8DA:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "DLC03_RadRabbit_Jackalope_Papilloma04",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "ObjectBounds": {
+    "First": "-7, -6, 0",
+    "Second": "7, 11, 13"
+  },
+  "PreviewTransform": "248D6A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Jackalope_Papilloma 04"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "Armor\\ArmyFatigues\\HelmetGO.nif",
+        "Data": "0x040000000300000000000000010000000100000031023B6F6464730035B4D071E86E3D0C6464730035B4D071F687E8EC6464730035B4D0718AEB06196267736D74531FF3"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Headband"
+    ]
+  },
+  "Race": "03DDDE:DLCCoast.esm",
+  "Keywords": [
+    "23D317:Fallout4.esm",
+    "10C418:Fallout4.esm"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00E8D2:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "Weight": 0.1,
+  "ArmorRating": 10,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "000A33:Unique NPCs - Creatures and Monsters.esp",
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

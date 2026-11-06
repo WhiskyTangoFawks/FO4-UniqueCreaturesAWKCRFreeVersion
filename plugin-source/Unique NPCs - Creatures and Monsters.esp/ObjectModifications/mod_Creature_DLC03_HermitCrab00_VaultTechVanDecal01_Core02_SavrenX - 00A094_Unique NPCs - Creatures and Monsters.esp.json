@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A094:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_HermitCrab00_VaultTechVanDecal01_Core02_SavrenX",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "VaultTech Van Decal - Lobster Grill - SavrenX"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "VaultTech Van Decal - Lobster Grill - SavrenX"
+  },
+  "AttachPoint": "000CC5:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "002D39:Unique NPCs - Creatures and Monsters.esp",
+    "001C31:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00102D:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

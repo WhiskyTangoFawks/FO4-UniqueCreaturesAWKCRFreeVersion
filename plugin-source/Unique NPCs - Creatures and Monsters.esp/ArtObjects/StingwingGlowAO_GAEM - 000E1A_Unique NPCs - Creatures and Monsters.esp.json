@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E1A:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingwingGlowAO_GAEM",
+  "Model": {
+    "File": "glow\\glowS - float.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

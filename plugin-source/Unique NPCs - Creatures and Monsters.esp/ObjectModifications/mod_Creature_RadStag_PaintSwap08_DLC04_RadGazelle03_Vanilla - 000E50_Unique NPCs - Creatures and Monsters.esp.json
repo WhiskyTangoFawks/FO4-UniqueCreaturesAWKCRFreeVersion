@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000E50:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_RadStag_PaintSwap08_DLC04_RadGazelle03_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - RadGazelle 02 - Vanilla [Unreleased]"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadStag - RadGazelle 02 - Vanilla [Unreleased]"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0018AB:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00111D:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "000F38:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkKingSwap04_Albino_Thirdstorm",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\body_Albino.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\eyes.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\eyes_Albino.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\fins_Albino.BGSM"
+    }
+  ]
+}

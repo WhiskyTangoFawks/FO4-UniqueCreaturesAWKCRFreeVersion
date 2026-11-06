@@ -1,0 +1,19 @@
+{
+  "FormKey": "000D37:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkKingSwap02_Deep02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyDeep_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\eyes.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\eyesDeep_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsDeep_DoomBased01.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "FormKey": "1CF296:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncRaiderDog02_Raider",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "CalcForEachTemplate"
+  ],
+  "XpValueOffset": 12,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 7
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "8125",
+  "Unknown": 27506,
+  "Factions": [
+    {
+      "Faction": "01CBED:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6B:Fallout4.esm",
+  "Voice": "19433E:Fallout4.esm",
+  "DefaultTemplate": "1CF28C:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "1CF28C:Fallout4.esm",
+    "FactionsTemplate": "1CF28C:Fallout4.esm",
+    "SpellListTemplate": "1CF28C:Fallout4.esm",
+    "AiDataTemplate": "1CF28C:Fallout4.esm",
+    "AiPackagesTemplate": "1CF28C:Fallout4.esm",
+    "BaseDataTemplate": "1CF28C:Fallout4.esm",
+    "InventoryTemplate": "1CF28C:Fallout4.esm",
+    "ScriptTemplate": "1CF28C:Fallout4.esm",
+    "DefPackListTemplate": "1CF28C:Fallout4.esm",
+    "AttackDataTemplate": "019818:Unique NPCs - Creatures and Monsters.esp",
+    "KeywordsTemplate": "1CF28C:Fallout4.esm"
+  },
+  "Race": "187AF9:Fallout4.esm",
+  "CombatOverridePackageList": "0782A7:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 15.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 10.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "024593:Fallout4.esm",
+    "1909D7:Fallout4.esm",
+    "00187D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001D17:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Swap"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001D17:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Attack Dog"
+  },
+  "CalculatedHealth": 80,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 194,
+  "HairColor": "0A042D:Fallout4.esm",
+  "CombatStyle": "03F2F2:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.4,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38,
+    "Fat": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "1A5CF0:Fallout4.esm",
+  "DefaultOutfit": "187AFD:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

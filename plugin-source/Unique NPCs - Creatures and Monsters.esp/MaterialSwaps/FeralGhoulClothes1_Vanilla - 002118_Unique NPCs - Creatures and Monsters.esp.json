@@ -1,0 +1,19 @@
+{
+  "FormKey": "002118:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "FeralGhoulClothes1_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\FeralGhoulClothes2.BGSM",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulClothes2.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\fgclothes1.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes2.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\fgclothes2.bgsm"
+    }
+  ]
+}

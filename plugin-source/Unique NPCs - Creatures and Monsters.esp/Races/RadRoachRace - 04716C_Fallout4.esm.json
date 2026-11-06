@@ -1,0 +1,571 @@
+{
+  "FormKey": "04716C:Fallout4.esm",
+  "EditorID": "RadRoachRace",
+  "AnimationSound": "1A6107:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadRoach"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "ActorEffect": [
+    "1CCDA3:Fallout4.esm"
+  ],
+  "Skin": "0475DD:Fallout4.esm",
+  "BipedBodyTemplate": {},
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "02866C:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.03
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "Playable",
+    "TiltFrontBack",
+    "TiltLeftRight",
+    "Walks",
+    "NoCombatInWater",
+    "CantOpenDoors",
+    "DontShowWeaponBlood",
+    "UseAdvancedAvoidance",
+    "HeadAxisBit1",
+    "Ungendered",
+    "0x400000000000",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 1.0,
+  "DecelerationRate": 1.0,
+  "Unknown": "0xFFFFFFFFFFFFFFFF",
+  "AngularAccelerationRate": 0.25,
+  "AngularTolerance": 5.0,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "XPValue": 2,
+  "SeverableDecalCount": 1,
+  "ExplodableDecalCount": 1,
+  "SeverableExplosion": "0824EF:Fallout4.esm",
+  "SeverableImpactDataSet": "0C32CD:Fallout4.esm",
+  "ExplodableExplosion": "0824EF:Fallout4.esm",
+  "ExplodableImpactDataSet": "0C32CD:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\RadRoach\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\Molerat\\CharacterAssets\\Skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "0480FC:Fallout4.esm",
+    "Female": "013ADD:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1139,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 0.1,
+        "Chance": 0.2,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.1,
+        "Chance": 0.2,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.25,
+        "Chance": 0.25,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.25,
+        "Chance": 0.25,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4_Mirrored"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanMale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "0475E0:Fallout4.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\RadRoach\\RadRoachProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\Molerat\\MoleratProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "022956:Fallout4.esm",
+  "MeatCapTextureSet": "07D6B5:Fallout4.esm",
+  "CollarTextureSet": "0C32D2:Fallout4.esm",
+  "SoundOpenCorpse": "0A5013:Fallout4.esm",
+  "SoundCloseCorpse": "0A5014:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": "Spit"
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": "FX"
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Spell",
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "0C2C34:Fallout4.esm",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "Aah"
+    },
+    "BigAah_LipDST": {
+      "Name": "BigAah"
+    },
+    "BMP_LipEee": {
+      "Name": "BMP"
+    },
+    "ChJSh_LipFV": {
+      "Name": "ChJSh"
+    },
+    "DST_LipK": {
+      "Name": "DST"
+    },
+    "Eee_LipL": {
+      "Name": "Eee"
+    },
+    "Eh_LipR": {
+      "Name": "Eh"
+    },
+    "FV_LipTh": {
+      "Name": "FV"
+    },
+    "I": {
+      "Name": "I"
+    },
+    "K": {
+      "Name": "K"
+    },
+    "N": {
+      "Name": "N"
+    },
+    "Oh": {
+      "Name": "Oh"
+    },
+    "OohQ": {
+      "Name": "OohQ"
+    },
+    "R": {
+      "Name": "R"
+    },
+    "Th": {
+      "Name": "th"
+    },
+    "W": {
+      "Name": "W"
+    }
+  },
+  "BaseMovementDefault": "049493:Fallout4.esm",
+  "Subgraphs": [
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\RadroachSharedCoreWrappingBehavior.hkx",
+      "AnimationPaths": [
+        "Actors\\RadRoach\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "054BD4:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadRoach\\Animations\\AmbushBaseBoard",
+        "Actors\\RadRoach\\Animations"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureBehavior.hkx",
+      "TargetKeywords": [
+        "0B3D85:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadRoach\\Animations\\AmbushWall",
+        "Actors\\RadRoach\\Animations"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "0EF247:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadRoach\\Animations\\AmbushWall_IND",
+        "Actors\\RadRoach\\Animations"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "249E74:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadRoach\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\SingleAnimFurniture.hkx",
+      "TargetKeywords": [
+        "249E76:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\RadRoach\\Animations"
+      ],
+      "Role": "Idle"
+    }
+  ],
+  "IdleChatterTimeMin": 3.0,
+  "IdleChatterTimeMax": 8.0,
+  "DialogueQuest": "04918E:Fallout4.esm",
+  "BoneData": {}
+}

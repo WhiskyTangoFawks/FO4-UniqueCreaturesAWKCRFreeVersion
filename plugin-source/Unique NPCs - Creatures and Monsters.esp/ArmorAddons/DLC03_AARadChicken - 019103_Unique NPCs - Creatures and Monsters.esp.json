@@ -1,0 +1,26 @@
+{
+  "FormKey": "019103:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_AARadChicken",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03FD66:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Jets\\RadChicken\\Chook3.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "04B9CC:DLCCoast.esm",
+  "BoneData": {}
+}

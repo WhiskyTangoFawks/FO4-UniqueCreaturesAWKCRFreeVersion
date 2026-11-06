@@ -1,0 +1,15 @@
+{
+  "FormKey": "000C1D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai04_LumberingSwap03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\bodyLumbering_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\furLumbering_SavrenX.BGSM"
+    }
+  ]
+}

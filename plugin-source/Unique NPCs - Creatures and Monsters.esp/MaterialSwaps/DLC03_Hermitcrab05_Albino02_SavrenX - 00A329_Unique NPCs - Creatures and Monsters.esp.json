@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A329:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Hermitcrab05_Albino02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Hermit\\hermit.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\hermit_albino_SavrenX.BGSM"
+    }
+  ]
+}

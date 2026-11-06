@@ -1,0 +1,11 @@
+{
+  "FormKey": "1999FD:Fallout4.esm",
+  "EditorID": "Mirelurk04_GlowSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\Glowing.BGSM"
+    }
+  ]
+}

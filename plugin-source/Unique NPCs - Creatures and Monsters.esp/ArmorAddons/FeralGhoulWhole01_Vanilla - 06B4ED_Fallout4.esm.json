@@ -1,0 +1,32 @@
+{
+  "FormKey": "06B4ED:Fallout4.esm",
+  "EditorID": "FeralGhoulWhole01_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Feralghoul\\CharacterAssets\\FeralGhoulBase_Thirdstorm.nif",
+      "Data": "0x04000000050000000000000002000000020000005B78415964647300204745698214473A6464730020474569BF79ECA764647300BE643C4C9CFD92DA646473002047456971D5D693646473001CDB88C506640F666267736D7B88DB0C0C414C276267736D7B88DB0C"
+    },
+    "Female": {
+      "File": "Actors\\Feralghoul\\CharacterAssets\\FeralGhoulBase_Thirdstorm.nif",
+      "Data": "0x04000000050000000000000002000000020000005B78415964647300204745698214473A6464730020474569BF79ECA764647300BE643C4C9CFD92DA646473002047456971D5D693646473001CDB88C506640F666267736D7B88DB0C0C414C276267736D7B88DB0C"
+    }
+  },
+  "FootstepSound": "098180:Fallout4.esm",
+  "BoneData": {}
+}

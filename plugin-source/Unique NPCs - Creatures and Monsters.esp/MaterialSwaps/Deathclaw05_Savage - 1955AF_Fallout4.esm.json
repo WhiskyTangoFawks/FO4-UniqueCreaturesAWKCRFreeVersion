@@ -1,0 +1,10 @@
+{
+  "FormKey": "1955AF:Fallout4.esm",
+  "EditorID": "Deathclaw05_Savage",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawSavage.BGSM"
+    }
+  ]
+}

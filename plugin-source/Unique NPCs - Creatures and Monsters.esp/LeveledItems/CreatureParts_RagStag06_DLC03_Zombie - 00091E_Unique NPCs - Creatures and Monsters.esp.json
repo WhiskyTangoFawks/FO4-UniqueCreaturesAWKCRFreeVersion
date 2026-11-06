@@ -1,0 +1,35 @@
+{
+  "FormKey": "00091E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_RagStag06_DLC03_Zombie",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "07ED1B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "07ED1B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01AC43:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "01AC43:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

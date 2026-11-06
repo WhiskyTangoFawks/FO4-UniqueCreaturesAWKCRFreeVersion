@@ -1,0 +1,42 @@
+{
+  "MutagenObjectType": "ObjectModification",
+  "FormKey": "00183E:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 128,
+  "EditorID": "modcol_ColorSwaps_color_FeralGhoul_ReaverArmor_Secondary",
+  "Fallout4MajorRecordFlags": [
+    "0x80"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "Includes": [
+    {
+      "Mod": "000B77:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000BD1:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "000BD0:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    },
+    {
+      "Mod": "023CFF:Unique NPCs - Creatures and Monsters.esp",
+      "MinimumLevel": 1,
+      "DoNotUseAll": true
+    }
+  ],
+  "TargetOmodKeywords": [
+    "00183A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "MajorFlags": [
+    "0x80"
+  ]
+}

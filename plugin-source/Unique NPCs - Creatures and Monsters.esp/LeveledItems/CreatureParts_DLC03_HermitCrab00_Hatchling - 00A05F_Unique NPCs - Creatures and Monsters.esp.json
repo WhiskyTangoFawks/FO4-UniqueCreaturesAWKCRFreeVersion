@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A05F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_HermitCrab00_Hatchling",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "04417F:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

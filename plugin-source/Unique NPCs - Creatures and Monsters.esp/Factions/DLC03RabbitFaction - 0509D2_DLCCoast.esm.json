@@ -1,0 +1,63 @@
+{
+  "FormKey": "0509D2:DLCCoast.esm",
+  "EditorID": "DLC03RabbitFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Rabbit Faction"
+  },
+  "Relations": [
+    {
+      "Target": "01C21C:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "022B31:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0267BF:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0330BB:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "03E0C8:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052407:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052408:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "06E269:Fallout4.esm",
+      "Reaction": "Enemy"
+    },
+    {
+      "Target": "106C31:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "1E5F60:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0509D2:DLCCoast.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0509D3:DLCCoast.esm",
+      "Reaction": "Friend"
+    }
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {}
+}

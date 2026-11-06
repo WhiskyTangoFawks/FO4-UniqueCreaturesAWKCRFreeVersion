@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A096:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Hermitcrab01_Core01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Hermit\\hermit.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\hermit.BGSM"
+    }
+  ]
+}

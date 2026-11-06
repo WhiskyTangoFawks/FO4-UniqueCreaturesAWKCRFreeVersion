@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A08A:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_GulperSwap02_Core01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\Gulper.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Gulper\\Gulper.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "FormKey": "00A2CF:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncFogCrawler02Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 57,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 39
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3895",
+  "Factions": [
+    {
+      "Faction": "043223:DLCCoast.esm"
+    }
+  ],
+  "DeathItem": "03DDDD:DLCCoast.esm",
+  "Voice": "020C19:DLCCoast.esm",
+  "DefaultTemplate": "00A2CB:DLCCoast.esm",
+  "TemplateActors": {
+    "TraitTemplate": "00A2CB:DLCCoast.esm",
+    "StatsTemplate": "00A2CB:DLCCoast.esm",
+    "FactionsTemplate": "00A2CB:DLCCoast.esm",
+    "AiDataTemplate": "00A2CB:DLCCoast.esm",
+    "AiPackagesTemplate": "00A2CB:DLCCoast.esm",
+    "InventoryTemplate": "00A2CB:DLCCoast.esm",
+    "ScriptTemplate": "00A2CB:DLCCoast.esm",
+    "DefPackListTemplate": "00A2CB:DLCCoast.esm",
+    "AttackDataTemplate": "00A2CB:DLCCoast.esm"
+  },
+  "Race": "014174:DLCCoast.esm",
+  "ActorEffect": [
+    "1423A5:Fallout4.esm",
+    "1FE6AC:Fallout4.esm"
+  ],
+  "AttackRace": "014174:DLCCoast.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 850.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DE:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 90.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 200.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "113339:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "11333B:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "1F31B7:Fallout4.esm",
+    "018622:DLCCoast.esm",
+    "0022D7:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Glowing Fog Crawler"
+  },
+  "CalculatedHealth": 615,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "01C86F:DLCCoast.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.025,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "04B9C5:DLCCoast.esm",
+  "DefaultOutfit": "000EE9:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

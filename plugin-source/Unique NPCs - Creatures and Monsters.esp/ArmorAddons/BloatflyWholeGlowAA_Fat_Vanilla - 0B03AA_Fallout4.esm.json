@@ -1,0 +1,32 @@
+{
+  "FormKey": "0B03AA:Fallout4.esm",
+  "EditorID": "BloatflyWholeGlowAA_Fat_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "Body",
+      "LeftHand",
+      "LeftArmUnderArmor",
+      "FX"
+    ]
+  },
+  "Race": "029463:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Bloatfly\\CharacterAssets\\BloatflyFatGlow.nif",
+      "Data": "0x0400000008000000000000000600000002000000F8E471136464730063AA7A46218877706464730063AA7A463450ABB06464730038973CEA81A0F801646473002047456967857F406464730063AA7A463F61A2906464730063AA7A464F0FBECB646473001CDB88C50F2C2A00646473001CDB88C54F0FBECB6267736D1E73EAE4004D9D276267656D1E73EAE4"
+    }
+  },
+  "ArtObject": "000E1B:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000A89:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Brahmin_PaintSwap02_DLC04_BrahmiluffSwap02",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin - BrahmiluffSwap02 - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin - BrahmiluffSwap02 - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00EFEE:DLCNukaWorld.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

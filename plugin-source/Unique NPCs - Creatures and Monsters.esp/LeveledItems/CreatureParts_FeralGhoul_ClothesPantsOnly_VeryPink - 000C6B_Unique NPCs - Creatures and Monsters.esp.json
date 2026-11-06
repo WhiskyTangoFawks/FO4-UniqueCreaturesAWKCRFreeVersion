@@ -1,0 +1,15 @@
+{
+  "FormKey": "000C6B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_FeralGhoul_ClothesPantsOnly_VeryPink",
+  "ChanceNone": 0.01,
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "000C6E:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

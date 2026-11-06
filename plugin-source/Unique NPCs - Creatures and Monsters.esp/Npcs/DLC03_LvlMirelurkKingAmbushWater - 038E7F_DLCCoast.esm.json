@@ -1,0 +1,279 @@
+{
+  "FormKey": "038E7F:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_LvlMirelurkKingAmbushWater",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "MasterAmbushActorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "ambushOnTrigger",
+            "Data": true
+          }
+        ]
+      },
+      {
+        "Name": "MirelurkAmbushArtScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushCaveMud",
+            "Object": "21046B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushDefault",
+            "Object": "210469:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkRace",
+            "Object": "023FFC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushNestMud",
+            "Object": "21046C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkAmbushWaterKeyword",
+            "Object": "01B27F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FurnitureMirelurkExplosion",
+            "Object": "20EC03:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkKingAmbushArmorFL",
+            "Object": "22F2E6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WaterSplashParticles",
+            "Object": "140EFB:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkQueenRace",
+            "Object": "0E12A6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocksWet01",
+            "Object": "21046D:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkAmbushEffectShaderFL",
+            "Object": "22F43C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FurnitureMirelurkSiltExplosion",
+            "Object": "20EC03:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FurnitureMirelurkWaterExplosion",
+            "Object": "0396E3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocksSand01",
+            "Object": "21046F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkHunterRace",
+            "Object": "064C60:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocks",
+            "Object": "21046A:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "LinkAmbushFurniture",
+            "Object": "02C967:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkKingRace",
+            "Object": "0B7F91:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocksWet02",
+            "Object": "21046E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkAmbushArmorFL",
+            "Object": "210471:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkHunterAmbushArmorFL",
+            "Object": "000E34:Unique NPCs - Creatures and Monsters.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-23, -20, 0",
+    "Second": "23, 20, 157"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 43,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 30
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7599",
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF69:Fallout4.esm",
+  "Voice": "0D8E1B:Fallout4.esm",
+  "DefaultTemplate": "0FABCD:Fallout4.esm",
+  "LegendaryTemplate": "2499F8:Fallout4.esm",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "0FABCD:Fallout4.esm",
+    "StatsTemplate": "0FABCD:Fallout4.esm",
+    "FactionsTemplate": "0FABCD:Fallout4.esm",
+    "SpellListTemplate": "0FABCD:Fallout4.esm",
+    "AiPackagesTemplate": "0FABCD:Fallout4.esm",
+    "BaseDataTemplate": "0FABCD:Fallout4.esm",
+    "InventoryTemplate": "0FABCD:Fallout4.esm",
+    "DefPackListTemplate": "0FABCD:Fallout4.esm",
+    "AttackDataTemplate": "0FABCD:Fallout4.esm",
+    "KeywordsTemplate": "0FABCD:Fallout4.esm"
+  },
+  "Race": "0B7F91:Fallout4.esm",
+  "AttackRace": "0B7F91:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 350.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 95.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "1504FB:Fallout4.esm"
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0FC3EC:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0FC3EE:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "1BF726:Fallout4.esm",
+    "115A92:Fallout4.esm",
+    "2049E5:Fallout4.esm",
+    "0021F3:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "CalculatedHealth": 250,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0CA02A:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.25,
+  "Weight": {},
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0D8E1A:Fallout4.esm",
+  "DefaultOutfit": "000917:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "FormKey": "00A21A:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinDeathWing03_Glowing01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Glowing DeathWing Skin"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoArmor",
+      "LeftArmArmor",
+      "RightArmArmor",
+      "LeftLegArmor",
+      "RightLegArmor"
+    ]
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00A217:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "ArmorRating": 200,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 300
+    }
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "1E03CB:Fallout4.esm",
+          "Value": 365,
+          "FunctionType": "Add"
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

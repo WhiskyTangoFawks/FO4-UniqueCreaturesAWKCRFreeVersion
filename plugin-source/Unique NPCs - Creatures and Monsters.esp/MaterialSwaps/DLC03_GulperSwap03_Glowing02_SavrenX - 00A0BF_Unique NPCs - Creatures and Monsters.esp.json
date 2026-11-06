@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A0BF:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_GulperSwap03_Glowing02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\Gulper.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\Gulper\\Gulper04_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\Gulper\\GulperGlow.BGEM",
+      "ReplacementMaterial": "actors\\DLC03\\Gulper\\GulperGlow_SavrenX.BGEM"
+    }
+  ]
+}

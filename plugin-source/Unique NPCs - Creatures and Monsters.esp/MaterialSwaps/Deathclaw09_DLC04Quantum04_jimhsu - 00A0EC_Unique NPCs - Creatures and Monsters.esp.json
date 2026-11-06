@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A0EC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Deathclaw09_DLC04Quantum04_jimhsu",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\NukaGlowVariants\\DeathclawGlowingQuantum_jimhsu.BGSM"
+    }
+  ]
+}

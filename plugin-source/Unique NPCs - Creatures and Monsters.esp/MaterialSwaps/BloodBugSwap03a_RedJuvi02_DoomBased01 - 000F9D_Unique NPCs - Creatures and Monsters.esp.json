@@ -1,0 +1,16 @@
+{
+  "FormKey": "000F9D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodBugSwap03a_RedJuvi02_DoomBased01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugRemap.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugRemap01_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.745
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugWingJuvi_DoomBased01.BGEM",
+      "ColorRemappingIndex": 0.745
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "00A3C1:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Wolf05_Glowing02_SavrenX",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofGlow_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofGlowAlpha_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_White.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofGlow_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_WhiteAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofGlowAlpha_SavrenX.BGSM"
+    }
+  ]
+}

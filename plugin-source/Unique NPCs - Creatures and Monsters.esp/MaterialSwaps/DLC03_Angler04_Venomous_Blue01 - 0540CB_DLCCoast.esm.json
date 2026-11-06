@@ -1,0 +1,10 @@
+{
+  "FormKey": "0540CB:DLCCoast.esm",
+  "EditorID": "DLC03_Angler04_Venomous_Blue01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Angler\\Angler.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Angler\\AnglerBlue.BGSM"
+    }
+  ]
+}

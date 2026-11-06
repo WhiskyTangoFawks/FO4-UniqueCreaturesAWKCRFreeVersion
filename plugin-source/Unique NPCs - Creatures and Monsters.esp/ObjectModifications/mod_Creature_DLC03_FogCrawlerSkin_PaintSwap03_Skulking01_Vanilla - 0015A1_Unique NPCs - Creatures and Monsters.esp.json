@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "0015A1:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_FogCrawlerSkin_PaintSwap03_Skulking01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fog Crawler - Skulking - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Fog Crawler - Skulking - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0022D7:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "029758:DLCCoast.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "00D324:DLCNukaWorld.esm",
+  "EditorID": "Deathclaw09_DLC04Quantum01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\NukaGlowVariants\\DeathclawGlowingQuantum.BGSM"
+    }
+  ]
+}

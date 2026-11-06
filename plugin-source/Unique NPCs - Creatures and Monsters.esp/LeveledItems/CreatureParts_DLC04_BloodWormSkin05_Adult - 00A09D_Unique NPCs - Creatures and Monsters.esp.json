@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A09D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_BloodWormSkin05_Adult",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00A1A8:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

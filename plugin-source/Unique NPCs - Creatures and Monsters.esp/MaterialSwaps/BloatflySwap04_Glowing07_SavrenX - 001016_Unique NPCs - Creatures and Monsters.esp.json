@@ -1,0 +1,14 @@
+{
+  "FormKey": "001016:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloatflySwap04_Glowing07_SavrenX",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatfly.bgsm",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatflyColor_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatflywing.bgem",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatFlyGlowingWing_SavrenX.BGEM"
+    }
+  ]
+}

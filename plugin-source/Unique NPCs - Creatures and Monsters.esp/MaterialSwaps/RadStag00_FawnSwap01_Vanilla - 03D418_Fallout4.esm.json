@@ -1,0 +1,11 @@
+{
+  "FormKey": "03D418:Fallout4.esm",
+  "EditorID": "RadStag00_FawnSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "actors\\radstag\\fawn.BGSM"
+    }
+  ]
+}

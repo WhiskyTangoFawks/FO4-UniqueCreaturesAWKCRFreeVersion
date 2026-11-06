@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A02A:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_FogCrawler05_SeaWeed_Enraged",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03A2F6:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

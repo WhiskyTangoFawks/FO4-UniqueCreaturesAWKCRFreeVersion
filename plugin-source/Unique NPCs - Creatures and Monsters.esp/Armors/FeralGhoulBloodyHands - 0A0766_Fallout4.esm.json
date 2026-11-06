@@ -1,0 +1,36 @@
+{
+  "FormKey": "0A0766:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "FeralGhoulBloodyHands",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Ring"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Keywords": [
+    "001838:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0A0746:Fallout4.esm"
+    }
+  ],
+  "Weight": 1.0,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "000A33:Unique NPCs - Creatures and Monsters.esp",
+    "000F14:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "000D6C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai08_GhoulGlowing01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\YaoGuaiGhoul\\GlowingFur.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\GlowingFur.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\YaoGuaiGhoul\\GlowingSkin.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\GlowingSkin.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\GlowingSkin.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\YaoGuaiGhoul\\GlowingFur.BGSM"
+    }
+  ]
+}

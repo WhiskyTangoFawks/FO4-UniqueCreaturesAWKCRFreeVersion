@@ -1,0 +1,21 @@
+{
+  "FormKey": "019123:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_RadChicken01_Rooter",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0012A9:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0012AA:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ]
+}

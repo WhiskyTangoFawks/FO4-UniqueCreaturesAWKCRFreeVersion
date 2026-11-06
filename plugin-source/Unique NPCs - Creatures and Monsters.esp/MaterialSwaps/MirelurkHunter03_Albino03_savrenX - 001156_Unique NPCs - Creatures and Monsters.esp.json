@@ -1,0 +1,15 @@
+{
+  "FormKey": "001156:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkHunter03_Albino03_savrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunter.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkHunter\\MirelurkHunterLegendary_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunterEyes.BGSM",
+      "ReplacementMaterial": "actors\\MirelurkHunter\\MirelurkHunterEyes_SavrenX.BGSM"
+    }
+  ]
+}

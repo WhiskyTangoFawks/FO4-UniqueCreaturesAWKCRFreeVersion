@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "0015A3:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_FogCrawlerSkin_PaintSwap05_Algae_Enraged01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fog Crawler - Enraged Algae Covered - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Fog Crawler - Enraged Algae Covered - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "0022D7:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "03A383:DLCCoast.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

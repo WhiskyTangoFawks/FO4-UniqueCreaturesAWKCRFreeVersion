@@ -1,0 +1,15 @@
+{
+  "FormKey": "0828D0:Fallout4.esm",
+  "EditorID": "YaoGuai05_RabidSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\rabidBody.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\rabidFur.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "0010F6:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC04_BloodWormSkin05_BabyGlowing",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05060C:DLCNukaWorld.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

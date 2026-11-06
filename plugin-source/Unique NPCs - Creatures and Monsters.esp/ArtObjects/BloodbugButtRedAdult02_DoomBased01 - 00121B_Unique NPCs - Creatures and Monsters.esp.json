@@ -1,0 +1,14 @@
+{
+  "FormKey": "00121B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodbugButtRedAdult02_DoomBased01",
+  "ObjectBounds": {
+    "First": "-5, -50, -8",
+    "Second": "5, -6, 11"
+  },
+  "Model": {
+    "File": "Actors\\Mosquito\\CharacterAssets\\MosquitoButtAdult.nif",
+    "Data": "0x0400000007000000000000000400000002000000DCDF37536464730060FA697FA10BED496464730060FA697F05B331306464730060FA697F1B5AE4D06464730060FA697F271EA7D16464730060FA697F0F2C2A00646473001CDB88C5EF00E2216464730060FA697F432A4F716267736D47A6C56DBB6857696267736DD550C98A",
+    "MaterialSwap": "000F9F:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Type": "MagicHitEffect"
+}

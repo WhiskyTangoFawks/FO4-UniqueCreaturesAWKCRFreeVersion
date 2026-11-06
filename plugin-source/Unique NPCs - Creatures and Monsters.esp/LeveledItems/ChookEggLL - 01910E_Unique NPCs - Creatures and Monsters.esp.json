@@ -1,0 +1,17 @@
+{
+  "FormKey": "01910E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "ChookEggLL",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0190FD:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 4
+      }
+    }
+  ]
+}

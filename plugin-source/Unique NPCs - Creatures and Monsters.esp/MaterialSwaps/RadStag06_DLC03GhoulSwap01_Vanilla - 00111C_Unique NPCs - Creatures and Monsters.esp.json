@@ -1,0 +1,22 @@
+{
+  "FormKey": "00111C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadStag06_DLC03GhoulSwap01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\GhoulDeer\\eyes.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\eyes.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\GhoulDeer\\skin.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\skin.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\skin.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "actors\\DLC03\\GhoulDeer\\eyes.BGSM"
+    }
+  ]
+}

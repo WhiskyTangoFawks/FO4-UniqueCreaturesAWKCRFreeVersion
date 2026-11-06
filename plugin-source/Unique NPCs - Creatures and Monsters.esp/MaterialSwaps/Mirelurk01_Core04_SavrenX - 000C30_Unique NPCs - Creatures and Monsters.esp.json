@@ -1,0 +1,11 @@
+{
+  "FormKey": "000C30:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Mirelurk01_Core04_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\mirelurk\\Shell_SavrenX.BGSM"
+    }
+  ]
+}

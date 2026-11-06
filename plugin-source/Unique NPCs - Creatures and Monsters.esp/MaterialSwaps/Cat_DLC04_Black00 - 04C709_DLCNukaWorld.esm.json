@@ -1,0 +1,11 @@
+{
+  "FormKey": "04C709:DLCNukaWorld.esm",
+  "EditorID": "Cat_DLC04_Black00",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Cat\\body.BGSM",
+      "ReplacementMaterial": "DLC04\\Actors\\Cat\\DLC04CatBody_Black01.bgsm"
+    }
+  ]
+}

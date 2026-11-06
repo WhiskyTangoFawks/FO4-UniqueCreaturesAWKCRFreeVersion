@@ -1,0 +1,139 @@
+{
+  "FormKey": "0140F4:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncWolf03Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 43,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 30
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3894",
+  "Unknown": 2581,
+  "Factions": [
+    {
+      "Faction": "0140F1:DLCCoast.esm"
+    }
+  ],
+  "DeathItem": "0140FA:DLCCoast.esm",
+  "Voice": "01F6A7:Fallout4.esm",
+  "DefaultTemplate": "0140EE:DLCCoast.esm",
+  "TemplateActors": {
+    "StatsTemplate": "0140EE:DLCCoast.esm",
+    "FactionsTemplate": "0140EE:DLCCoast.esm",
+    "AiDataTemplate": "0140EE:DLCCoast.esm",
+    "AiPackagesTemplate": "0140EE:DLCCoast.esm",
+    "InventoryTemplate": "0140EE:DLCCoast.esm",
+    "ScriptTemplate": "0140EE:DLCCoast.esm",
+    "DefPackListTemplate": "0140EE:DLCCoast.esm",
+    "AttackDataTemplate": "0140EE:DLCCoast.esm"
+  },
+  "Race": "03D077:DLCCoast.esm",
+  "ActorEffect": [
+    "1FA242:Fallout4.esm"
+  ],
+  "AttackRace": "03578A:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 245.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 40.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 20.0
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1500,
+  "AggroRadiusWarnOrAttack": 1250,
+  "AggroRadiusAttack": 750,
+  "Keywords": [
+    "1CF26C:Fallout4.esm",
+    "001C32:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Grey Wolf"
+  },
+  "CalculatedHealth": 320,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "03F2F2:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "05D758:DLCCoast.esm",
+  "DefaultOutfit": "00A07F:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

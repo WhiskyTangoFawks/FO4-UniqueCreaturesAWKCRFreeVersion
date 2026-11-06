@@ -1,0 +1,32 @@
+{
+  "FormKey": "047E01:Fallout4.esm",
+  "EditorID": "RadRoach02AA_Vanilla_Unused01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "04716C:Fallout4.esm",
+  "Priority": {
+    "Male": 10,
+    "Female": 10
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\RadRoach\\CharacterAssets\\RadRoach02.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\RadRoach\\CharacterAssets\\RadRoach02.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "05258A:Fallout4.esm",
+  "BoneData": {}
+}

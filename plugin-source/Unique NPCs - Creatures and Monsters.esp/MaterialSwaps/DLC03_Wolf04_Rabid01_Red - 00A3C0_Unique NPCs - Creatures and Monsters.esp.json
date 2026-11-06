@@ -1,0 +1,23 @@
+{
+  "FormKey": "00A3C0:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_Wolf04_Rabid01_Red",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_Red_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWofAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_RedAlpha_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_White.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_Red_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_WhiteAlpha.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\MutatedWolf\\MutatedWof_RedAlpha_SavrenX.BGSM"
+    }
+  ]
+}

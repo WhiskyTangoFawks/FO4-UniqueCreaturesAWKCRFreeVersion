@@ -1,0 +1,11 @@
+{
+  "FormKey": "04417E:DLCCoast.esm",
+  "EditorID": "DLC03_Hermitcrab00_Hatchling",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\spawn.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\HermitSpawn.BGSM"
+    }
+  ]
+}

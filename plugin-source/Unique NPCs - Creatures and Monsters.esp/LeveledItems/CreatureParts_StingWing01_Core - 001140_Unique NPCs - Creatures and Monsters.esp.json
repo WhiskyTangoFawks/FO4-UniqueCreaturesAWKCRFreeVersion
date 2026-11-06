@@ -1,0 +1,38 @@
+{
+  "FormKey": "001140:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_StingWing01_Core",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Reference": "0C978E:Fallout4.esm"
+      }
+    },
+    {
+      "Data": {
+        "Reference": "0C9791:Fallout4.esm"
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05FBAF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05FBAF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05FBAF:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

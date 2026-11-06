@@ -1,0 +1,165 @@
+{
+  "FormKey": "2499D8:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncDeathclaw06AmbushLegendary_Albino",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-46, -44, 0",
+    "Second": "46, 85, 196"
+  },
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 112,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 71
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3887",
+  "Factions": [
+    {
+      "Faction": "01E722:Fallout4.esm"
+    },
+    {
+      "Faction": "022B31:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6C:Fallout4.esm",
+  "Voice": "0219CA:Fallout4.esm",
+  "DefaultTemplate": "1423AB:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "1423AB:Fallout4.esm",
+    "StatsTemplate": "1423AB:Fallout4.esm",
+    "FactionsTemplate": "1423AB:Fallout4.esm",
+    "SpellListTemplate": "17E707:Fallout4.esm",
+    "AiPackagesTemplate": "1423AB:Fallout4.esm",
+    "InventoryTemplate": "1423AB:Fallout4.esm",
+    "ScriptTemplate": "1423AB:Fallout4.esm",
+    "DefPackListTemplate": "1423AB:Fallout4.esm",
+    "AttackDataTemplate": "1423AB:Fallout4.esm"
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "ActorEffect": [
+    "1FE6AC:Fallout4.esm"
+  ],
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 135.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 275.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 300.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "113339:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "11333B:Fallout4.esm",
+        "Count": 10
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "1437EE:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "001895:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Albino Deathclaw"
+  },
+  "CalculatedHealth": 1060,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04D8AE:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.99,
+  "NAM7": 0.0,
+  "HeightMax": 1.25,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0320A1:Fallout4.esm",
+  "DefaultOutfit": "00090C:Unique NPCs - Creatures and Monsters.esp",
+  "SleepingOutfit": "00090C:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

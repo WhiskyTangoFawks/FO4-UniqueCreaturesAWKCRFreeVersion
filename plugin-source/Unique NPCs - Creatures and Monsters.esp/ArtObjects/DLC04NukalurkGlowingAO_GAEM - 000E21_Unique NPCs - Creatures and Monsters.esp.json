@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E21:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04NukalurkGlowingAO_GAEM",
+  "Model": {
+    "File": "glow\\glowL - nuka.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

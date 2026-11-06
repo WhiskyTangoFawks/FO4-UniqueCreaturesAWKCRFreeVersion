@@ -1,0 +1,11 @@
+{
+  "FormKey": "012345:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkHunterGlow01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkHunter\\MirelurkHunter.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukalurkHunter.BGSM"
+    }
+  ]
+}

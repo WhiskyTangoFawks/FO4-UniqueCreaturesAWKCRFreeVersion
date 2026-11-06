@@ -1,0 +1,32 @@
+{
+  "FormKey": "05E147:Fallout4.esm",
+  "EditorID": "FeralGhoul_Clothes_DressColorAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\Dress.nif",
+      "Data": "0x04000000060000000000000002000000030000007D5592326464730020474569A4399451646473002047456924EBD4306464730020474569FD87D253646473002047456941BF51B864647300204745698483DC8164647300204745699E75BC796267736D7B88DB0C7E8458866267736DD550C98A036F54486267736D7B88DB0C"
+    },
+    "Female": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\Dress.nif",
+      "Data": "0x04000000060000000000000002000000030000007D5592326464730020474569A4399451646473002047456924EBD4306464730020474569FD87D253646473002047456941BF51B864647300204745698483DC8164647300204745699E75BC796267736D7B88DB0C7E8458866267736DD550C98A036F54486267736D7B88DB0C"
+    }
+  },
+  "FootstepSound": "03E091:Fallout4.esm",
+  "BoneData": {}
+}

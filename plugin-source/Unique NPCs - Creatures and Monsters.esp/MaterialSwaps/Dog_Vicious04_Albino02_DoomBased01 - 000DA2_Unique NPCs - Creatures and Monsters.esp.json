@@ -1,0 +1,17 @@
+{
+  "FormKey": "000DA2:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "Dog_Vicious04_Albino02_DoomBased01",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\viciousdog\\AlbinoDog_DoomBased01.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

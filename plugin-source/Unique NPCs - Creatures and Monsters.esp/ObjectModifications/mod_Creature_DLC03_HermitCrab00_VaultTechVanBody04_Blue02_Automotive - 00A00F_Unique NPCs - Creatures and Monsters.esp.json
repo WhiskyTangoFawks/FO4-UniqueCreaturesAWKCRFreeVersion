@@ -1,0 +1,27 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A00F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_HermitCrab00_VaultTechVanBody04_Blue02_Automotive",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "VaultTech Van - Blue - Automotive"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "VaultTech Van - Blue - Automotive"
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp",
+  "TargetOmodKeywords": [
+    "002D39:Unique NPCs - Creatures and Monsters.esp",
+    "001C31:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "001025:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

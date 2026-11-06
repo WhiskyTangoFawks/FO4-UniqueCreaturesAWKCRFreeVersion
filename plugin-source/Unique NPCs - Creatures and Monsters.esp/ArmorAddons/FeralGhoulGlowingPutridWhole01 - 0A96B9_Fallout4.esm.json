@@ -1,0 +1,30 @@
+{
+  "FormKey": "0A96B9:Fallout4.esm",
+  "EditorID": "FeralGhoulGlowingPutridWhole01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "Body"
+    ]
+  },
+  "Race": "0A96BF:Fallout4.esm",
+  "Priority": {
+    "Male": 100,
+    "Female": 100
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\PutridGlowingOneBody.nif",
+      "Data": "0x040000000900000000000000040000000000000086E15C686464730020474569FB35867264647300204745695F8D5A0B64647300204745699C9D2407646473002047456945F122646464730020474569E149FE1D646473002047456981A0F80164647300204745695B18F784646473002047456941648FEB6464730020474569"
+    }
+  },
+  "FootstepSound": "03E091:Fallout4.esm",
+  "ArtObject": "000E13:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

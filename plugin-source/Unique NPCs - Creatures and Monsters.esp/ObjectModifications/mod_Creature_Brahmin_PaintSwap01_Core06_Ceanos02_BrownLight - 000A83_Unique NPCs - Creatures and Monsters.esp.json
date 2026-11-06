@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "000A83:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Brahmin_PaintSwap01_Core06_Ceanos02_BrownLight",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin - Light Brown - Ceanos 02"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin - Light Brown - Ceanos 02"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1B:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "023D3E:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A026:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Angler04_Venomous",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00FEEB:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

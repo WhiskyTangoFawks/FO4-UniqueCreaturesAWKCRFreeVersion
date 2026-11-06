@@ -1,0 +1,19 @@
+{
+  "FormKey": "023D05:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Molerat01_Core02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\hairs.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\hairs_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "actors\\molerat\\MoleRat_DoomBased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\teeth.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\teeth.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "FormKey": "032477:DLCNukaWorld.esm",
+  "EditorID": "DLC04_RadAnt03_GlowingAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00CE5E:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\RadAnt\\RadAntMesh.nif",
+      "Data": "0x0400000004000000000000000100000002000000ACE3AD8864647300CF50BE3A34A89C0764647300CF50BE3A758FABEB64647300CF50BE3A8EF9959E64647300CF50BE3ABAF53A276267736DEF6E2A68BB6857696267736DD550C98A"
+    }
+  },
+  "FootstepSound": "05258A:Fallout4.esm",
+  "ArtObject": "000E15:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

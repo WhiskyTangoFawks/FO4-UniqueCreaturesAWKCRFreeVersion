@@ -1,0 +1,15 @@
+{
+  "FormKey": "05E140:Fallout4.esm",
+  "EditorID": "FeralGhoulSkinDark01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulbody1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulBodyDark1.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulhead1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulHeadDark1.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "FormKey": "000BBE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DogMeat08_BellyAche02_Boris",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBody.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBody_BellyAche01_Boris.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatBodyFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatBodyFur_BellyAche01_Boris.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatEyes.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHead.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHead_BellyAche01_Boris.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\Dogmeat\\DogmeatHeadFur.BGSM",
+      "ReplacementMaterial": "actors\\Dogmeat\\DogmeatHeadFur_BellyAche01_Boris.BGSM"
+    }
+  ]
+}

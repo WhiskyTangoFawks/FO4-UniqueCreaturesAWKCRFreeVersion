@@ -1,0 +1,42 @@
+{
+  "FormKey": "00A29D:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_StingWing07_Albino",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05FBAF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0C978E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0C978E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0C978E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0C9791:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

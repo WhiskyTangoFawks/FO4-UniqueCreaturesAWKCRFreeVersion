@@ -1,0 +1,39 @@
+{
+  "FormKey": "01CF1A:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "LL_DogTorsoItems_Minutemen",
+  "FormVersion": 124,
+  "MaxCount": 0,
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 7,
+        "Reference": "01CF33:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 14,
+        "Reference": "01CF34:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 21,
+        "Reference": "01CF32:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "FilterKeywordChances": [
+    {
+      "FilterKeyword": "0016FA:Unique NPCs - Creatures and Monsters.esp",
+      "Chance": 2.3283064370807974E-08
+    }
+  ]
+}

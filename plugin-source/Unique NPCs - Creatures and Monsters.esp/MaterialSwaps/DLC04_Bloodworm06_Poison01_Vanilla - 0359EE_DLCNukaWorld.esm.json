@@ -1,0 +1,11 @@
+{
+  "FormKey": "0359EE:DLCNukaWorld.esm",
+  "EditorID": "DLC04_Bloodworm06_Poison01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWorm.BGSM",
+      "ReplacementMaterial": "actors\\DLC04\\DiggerWorm\\DiggerWormPoison.bgsm"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "0B03C7:Fallout4.esm",
+  "EditorID": "BloatflySwap02_Dark01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatfly.bgsm",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatflyDark.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatflywing.bgem",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatFlyDarkWing.BGEM"
+    }
+  ]
+}

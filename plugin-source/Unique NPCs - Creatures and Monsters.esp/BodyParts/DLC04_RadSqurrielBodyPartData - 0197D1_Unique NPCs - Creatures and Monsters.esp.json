@@ -1,0 +1,248 @@
+{
+  "FormKey": "0197D1:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04_RadSqurrielBodyPartData",
+  "Model": {
+    "File": "Actors\\Molerat\\CharacterAssets\\Skeleton.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Parts": [
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Left Legs"
+      },
+      "PartNode": "Back_LLeg1",
+      "VatsTarget": "Back_LLeg1",
+      "DamageMult": 1.0,
+      "SeverableImpactData": "0F457B:Fallout4.esm",
+      "ExplodableLimbReplacementScale": 1.0,
+      "Flags": [
+        "Severable",
+        "Explodable"
+      ],
+      "Type": "LeftLeg2",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "000370:Fallout4.esm",
+      "ToHitChance": 0.19607843137254902,
+      "ExplosionChance": 0.19607843137254902,
+      "GeometrySegmentIndex": 4,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Molerat\\CharacterAssets\\MoleratReplaceLegRear.nif",
+      "GoreTargetBone": "Back_LLeg1",
+      "TextureFilesHashes": "0x0400000006000000000000000200000001000000501D693D6464730038973CEA89716F5E6464730038973CEAC4EE9717646473003587AAF31D829174646473003587AAF3036B4494646473003587AAF39798BABE6464730038973CEA2A5E023F6267736D16880204",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Right Legs"
+      },
+      "PartNode": "Back_RLeg1",
+      "VatsTarget": "Back_RLeg1",
+      "DamageMult": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Flags": [
+        "Severable",
+        "Explodable"
+      ],
+      "Type": "RightLeg2",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "000371:Fallout4.esm",
+      "ToHitChance": 0.19607843137254902,
+      "ExplosionChance": 0.19607843137254902,
+      "GeometrySegmentIndex": 5,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Molerat\\CharacterAssets\\MoleratReplaceLegRear.nif",
+      "GoreTargetBone": "Back_RLeg1",
+      "TextureFilesHashes": "0x0400000006000000000000000200000001000000501D693D6464730038973CEA89716F5E6464730038973CEAC4EE9717646473003587AAF31D829174646473003587AAF3036B4494646473003587AAF39798BABE6464730038973CEA2A5E023F6267736D16880204",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Left Legs"
+      },
+      "PartNode": "Front_LLeg1",
+      "VatsTarget": "Front_LLeg1",
+      "DamageMult": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Flags": [
+        "Severable",
+        "Explodable"
+      ],
+      "Type": "LeftLeg1",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "000370:Fallout4.esm",
+      "ToHitChance": 0.19607843137254902,
+      "ExplosionChance": 0.19607843137254902,
+      "ExplodableDebrisCount": 3,
+      "GeometrySegmentIndex": 3,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Molerat\\CharacterAssets\\MoleratReplaceLegs.nif",
+      "GoreTargetBone": "Front_LLeg2",
+      "TextureFilesHashes": "0x0400000006000000000000000200000001000000501D693D6464730038973CEA89716F5E6464730038973CEAC4EE9717646473003587AAF31D829174646473003587AAF3036B4494646473003587AAF39798BABE6464730038973CEA2A5E023F6267736D16880204",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Left Foot"
+      },
+      "PartNode": "Front_LLegAnkle",
+      "VatsTarget": "Front_LLegAnkle",
+      "DamageMult": 1.0,
+      "ExplodableDebrisScale": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Type": "LeftFoot",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "000370:Fallout4.esm",
+      "ToHitChance": 0.19607843137254902,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "",
+      "GoreTargetBone": "Back_LLeg1",
+      "TextureFilesHashes": "[]",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Right Legs"
+      },
+      "PartNode": "Front_RLeg1",
+      "VatsTarget": "Front_RLeg1",
+      "DamageMult": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Flags": [
+        "Severable",
+        "Explodable"
+      ],
+      "Type": "RightLeg1",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "000371:Fallout4.esm",
+      "ToHitChance": 0.19607843137254902,
+      "ExplosionChance": 0.19607843137254902,
+      "GeometrySegmentIndex": 6,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Molerat\\CharacterAssets\\MoleratReplaceLegs.nif",
+      "GoreTargetBone": "Front_RLeg2",
+      "TextureFilesHashes": "0x0400000006000000000000000200000001000000501D693D6464730038973CEA89716F5E6464730038973CEAC4EE9717646473003587AAF31D829174646473003587AAF3036B4494646473003587AAF39798BABE6464730038973CEA2A5E023F6267736D16880204",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Right Foot"
+      },
+      "PartNode": "Front_RLegAnkle",
+      "VatsTarget": "Front_RLegAnkle",
+      "DamageMult": 1.0,
+      "ExplodableDebrisScale": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Type": "RightFoot",
+      "HealthPercent": 0.11764705882352941,
+      "ActorValue": "000371:Fallout4.esm",
+      "ToHitChance": 0.19607843137254902,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "",
+      "GoreTargetBone": "Back_LLeg1",
+      "TextureFilesHashes": "[]",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Head"
+      },
+      "PartNode": "Head",
+      "VatsTarget": "Head",
+      "DamageMult": 3.5,
+      "ExplodableDebrisScale": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Flags": [
+        "HitReaction",
+        "HitReactionDefault",
+        "Explodable",
+        "CutMeatCapSever"
+      ],
+      "Type": "Head1",
+      "HealthPercent": 0.09803921568627451,
+      "ActorValue": "00036C:Fallout4.esm",
+      "ToHitChance": 0.09803921568627451,
+      "ExplosionChance": 0.39215686274509803,
+      "SeverableDebrisCount": 3,
+      "ExplodableDebrisCount": 3,
+      "SeverableDecalCount": 5,
+      "ExplodableDecalCount": 5,
+      "GeometrySegmentIndex": 1,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Molerat\\CharacterAssets\\MoleratReplaceHead.nif",
+      "GoreTargetBone": "Head",
+      "TextureFilesHashes": "0x0400000006000000000000000200000001000000501D693D6464730038973CEA89716F5E6464730038973CEAC4EE9717646473003587AAF31D829174646473003587AAF3036B4494646473003587AAF39798BABE6464730038973CEA2A5E023F6267736D16880204",
+      "HitReactionStart": "SPINE1",
+      "HitReactionEnd": "Head",
+      "TwistVariablePrefix": "Spine"
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Torso"
+      },
+      "PartNode": "Pelvis",
+      "VatsTarget": "SPINE2",
+      "DamageMult": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Flags": [
+        "HitReaction",
+        "Explodable"
+      ],
+      "HealthPercent": 0.19607843137254902,
+      "ActorValue": "00036D:Fallout4.esm",
+      "ToHitChance": 0.23529411764705882,
+      "ExplosionChance": 0.39215686274509803,
+      "GeometrySegmentIndex": 2,
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "Actors\\Molerat\\CharacterAssets\\MoleratTorso.nif",
+      "GoreTargetBone": "Chest",
+      "TextureFilesHashes": "0x0400000003000000000000000100000000000000501D693D6464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEA",
+      "HitReactionStart": "Pelvis",
+      "HitReactionEnd": "Head",
+      "TwistVariablePrefix": "Spine"
+    },
+    {
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Root"
+      },
+      "PartNode": "Root",
+      "VatsTarget": "Back_LLeg1",
+      "DamageMult": 1.0,
+      "ExplodableDebrisScale": 1.0,
+      "SeverableDebrisScale": 1.0,
+      "ExplodableLimbReplacementScale": 1.0,
+      "Type": "Root",
+      "OnCrippleDebrisScale": 1.0,
+      "LimbReplacementModel": "",
+      "GoreTargetBone": "Back_LLeg1",
+      "TextureFilesHashes": "[]",
+      "HitReactionStart": "Back_LLeg1",
+      "HitReactionEnd": "Back_LLeg1",
+      "TwistVariablePrefix": ""
+    }
+  ]
+}

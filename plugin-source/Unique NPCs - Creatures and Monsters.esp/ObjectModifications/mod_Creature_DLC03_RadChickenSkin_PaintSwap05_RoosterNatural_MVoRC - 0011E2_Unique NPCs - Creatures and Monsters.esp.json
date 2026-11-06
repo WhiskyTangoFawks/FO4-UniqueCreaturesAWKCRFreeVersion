@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "0011E2:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_RadChickenSkin_PaintSwap05_RoosterNatural_MVoRC",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadChickenSkin -  Rooster Natural - MVoRC"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RadChickenSkin -  Rooster Natural - MVoRC"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C33:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00127A:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

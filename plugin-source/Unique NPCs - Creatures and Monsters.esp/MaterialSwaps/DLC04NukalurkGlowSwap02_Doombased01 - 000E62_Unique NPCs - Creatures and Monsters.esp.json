@@ -1,0 +1,11 @@
+{
+  "FormKey": "000E62:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04NukalurkGlowSwap02_Doombased01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\Nukalurk_DoomBased01.BGSM"
+    }
+  ]
+}

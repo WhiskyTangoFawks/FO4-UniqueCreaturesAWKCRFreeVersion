@@ -1,0 +1,26 @@
+{
+  "FormKey": "03FD69:DLCCoast.esm",
+  "EditorID": "DLC03_AARadChicken01_Vanilla",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03FD66:DLCCoast.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC03\\RadChicken\\CharacterAssets\\RadChicken.nif",
+      "Data": "0x04000000030000000000000001000000010000006E46F523646473007D6D678CB72AF340646473007D6D678CA9C326A0646473007D6D678CE10F4FF86267736D1F75E892"
+    }
+  },
+  "FootstepSound": "04B9CC:DLCCoast.esm",
+  "BoneData": {}
+}

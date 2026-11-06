@@ -1,0 +1,149 @@
+{
+  "FormKey": "0FA89F:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "LvlMoleratBomb",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "MoleratBombFXScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "moleratExplosion",
+            "Object": "0F65ED:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "minHealthPercent",
+            "Data": 0.9
+          },
+          {
+            "MutagenObjectType": "ScriptStringProperty",
+            "Name": "animEventName",
+            "Data": "weaponSwing"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "HealthAV",
+            "Object": "0002D4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "SkinMoleratBombVest",
+            "Object": "100303:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-41, -25, 0",
+    "Second": "41, 72, 86"
+  },
+  "Flags": [
+    "0x100"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 1
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3258",
+  "Unknown": 15914,
+  "Factions": [
+    {
+      "Faction": "01CBED:Fallout4.esm"
+    },
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "031B22:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF68:Fallout4.esm",
+  "Voice": "01D968:Fallout4.esm",
+  "DefaultTemplate": "0342C8:Fallout4.esm",
+  "TemplateActors": {
+    "StatsTemplate": "0342C8:Fallout4.esm",
+    "SpellListTemplate": "0342C8:Fallout4.esm",
+    "AiDataTemplate": "0342C8:Fallout4.esm",
+    "AiPackagesTemplate": "0342C8:Fallout4.esm",
+    "BaseDataTemplate": "0342C8:Fallout4.esm",
+    "DefPackListTemplate": "0342C8:Fallout4.esm",
+    "AttackDataTemplate": "0342C8:Fallout4.esm"
+  },
+  "Race": "01D810:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Confidence": "Average",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "22FC80:Fallout4.esm",
+    "001C1D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "20F487:Fallout4.esm",
+  "CalculatedHealth": 100,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "NAM5": "0xFF00",
+  "HeightMin": 0.9,
+  "NAM7": 0.0,
+  "HeightMax": 1.2,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "Sounds": [
+    {
+      "Sound": "23C16A:Fallout4.esm"
+    }
+  ],
+  "SoundsFinalize": "0x00",
+  "DefaultOutfit": "100304:Fallout4.esm",
+  "TextureLighting": "#00000000",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

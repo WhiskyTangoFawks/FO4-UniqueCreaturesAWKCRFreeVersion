@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "001168:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_CatSkin_PaintSwap09_Rusty01_WolfLady500",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cat - Rusty - WolfLady500"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Cat - Rusty - WolfLady500"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C1A:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000BF7:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

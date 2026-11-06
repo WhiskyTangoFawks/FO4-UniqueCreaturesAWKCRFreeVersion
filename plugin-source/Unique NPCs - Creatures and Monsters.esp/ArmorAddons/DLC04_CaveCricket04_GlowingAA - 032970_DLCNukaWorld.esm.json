@@ -1,0 +1,31 @@
+{
+  "FormKey": "032970:DLCNukaWorld.esm",
+  "EditorID": "DLC04_CaveCricket04_GlowingAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00AAFE:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\CaveCricket\\CharacterAssets\\CaveCricketMesh.nif",
+      "Data": "0x0400000004000000000000000100000002000000C17E8F7F64647300C7C37A22F6D2B5EC64647300C7C37A221812891C64647300C7C37A224C83BC7564647300C7C37A229959324E6267736D62EE31E4BB6857696267736DD550C98A"
+    },
+    "Female": {
+      "File": "Actors\\DLC04\\CaveCricket\\CharacterAssets\\CaveCricketMesh.nif",
+      "Data": "0x0400000004000000000000000100000002000000C17E8F7F64647300C7C37A22F6D2B5EC64647300C7C37A221812891C64647300C7C37A224C83BC7564647300C7C37A229959324E6267736D62EE31E4BB6857696267736DD550C98A"
+    }
+  },
+  "FootstepSound": "03583F:DLCNukaWorld.esm",
+  "ArtObject": "000E1E:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

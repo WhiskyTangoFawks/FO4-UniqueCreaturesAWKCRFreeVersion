@@ -1,0 +1,23 @@
+{
+  "FormKey": "027702:DLCNukaWorld.esm",
+  "EditorID": "DLC04RadAnt02_Red01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAnt.BGSM",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAntRed.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\radroach\\radroach1.bgsm",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAntRed.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\radroach\\radroach2.bgsm",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAntRed.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\Radroach\\Radroach3.BGSM",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAntRed.bgsm"
+    }
+  ]
+}

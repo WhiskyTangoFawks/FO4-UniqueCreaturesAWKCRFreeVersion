@@ -1,0 +1,11 @@
+{
+  "FormKey": "018FBC:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Radscorpion08_DLC04_Quantum02_Doombased01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\RadScorpion\\RadScorpion1.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadScorpion\\RadScorpionGlowingQuantum_DoomBased01.BGSM"
+    }
+  ]
+}

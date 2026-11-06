@@ -1,0 +1,28 @@
+{
+  "FormKey": "00CE5D:DLCNukaWorld.esm",
+  "EditorID": "DLC04_RadAnt01_AA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00CE5E:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\RadAnt\\RadAntMesh.nif",
+      "Data": "0x0400000003000000000000000100000001000000ACE3AD8864647300CF50BE3A758FABEB64647300CF50BE3A6B667E0B64647300CF50BE3A88289E026267736DEF6E2A68"
+    }
+  },
+  "FootstepSound": "05258A:Fallout4.esm",
+  "BoneData": {}
+}

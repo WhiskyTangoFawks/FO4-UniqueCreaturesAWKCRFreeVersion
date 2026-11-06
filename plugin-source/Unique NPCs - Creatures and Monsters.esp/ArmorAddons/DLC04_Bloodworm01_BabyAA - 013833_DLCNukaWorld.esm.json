@@ -1,0 +1,26 @@
+{
+  "FormKey": "013833:DLCNukaWorld.esm",
+  "EditorID": "DLC04_Bloodworm01_BabyAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00A1A6:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\Bloodworm\\CharacterAssets\\BloodWorm_MeshBaby.nif",
+      "Data": "0x0400000008000000000000000300000002000000EFEF5B9064647300C0FC01FC36835DF364647300C0FC01FC501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEADA8E9291646473001CDB88C5286A881364647300C0FC01FCC5A530726267736D17085809D377B1FC6267736DA2E48EE2"
+    }
+  },
+  "ArtObject": "01FB3D:DLCNukaWorld.esm",
+  "BoneData": {}
+}

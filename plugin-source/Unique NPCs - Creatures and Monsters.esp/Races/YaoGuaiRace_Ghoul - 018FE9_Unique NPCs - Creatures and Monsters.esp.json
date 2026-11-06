@@ -1,0 +1,784 @@
+{
+  "FormKey": "018FE9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuaiRace_Ghoul",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Yao Guai"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "45 degree right swipe"
+  },
+  "ActorEffect": [
+    "1CCDA3:Fallout4.esm"
+  ],
+  "Skin": "0A0F31:Fallout4.esm",
+  "BipedBodyTemplate": {},
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "013798:Fallout4.esm",
+    "0B3D83:Fallout4.esm",
+    "23954F:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm",
+      "Value": 300.0
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.03
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    },
+    "Female": {
+      "Thin": 0.5,
+      "Muscular": 0.5
+    }
+  },
+  "Flags": [
+    "TiltFrontBack",
+    "Walks",
+    "NotPunishable",
+    "NoCombatInWater",
+    "UsesHeadTrackAnims",
+    "UseWorldRaycastsForFootIK",
+    "CantOpenDoors",
+    "CanDualWield",
+    "CanMeleeWhenKnockedDown",
+    "Ungendered",
+    "0x400000000000",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 2.0,
+  "DecelerationRate": 3.0,
+  "Size": "ExtraLarge",
+  "Unknown": "0xFFFFFFFF01000000",
+  "AimAngleTolerance": 60.0,
+  "AngularAccelerationRate": 0.15,
+  "AngularTolerance": 5.0,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "SeverableExplosion": "054A73:Fallout4.esm",
+  "SeverableImpactDataSet": "0F457B:Fallout4.esm",
+  "ExplodableExplosion": "054A73:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\YaoGuai\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\YaoGuai\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "0B3D80:Fallout4.esm",
+    "Female": "013ADD:Fallout4.esm"
+  },
+  "NumberOfTintsInList": 1139,
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1",
+      "Description": "Running Bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 45.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_10",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "45 degree right swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -45.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_10_Mirrored",
+      "RequiredSlot": "049BE1:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "AttackAngle": 120.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "Bite 90 right"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "AttackAngle": -120.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_2_Mirrored",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "bite 90 left"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "Lunging forward attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_3_Mirrored",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "Lunging forward attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "running swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "standing bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5_Mirrored",
+      "RequiredSlot": "049BE4:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "AttackAngle": -179.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "180 Left attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack",
+          "RotatingAttack"
+        ],
+        "AttackAngle": 179.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_6_Mirrored",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "180 right attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.1,
+        "Chance": 0.5,
+        "Spell": "106FBB:Fallout4.esm",
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_7",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "Roar Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 0.1,
+        "Spell": "106FBB:Fallout4.esm",
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_7_Mirrored",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "unused"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_8",
+      "RequiredSlot": "049BE2:Fallout4.esm",
+      "Description": "InPlace_Swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.8,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_8_Mirrored",
+      "RequiredSlot": "049BE1:Fallout4.esm",
+      "Description": "InPlace_Swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "InPlace_Bite"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9_Mirrored",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "InPlace_Bite"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture"
+    },
+    "Female": {
+      "Index": "BodyTexture",
+      "Model": {
+        "File": "Actors\\Character\\UpperBodyHumanFemale.egt",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BodyPartData": "0A0F32:Fallout4.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\YaoGuai\\YaoGuai.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    },
+    "Female": {
+      "File": "Actors\\YaoGuai\\YaoGuai.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "022954:Fallout4.esm",
+  "MeatCapTextureSet": "064110:Fallout4.esm",
+  "CollarTextureSet": "0B30B2:Fallout4.esm",
+  "SoundOpenCorpse": "0A5013:Fallout4.esm",
+  "SoundCloseCorpse": "0A5014:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": "Hair"
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": "Teeth"
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": "TAIL"
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": "Spit"
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": "FX01"
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "0C2C38:Fallout4.esm",
+  "FaceFxPhonemes": {
+    "ForceNames": true,
+    "Aah_LipBigAah": {
+      "Name": "Aah"
+    },
+    "BigAah_LipDST": {
+      "Name": "BigAah"
+    },
+    "BMP_LipEee": {
+      "Name": "BMP"
+    },
+    "ChJSh_LipFV": {
+      "Name": "ChJSh"
+    },
+    "DST_LipK": {
+      "Name": "DST"
+    },
+    "Eee_LipL": {
+      "Name": "Eee"
+    },
+    "Eh_LipR": {
+      "Name": "Eh"
+    },
+    "FV_LipTh": {
+      "Name": "FV"
+    },
+    "I": {
+      "Name": "I"
+    },
+    "K": {
+      "Name": "K"
+    },
+    "N": {
+      "Name": "N"
+    },
+    "Oh": {
+      "Name": "Oh"
+    },
+    "OohQ": {
+      "Name": "OohQ"
+    },
+    "R": {
+      "Name": "R"
+    },
+    "Th": {
+      "Name": "th"
+    },
+    "W": {
+      "Name": "W"
+    }
+  },
+  "BaseMovementDefault": "0AE46F:Fallout4.esm",
+  "ArmorRace": "0A0F2F:Fallout4.esm",
+  "Subgraphs": [
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\YaoguaiSharedCoreWrappingBehavior.hkx",
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\YaoguaiSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations\\Injured\\MobilityRight",
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\YaoguaiSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations\\Injured\\MobilityLeft",
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\YaoguaiSharedCoreWrappingBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations\\Injured\\MobilityDown",
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureBehavior.hkx",
+      "TargetKeywords": [
+        "221194:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations\\Furniture"
+      ],
+      "Role": "Furniture"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\FurnitureNoMirrorBehavior.hkx",
+      "TargetKeywords": [
+        "249E74:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Character\\Behaviors\\SingleAnimFurniture.hkx",
+      "TargetKeywords": [
+        "249E76:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Idle"
+    },
+    {
+      "BehaviorGraph": "Actors\\Shared\\Behaviors\\AmbushBehavior.hkx",
+      "TargetKeywords": [
+        "249E75:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\YaoGuai\\Animations"
+      ],
+      "Role": "Idle"
+    }
+  ],
+  "IdleChatterTimeMin": 4.0,
+  "IdleChatterTimeMax": 12.0,
+  "MorphValuesLastIndex": 1065466880,
+  "DialogueQuest": "0C861B:Fallout4.esm",
+  "BoneData": {}
+}

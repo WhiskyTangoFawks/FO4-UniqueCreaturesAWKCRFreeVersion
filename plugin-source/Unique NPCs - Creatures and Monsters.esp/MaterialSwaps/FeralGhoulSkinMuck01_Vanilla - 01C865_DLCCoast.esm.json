@@ -1,0 +1,15 @@
+{
+  "FormKey": "01C865:DLCCoast.esm",
+  "EditorID": "FeralGhoulSkinMuck01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulbody1.bgsm",
+      "ReplacementMaterial": "Actors\\DLC03\\FeralGhoul\\FeralGhoulBodyMuck.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulhead1.bgsm",
+      "ReplacementMaterial": "Actors\\DLC03\\FeralGhoul\\FeralGhoulHeadsMuck.BGSM"
+    }
+  ]
+}

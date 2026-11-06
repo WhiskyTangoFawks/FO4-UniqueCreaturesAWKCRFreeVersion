@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A013:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_GulperSkin_PaintSwap03_Glowing01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Gulper - Glowing - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Gulper - Glowing - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C30:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "03E0F3:DLCCoast.esm",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

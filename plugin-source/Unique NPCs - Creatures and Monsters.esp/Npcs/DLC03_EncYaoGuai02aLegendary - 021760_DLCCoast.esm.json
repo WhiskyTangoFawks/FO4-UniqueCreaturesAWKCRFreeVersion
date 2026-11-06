@@ -1,0 +1,175 @@
+{
+  "FormKey": "021760:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncYaoGuai02aLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 51,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 41
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3894",
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "0B3D82:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "08E3B8:Fallout4.esm",
+  "Voice": "0B3D80:Fallout4.esm",
+  "DefaultTemplate": "0A0F33:Fallout4.esm",
+  "TemplateActors": {
+    "StatsTemplate": "02175C:DLCCoast.esm",
+    "FactionsTemplate": "0A0F33:Fallout4.esm",
+    "AiDataTemplate": "0A0F33:Fallout4.esm",
+    "AiPackagesTemplate": "0A0F33:Fallout4.esm",
+    "InventoryTemplate": "0A0F33:Fallout4.esm",
+    "ScriptTemplate": "0A0F33:Fallout4.esm",
+    "DefPackListTemplate": "0A0F33:Fallout4.esm",
+    "AttackDataTemplate": "0A0F33:Fallout4.esm"
+  },
+  "Race": "0A0F2F:Fallout4.esm",
+  "ActorEffect": [
+    "17FD01:Fallout4.esm",
+    "1FA242:Fallout4.esm",
+    "21C007:Fallout4.esm"
+  ],
+  "AttackRace": "018FE9:Unique NPCs - Creatures and Monsters.esp",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 800.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 85.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 70.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 60.0
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarnOrAttack": 3000,
+  "AggroRadiusAttack": 1024,
+  "Keywords": [
+    "013795:Fallout4.esm",
+    "013798:Fallout4.esm",
+    "0B3D83:Fallout4.esm",
+    "1CF26C:Fallout4.esm",
+    "0018B2:Unique NPCs - Creatures and Monsters.esp",
+    "001C37:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CC7:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CC7:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "0B3D81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Irradiated Yao Guai"
+  },
+  "CalculatedHealth": 600,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0B3D84:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.2,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0BEBA4:Fallout4.esm",
+  "DefaultOutfit": "000D8D:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

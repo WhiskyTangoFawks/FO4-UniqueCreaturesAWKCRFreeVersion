@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A057:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_Gulper01_Newt",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "03E0F8:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

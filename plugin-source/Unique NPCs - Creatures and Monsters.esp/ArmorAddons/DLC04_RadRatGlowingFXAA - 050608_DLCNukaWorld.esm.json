@@ -1,0 +1,28 @@
+{
+  "FormKey": "050608:DLCNukaWorld.esm",
+  "EditorID": "DLC04_RadRatGlowingFXAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ArtObject": "22CB63:Fallout4.esm",
+  "BoneData": {}
+}

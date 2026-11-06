@@ -1,0 +1,32 @@
+{
+  "FormKey": "0A0724:Fallout4.esm",
+  "EditorID": "FeralGhoul_Clothes_ShirtShreddedRndColorAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\ShirtSmall.nif",
+      "Data": "0x04000000040000000000000002000000010000007D5592326464730020474569A43994516464730020474569BAD041B16464730020474569658FACEF64647300204745693B1E3BE66267736D7B88DB0C"
+    },
+    "Female": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\ShirtSmall.nif",
+      "Data": "0x04000000040000000000000002000000010000007D5592326464730020474569A43994516464730020474569BAD041B16464730020474569658FACEF64647300204745693B1E3BE66267736D7B88DB0C"
+    }
+  },
+  "FootstepSound": "03E091:Fallout4.esm",
+  "BoneData": {}
+}

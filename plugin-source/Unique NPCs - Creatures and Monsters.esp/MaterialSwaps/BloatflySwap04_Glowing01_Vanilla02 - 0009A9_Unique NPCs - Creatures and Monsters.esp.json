@@ -1,0 +1,14 @@
+{
+  "FormKey": "0009A9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloatflySwap04_Glowing01_Vanilla02",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatfly.bgsm",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatflyDark.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\bloatfly\\bloatflywing.bgem",
+      "ReplacementMaterial": "actors\\bloatfly\\BloatFlyGlowingWing01.BGEM"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "FormKey": "04885D:DLCCoast.esm",
+  "EditorID": "DLC03_Hermitcrab03_Glowing01_Vanilla",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC03\\Hermit\\hermit.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\Hermit\\hermit_glow.BGSM"
+    }
+  ]
+}

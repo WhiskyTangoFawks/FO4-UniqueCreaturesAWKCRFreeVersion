@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A13E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC03_FogCrawler05_Skulking02_SavrenX01",
+  "TreeFolder": "DLC03",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOne.BGSM",
+      "ReplacementMaterial": "Actors\\DLC03\\TheDeepOne\\TheDeepOneVariant_SavrenX01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC03\\TheDeepOne\\TheDeepOneMeatcapGore.BGSM",
+      "ReplacementMaterial": "actors\\DLC03\\TheDeepOne\\TheDeepOneMeatcapGore_SavrenX01.BGSM"
+    }
+  ]
+}

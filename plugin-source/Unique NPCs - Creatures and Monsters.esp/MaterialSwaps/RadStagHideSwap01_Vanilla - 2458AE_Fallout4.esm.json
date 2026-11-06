@@ -1,0 +1,10 @@
+{
+  "FormKey": "2458AE:Fallout4.esm",
+  "EditorID": "RadStagHideSwap01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\Hides\\MoleratHide.BGSM",
+      "ReplacementMaterial": "SetDressing\\Hides\\RadstagHide.BGSM"
+    }
+  ]
+}

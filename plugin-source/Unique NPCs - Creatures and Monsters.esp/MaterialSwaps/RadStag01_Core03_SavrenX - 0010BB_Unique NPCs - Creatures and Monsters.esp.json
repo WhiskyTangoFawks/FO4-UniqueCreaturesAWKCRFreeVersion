@@ -1,0 +1,15 @@
+{
+  "FormKey": "0010BB:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadStag01_Core03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\Radstag\\stag_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "Actors\\Radstag\\STAGEYE_SavrenX.BGSM"
+    }
+  ]
+}

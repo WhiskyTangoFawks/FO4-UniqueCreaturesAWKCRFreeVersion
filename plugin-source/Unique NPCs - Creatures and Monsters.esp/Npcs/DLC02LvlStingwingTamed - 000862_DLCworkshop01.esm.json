@@ -1,0 +1,185 @@
+{
+  "FormKey": "000862:DLCworkshop01.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC02LvlStingwingTamed",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "DLC02:DLC02TamedActorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DLC02WorkshopAttackStarter",
+            "Object": "000822:DLCworkshop01.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "SafetyRating",
+            "Data": 8.0
+          }
+        ]
+      },
+      {
+        "Name": "workshopnpcscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bApplyWorkshopOwnerFaction"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCountsForPopulation"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-5, -4, -4",
+    "Second": "5, 4, 4"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 15,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 10
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7611",
+  "Unknown": 29507,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "028670:Fallout4.esm"
+    },
+    {
+      "Faction": "000859:DLCworkshop01.esm"
+    }
+  ],
+  "DeathItem": "074D12:Fallout4.esm",
+  "Voice": "07CB62:Fallout4.esm",
+  "DefaultTemplate": "000EB4:DLCworkshop01.esm",
+  "TemplateActors": {
+    "TraitTemplate": "000EB4:DLCworkshop01.esm",
+    "StatsTemplate": "000EB4:DLCworkshop01.esm",
+    "SpellListTemplate": "000EB4:DLCworkshop01.esm",
+    "AiDataTemplate": "000EB4:DLCworkshop01.esm",
+    "AiPackagesTemplate": "000EB4:DLCworkshop01.esm",
+    "BaseDataTemplate": "000EB4:DLCworkshop01.esm",
+    "InventoryTemplate": "000EB4:DLCworkshop01.esm",
+    "DefPackListTemplate": "000EB4:DLCworkshop01.esm",
+    "AttackDataTemplate": "000EB4:DLCworkshop01.esm",
+    "KeywordsTemplate": "000EB4:DLCworkshop01.esm"
+  },
+  "Race": "05FBB1:Fallout4.esm",
+  "AttackRace": "05FBB1:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 20.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 20.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 30.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "Keywords": [
+    "14AE5B:Fallout4.esm",
+    "0F23C5:Fallout4.esm",
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "02866F:Fallout4.esm",
+  "CalculatedHealth": 60,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "066EB2:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.8,
+  "NAM7": 0.0,
+  "HeightMax": 1.15,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "07E60F:Fallout4.esm",
+  "DefaultOutfit": "00103C:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

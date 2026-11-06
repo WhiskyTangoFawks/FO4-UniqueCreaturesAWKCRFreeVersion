@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A0C8:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadRat05_MoleRat03_BroodMother01_Thirdstorm",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat_broodmother.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat_broodmother.BGSM"
+    }
+  ]
+}

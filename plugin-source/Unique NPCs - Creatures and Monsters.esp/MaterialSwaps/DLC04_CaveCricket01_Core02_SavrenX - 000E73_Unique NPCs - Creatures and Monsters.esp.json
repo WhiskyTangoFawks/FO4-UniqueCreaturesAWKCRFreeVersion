@@ -1,0 +1,11 @@
+{
+  "FormKey": "000E73:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04_CaveCricket01_Core02_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "DLC04\\Actors\\CaveCricket\\DLC04_CaveCricket.BGSM",
+      "ReplacementMaterial": "DLC04\\Actors\\CaveCricket\\DLC04_CaveCricket_SavrenX.BGSM"
+    }
+  ]
+}

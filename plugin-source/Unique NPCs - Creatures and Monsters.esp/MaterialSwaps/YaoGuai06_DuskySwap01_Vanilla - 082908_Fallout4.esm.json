@@ -1,0 +1,15 @@
+{
+  "FormKey": "082908:Fallout4.esm",
+  "EditorID": "YaoGuai06_DuskySwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\bodyDusky.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\furDusky.BGSM"
+    }
+  ]
+}

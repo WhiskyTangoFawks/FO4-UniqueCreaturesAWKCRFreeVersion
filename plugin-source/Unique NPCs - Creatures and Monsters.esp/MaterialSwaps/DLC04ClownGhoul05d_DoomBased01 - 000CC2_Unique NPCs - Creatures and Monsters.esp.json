@@ -1,0 +1,27 @@
+{
+  "FormKey": "000CC2:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04ClownGhoul05d_DoomBased01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulbody1.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\ClownGhoul\\ClownGhoulBody_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.4
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\feralghoulhead1.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\ClownGhoul\\ClownGhoulHeads_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.4
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes1.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\ClownGhoul\\ClownGhoulClothes1_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.5
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes2.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\ClownGhoul\\ClownGhoulClothes2_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.5
+    }
+  ]
+}

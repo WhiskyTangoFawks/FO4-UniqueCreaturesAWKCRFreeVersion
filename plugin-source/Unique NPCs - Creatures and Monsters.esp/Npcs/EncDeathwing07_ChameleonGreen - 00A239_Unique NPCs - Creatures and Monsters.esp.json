@@ -1,0 +1,202 @@
+{
+  "FormKey": "00A239:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncDeathwing07_ChameleonGreen",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-46, -44, 0",
+    "Second": "46, 85, 196"
+  },
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 129,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.04
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3644",
+  "Unknown": 2,
+  "Factions": [
+    {
+      "Faction": "01E722:Fallout4.esm"
+    },
+    {
+      "Faction": "0EDCE4:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6C:Fallout4.esm",
+  "Voice": "0219CA:Fallout4.esm",
+  "DefaultTemplate": "01DB4C:Fallout4.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "00A21F:Unique NPCs - Creatures and Monsters.esp",
+    "SpellListTemplate": "00A21F:Unique NPCs - Creatures and Monsters.esp",
+    "AiDataTemplate": "01DB4C:Fallout4.esm",
+    "AiPackagesTemplate": "01DB4C:Fallout4.esm",
+    "ScriptTemplate": "01DB4C:Fallout4.esm",
+    "DefPackListTemplate": "01DB4C:Fallout4.esm",
+    "AttackDataTemplate": "00A21F:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "AttackRace": "00A231:Unique NPCs - Creatures and Monsters.esp",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 300.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 300.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 300.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "113339:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "11333B:Fallout4.esm",
+        "Count": 10
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "14AE5D:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "001895:Unique NPCs - Creatures and Monsters.esp",
+    "1437E9:Fallout4.esm",
+    "0018AE:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm",
+    "000A50:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C6A:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "001C97:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C6A:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "001C97:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chameleon Deathwing Lurker"
+  },
+  "CalculatedHealth": 810,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04D8AE:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.99,
+  "NAM7": 0.0,
+  "HeightMax": 1.25,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0320A1:Fallout4.esm",
+  "DefaultOutfit": "00A242:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

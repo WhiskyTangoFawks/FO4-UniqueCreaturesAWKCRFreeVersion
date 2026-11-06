@@ -1,0 +1,175 @@
+{
+  "FormKey": "04BA66:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_ADV017_MutantWolf",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopnpcscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bAllowMove",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bCountsForPopulation"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-41, -25, 0",
+    "Second": "41, 72, 86"
+  },
+  "Flags": [
+    "Protected"
+  ],
+  "XpValueOffset": 57,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 40
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3133",
+  "Factions": [
+    {
+      "Faction": "02C65F:DLCCoast.esm"
+    },
+    {
+      "Faction": "05D146:DLCCoast.esm"
+    }
+  ],
+  "DeathItem": "0140FA:DLCCoast.esm",
+  "Voice": "02C8A8:DLCCoast.esm",
+  "DefaultTemplate": "0140F8:DLCCoast.esm",
+  "TemplateActors": {
+    "TraitTemplate": "0140F8:DLCCoast.esm",
+    "FactionsTemplate": "02C660:DLCCoast.esm",
+    "SpellListTemplate": "0140F8:DLCCoast.esm",
+    "AiDataTemplate": "02C660:DLCCoast.esm",
+    "AiPackagesTemplate": "02C660:DLCCoast.esm",
+    "DefPackListTemplate": "0140F8:DLCCoast.esm",
+    "AttackDataTemplate": "0140F8:DLCCoast.esm"
+  },
+  "Race": "03D077:DLCCoast.esm",
+  "AttackRace": "03578A:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 11.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 6.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 350.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 65.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 25.0
+    },
+    {
+      "ActorValue": "000333:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "000335:Fallout4.esm",
+      "Value": 3.0
+    }
+  ],
+  "Aggression": "Aggressive",
+  "Confidence": "Brave",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "Packages": [
+    "05D140:DLCCoast.esm",
+    "05D142:DLCCoast.esm",
+    "05D144:DLCCoast.esm"
+  ],
+  "Keywords": [
+    "115A92:Fallout4.esm",
+    "001C32:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "05F96D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mutant Wolf"
+  },
+  "CalculatedHealth": 520,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "03F2F2:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "05D758:DLCCoast.esm",
+  "DefaultOutfit": "1E23A9:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "CrimeFaction": "05D146:DLCCoast.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

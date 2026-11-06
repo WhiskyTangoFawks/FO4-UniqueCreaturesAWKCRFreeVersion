@@ -1,0 +1,10 @@
+{
+  "FormKey": "2458AF:Fallout4.esm",
+  "EditorID": "YaoGuaiHideSwap01_Vanilla",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "SetDressing\\Hides\\MoleratHide.BGSM",
+      "ReplacementMaterial": "SetDressing\\Hides\\YaoGuaiHide.BGSM"
+    }
+  ]
+}

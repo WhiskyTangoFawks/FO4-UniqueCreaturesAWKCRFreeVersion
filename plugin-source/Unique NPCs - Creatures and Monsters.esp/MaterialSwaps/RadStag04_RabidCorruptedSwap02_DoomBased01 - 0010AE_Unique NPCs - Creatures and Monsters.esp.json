@@ -1,0 +1,15 @@
+{
+  "FormKey": "0010AE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "RadStag04_RabidCorruptedSwap02_DoomBased01",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\radstag\\stag.bgsm",
+      "ReplacementMaterial": "Actors\\Radstag\\corrupted_Doombased01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\radstag\\stageye.bgsm",
+      "ReplacementMaterial": "Actors\\Radstag\\corruptedEye_DoomBased01.BGSM"
+    }
+  ]
+}

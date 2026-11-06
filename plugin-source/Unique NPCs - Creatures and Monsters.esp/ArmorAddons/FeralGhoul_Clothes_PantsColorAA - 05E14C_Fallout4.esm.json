@@ -1,0 +1,32 @@
+{
+  "FormKey": "05E14C:Fallout4.esm",
+  "EditorID": "FeralGhoul_Clothes_PantsColorAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\Pants.nif",
+      "Data": "0x040000000300000000000000010000000200000024EBD4306464730020474569FD87D253646473002047456941BF51B864647300204745699E75BC796267736D7B88DB0C7E8458866267736DD550C98A"
+    },
+    "Female": {
+      "File": "Actors\\FeralGhoul\\CharacterAssets\\Pants.nif",
+      "Data": "0x040000000300000000000000010000000200000024EBD4306464730020474569FD87D253646473002047456941BF51B864647300204745699E75BC796267736D7B88DB0C7E8458866267736DD550C98A"
+    }
+  },
+  "FootstepSound": "03E091:Fallout4.esm",
+  "BoneData": {}
+}

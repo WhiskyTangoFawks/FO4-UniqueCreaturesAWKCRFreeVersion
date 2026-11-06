@@ -1,0 +1,21 @@
+{
+  "FormKey": "000C6E:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_FeralGhoul_LowerClothes_Pink",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05E173:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "05E17B:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

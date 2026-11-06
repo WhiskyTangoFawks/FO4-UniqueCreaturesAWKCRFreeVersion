@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "00A046:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_DLC03_WolfSkin_PaintSwap01_Black01_Vanilla",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Mutated Wolf - Black - Vanilla"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Mutated Wolf - Black - Vanilla"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "001C32:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "00A0CC:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

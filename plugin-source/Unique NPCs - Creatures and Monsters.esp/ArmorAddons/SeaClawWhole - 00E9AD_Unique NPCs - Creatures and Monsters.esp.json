@@ -1,0 +1,37 @@
+{
+  "FormKey": "00E9AD:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "SeaClawWhole",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor"
+    ]
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Deathclaw\\Hopper31\\Deathclaw_Aquatic.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "AdditionalRaces": [
+    "00D329:DLCNukaWorld.esm",
+    "00A231:Unique NPCs - Creatures and Monsters.esp",
+    "00EA39:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "FootstepSound": "01FAD4:Fallout4.esm",
+  "BoneData": {}
+}

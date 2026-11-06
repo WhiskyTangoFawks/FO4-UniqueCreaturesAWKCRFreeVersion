@@ -1,0 +1,23 @@
+{
+  "FormKey": "000F36:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "MirelurkKingSwap03_Glowing03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\body.bgsm",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyGlow_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\bodyGlow.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\bodyGlow_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\fins.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsGlow_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\mirelurkking\\finsGlow.BGSM",
+      "ReplacementMaterial": "actors\\mirelurkking\\finsGlow_SavrenX.BGSM"
+    }
+  ]
+}

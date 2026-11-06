@@ -1,0 +1,15 @@
+{
+  "FormKey": "082905:Fallout4.esm",
+  "EditorID": "YaoGuai04_LumberingSwap01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\bodyLumbering.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\furLumbering.BGSM"
+    }
+  ]
+}

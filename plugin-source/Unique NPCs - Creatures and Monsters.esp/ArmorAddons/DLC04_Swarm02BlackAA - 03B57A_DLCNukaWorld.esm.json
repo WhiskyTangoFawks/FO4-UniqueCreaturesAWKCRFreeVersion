@@ -1,0 +1,25 @@
+{
+  "FormKey": "03B57A:DLCNukaWorld.esm",
+  "EditorID": "DLC04_Swarm02BlackAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "00B028:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\Swarm\\CharacterAssets\\SwarmMesh.nif",
+      "Data": "0x0400000004000000000000000200000003000000ACE3AD8864647300CF50BE3A758FABEB64647300CF50BE3AE6F26CD664647300CF50BE3A3450ABB06464730038973CEACFC60C6E6267736DEF6E2A68BB6857696267736DD550C98A38C6D0046267656DEF6E2A68"
+    }
+  },
+  "BoneData": {}
+}

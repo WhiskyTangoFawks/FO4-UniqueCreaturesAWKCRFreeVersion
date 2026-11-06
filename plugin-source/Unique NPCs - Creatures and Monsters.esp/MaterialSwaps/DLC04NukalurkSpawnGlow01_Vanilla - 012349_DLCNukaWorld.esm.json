@@ -1,0 +1,11 @@
+{
+  "FormKey": "012349:DLCNukaWorld.esm",
+  "EditorID": "DLC04NukalurkSpawnGlow01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\MirelurkQueen\\spawn.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\Nukalurks\\NukalurkSpawn.BGSM"
+    }
+  ]
+}

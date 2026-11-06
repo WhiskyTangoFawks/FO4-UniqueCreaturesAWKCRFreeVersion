@@ -1,0 +1,199 @@
+{
+  "FormKey": "00E9BB:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "encDeathclaw_SeaClaw02_",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 96,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.01
+  },
+  "CalcMinLevel": 15,
+  "DispositionBase": 35,
+  "UseTemplateActors": "3644",
+  "Unknown": 2,
+  "Factions": [
+    {
+      "Faction": "01E722:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6C:Fallout4.esm",
+  "Voice": "0219CA:Fallout4.esm",
+  "DefaultTemplate": "01DB4C:Fallout4.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "00E9B8:Unique NPCs - Creatures and Monsters.esp",
+    "SpellListTemplate": "00E9B8:Unique NPCs - Creatures and Monsters.esp",
+    "AiDataTemplate": "01DB4C:Fallout4.esm",
+    "AiPackagesTemplate": "01DB4C:Fallout4.esm",
+    "ScriptTemplate": "01DB4C:Fallout4.esm",
+    "DefPackListTemplate": "01DB4C:Fallout4.esm",
+    "AttackDataTemplate": "00E9B8:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "AttackRace": "00EA39:Unique NPCs - Creatures and Monsters.esp",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 290.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 200.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0FC3EE:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "00EA4B:Unique NPCs - Creatures and Monsters.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "1437EA:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "001895:Unique NPCs - Creatures and Monsters.esp",
+    "0021F3:Unique NPCs - Creatures and Monsters.esp",
+    "1BF727:Fallout4.esm"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm",
+    "000A50:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C65:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "00EA2C:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001C65:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        },
+        {
+          "Mod": "00EA2C:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Sea Claw Alpha Clawiathan"
+  },
+  "CalculatedHealth": 870,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "04D8AE:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0320A1:Fallout4.esm",
+  "DefaultOutfit": "00E9AF:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

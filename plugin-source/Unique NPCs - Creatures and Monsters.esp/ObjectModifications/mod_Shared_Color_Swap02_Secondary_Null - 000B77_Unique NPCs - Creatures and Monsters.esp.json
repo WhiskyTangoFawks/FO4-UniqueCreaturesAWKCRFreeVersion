@@ -1,0 +1,14 @@
+{
+  "MutagenObjectType": "ArmorModification",
+  "FormKey": "000B77:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Shared_Color_Swap02_Secondary_Null",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Color 00 | No Color Swap"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "000A50:Unique NPCs - Creatures and Monsters.esp"
+}

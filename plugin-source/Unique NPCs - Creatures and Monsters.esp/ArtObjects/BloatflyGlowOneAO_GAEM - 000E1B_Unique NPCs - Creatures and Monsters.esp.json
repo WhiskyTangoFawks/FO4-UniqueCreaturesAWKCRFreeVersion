@@ -1,0 +1,9 @@
+{
+  "FormKey": "000E1B:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloatflyGlowOneAO_GAEM",
+  "Model": {
+    "File": "glow\\glowS - float.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

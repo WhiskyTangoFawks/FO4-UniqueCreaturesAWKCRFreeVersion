@@ -1,0 +1,11 @@
+{
+  "FormKey": "000C19:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Dog_Vicious01_Core01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\ViciousDog\\ViciousDog.BGSM"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "FormKey": "019109:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "AAAAChookFoodEggOmelette",
+  "Components": [
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0190FD:Unique NPCs - Creatures and Monsters.esp",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "019100:Unique NPCs - Creatures and Monsters.esp",
+  "WorkbenchKeyword": "102152:Fallout4.esm",
+  "Categories": [
+    "10214D:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

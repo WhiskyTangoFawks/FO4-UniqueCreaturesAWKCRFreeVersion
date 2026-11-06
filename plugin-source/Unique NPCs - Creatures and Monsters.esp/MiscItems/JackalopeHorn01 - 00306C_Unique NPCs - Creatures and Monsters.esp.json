@@ -1,0 +1,25 @@
+{
+  "FormKey": "00306C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "JackalopeHorn01",
+  "ObjectBounds": {
+    "First": "-2, -2, -3",
+    "Second": "2, 2, 3"
+  },
+  "PreviewTransform": "23EA0A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Jackalope Horn"
+  },
+  "Model": {
+    "File": "SetDressing\\Skeletons\\SkullFragments04.nif",
+    "Data": "0x040000000300000000000000010000000100000028111D9664647300E3A5E945F17D1BF564647300E3A5E945EF94CE1564647300E3A5E9454376FAB86267736D7ECE0C11"
+  },
+  "Value": 35,
+  "Weight": 0.1,
+  "Components": [
+    {
+      "Component": "01FA98:Fallout4.esm",
+      "Count": 1
+    }
+  ]
+}

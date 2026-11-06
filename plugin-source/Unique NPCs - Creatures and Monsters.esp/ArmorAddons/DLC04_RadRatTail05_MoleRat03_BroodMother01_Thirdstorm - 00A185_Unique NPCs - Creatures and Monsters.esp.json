@@ -1,0 +1,29 @@
+{
+  "FormKey": "00A185:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04_RadRatTail05_MoleRat03_BroodMother01_Thirdstorm",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "040D3A:DLCNukaWorld.esm",
+  "ArtObject": "00A182:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

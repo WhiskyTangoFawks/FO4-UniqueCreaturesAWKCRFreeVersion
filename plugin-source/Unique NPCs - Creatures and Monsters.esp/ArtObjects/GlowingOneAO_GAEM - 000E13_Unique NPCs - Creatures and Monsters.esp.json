@@ -1,0 +1,13 @@
+{
+  "FormKey": "000E13:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "GlowingOneAO_GAEM",
+  "ObjectBounds": {
+    "First": "-102, 22, -3",
+    "Second": "102, 22, 259"
+  },
+  "Model": {
+    "File": "glow\\glowM.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicHitEffect"
+}

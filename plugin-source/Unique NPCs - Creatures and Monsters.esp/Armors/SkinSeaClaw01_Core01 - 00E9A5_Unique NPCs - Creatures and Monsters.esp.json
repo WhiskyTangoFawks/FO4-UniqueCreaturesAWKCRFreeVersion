@@ -1,0 +1,57 @@
+{
+  "FormKey": "00E9A5:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinSeaClaw01_Core01",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "SeaClaw Skin"
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor",
+      "LeftArmUnderArmor",
+      "RightArmUnderArmor",
+      "LeftLegUnderArmor",
+      "RightLegUnderArmor"
+    ]
+  },
+  "Race": "01DB4A:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "00E9AD:Unique NPCs - Creatures and Monsters.esp"
+    }
+  ],
+  "ArmorRating": 100,
+  "Unused": "0x000000",
+  "Resistances": [
+    {
+      "DamageType": "060A81:Fallout4.esm",
+      "Value": 150
+    }
+  ],
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModFormLinkIntProperty<Armor+Property>",
+          "Property": "MaterialSwaps",
+          "Record": "0C9797:Fallout4.esm",
+          "Value": 365,
+          "FunctionType": "Add"
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

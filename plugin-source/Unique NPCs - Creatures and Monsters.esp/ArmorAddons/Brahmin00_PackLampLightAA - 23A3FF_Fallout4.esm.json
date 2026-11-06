@@ -1,0 +1,29 @@
+{
+  "FormKey": "23A3FF:Fallout4.esm",
+  "EditorID": "Brahmin00_PackLampLightAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "02047E:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DummyFXSkin.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "FootstepSound": "0711DF:Fallout4.esm",
+  "ArtObject": "23A3FE:Fallout4.esm",
+  "BoneData": {}
+}

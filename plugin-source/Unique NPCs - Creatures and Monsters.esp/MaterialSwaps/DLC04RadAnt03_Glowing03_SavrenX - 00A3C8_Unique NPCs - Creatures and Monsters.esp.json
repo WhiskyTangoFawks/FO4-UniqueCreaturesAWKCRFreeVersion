@@ -1,0 +1,15 @@
+{
+  "FormKey": "00A3C8:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadAnt03_Glowing03_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAnt.BGSM",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\DLC04_RadAntGlowing_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\DLC04\\RadAnt\\SwarmWingblur.BGEM",
+      "ReplacementMaterial": "actors\\DLC04\\RadAnt\\SwarmWingblurGlow.BGEM"
+    }
+  ]
+}

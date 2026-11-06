@@ -1,0 +1,10 @@
+{
+  "FormKey": "1955A6:Fallout4.esm",
+  "EditorID": "Deathclaw06_Albino",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\deathclaw\\deathclaw.bgsm",
+      "ReplacementMaterial": "actors\\deathclaw\\DeathclawAlbino.BGSM"
+    }
+  ]
+}

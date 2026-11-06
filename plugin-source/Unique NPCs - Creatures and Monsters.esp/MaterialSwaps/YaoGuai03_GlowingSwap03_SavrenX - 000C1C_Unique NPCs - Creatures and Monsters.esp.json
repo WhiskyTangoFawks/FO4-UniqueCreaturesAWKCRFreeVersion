@@ -1,0 +1,15 @@
+{
+  "FormKey": "000C1C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "YaoGuai03_GlowingSwap03_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\yaoguai\\body.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\GlowingBody_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\yaoguai\\fur.bgsm",
+      "ReplacementMaterial": "actors\\yaoguai\\GlowingFur_SavrenX.BGSM"
+    }
+  ]
+}

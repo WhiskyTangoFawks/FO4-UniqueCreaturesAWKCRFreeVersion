@@ -1,0 +1,11 @@
+{
+  "FormKey": "00EB47:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04_Bloodworm01_Baby02_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWorm.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWormBaby_SavrenX.BGSM"
+    }
+  ]
+}

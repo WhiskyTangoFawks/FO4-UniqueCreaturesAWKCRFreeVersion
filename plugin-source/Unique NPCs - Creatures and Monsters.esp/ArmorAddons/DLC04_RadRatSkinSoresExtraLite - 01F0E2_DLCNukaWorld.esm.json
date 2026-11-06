@@ -1,0 +1,28 @@
+{
+  "FormKey": "01F0E2:DLCNukaWorld.esm",
+  "EditorID": "DLC04_RadRatSkinSoresExtraLite",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoUnderArmor"
+    ]
+  },
+  "Race": "00C606:DLCNukaWorld.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\DLC04\\RadRat\\RadSkinSoresExtraLite.nif",
+      "Data": "0x040000000300000000000000010000000100000005354DD1646473003BC00BB8DC594BB2646473003BC00BB8C2B09E52646473003BC00BB88A8CD2EB6267736DAFBE5372"
+    }
+  },
+  "FootstepSound": "040D3A:DLCNukaWorld.esm",
+  "BoneData": {}
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "165792:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "Creature_Behemoth_Trappings_Shield00_Blank",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "Shield"
+    ]
+  },
+  "EquipmentType": "0986C9:Fallout4.esm",
+  "Race": "0BB7D9:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0C331B:Fallout4.esm"
+    }
+  ],
+  "ArmorRating": 90,
+  "Unused": "0x000000",
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

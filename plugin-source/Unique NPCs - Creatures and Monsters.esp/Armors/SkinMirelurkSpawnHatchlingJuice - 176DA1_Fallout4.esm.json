@@ -1,0 +1,46 @@
+{
+  "FormKey": "176DA1:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "SkinMirelurkSpawnHatchlingJuice",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "FX"
+    ]
+  },
+  "Race": "04716C:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 2,
+      "ArmorAddon": "176D9C:Fallout4.esm"
+    },
+    {
+      "AddonIndex": 1,
+      "ArmorAddon": "176DA2:Fallout4.esm"
+    }
+  ],
+  "Unused": "0x000000",
+  "ObjectTemplates": [
+    {
+      "Default": true,
+      "Properties": [
+        {
+          "MutagenObjectType": "ObjectModIntProperty<Armor+Property>",
+          "Property": "AddonIndex",
+          "Value": 1,
+          "Value2": 2,
+          "FunctionType": "Add"
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

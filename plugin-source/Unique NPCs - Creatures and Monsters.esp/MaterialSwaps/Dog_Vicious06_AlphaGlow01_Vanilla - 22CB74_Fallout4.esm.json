@@ -1,0 +1,21 @@
+{
+  "FormKey": "22CB74:Fallout4.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "Dog_Vicious06_AlphaGlow01_Vanilla",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\VDogGlow.BGEM",
+      "ReplacementMaterial": "actors\\ViciousDog\\VDogGlow.BGEM"
+    },
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\ViciousDog\\ViciousDog_alpha_glow.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

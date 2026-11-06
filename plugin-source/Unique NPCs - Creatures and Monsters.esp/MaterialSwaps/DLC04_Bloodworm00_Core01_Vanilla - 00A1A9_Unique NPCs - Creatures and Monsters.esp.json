@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A1A9:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04_Bloodworm00_Core01_Vanilla",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWorm.BGSM",
+      "ReplacementMaterial": "Actors\\DLC04\\DiggerWorm\\DiggerWorm.BGSM"
+    }
+  ]
+}

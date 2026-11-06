@@ -1,0 +1,29 @@
+{
+  "FormKey": "000DEB:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "SkinDog_Vicious06_AlphaMongrel01_AA_Glowing",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Body"
+    ]
+  },
+  "Race": "03578A:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\ViciousDog\\ViciousDogPackLeader06.nif",
+      "Data": "0x040000000B0000000000000006000000040000006AB10FBF646473006EE0271BB3DD09DC646473006EE0271B501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA9798BABE6464730038973CEADA8E9291646473001CDB88C5CC6849BC646473006EE0271B81A0F8016464730020474569AD34DC3C646473006EE0271B4F0FBECB646473001CDB88C5C5A530726267736D170858093A884E0C6267656D352FB97EF38393B06267736D352FB97EF5D45B1F6267736DD550C98A"
+    }
+  },
+  "FootstepSound": "03B2A6:Fallout4.esm",
+  "ArtObject": "000E18:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

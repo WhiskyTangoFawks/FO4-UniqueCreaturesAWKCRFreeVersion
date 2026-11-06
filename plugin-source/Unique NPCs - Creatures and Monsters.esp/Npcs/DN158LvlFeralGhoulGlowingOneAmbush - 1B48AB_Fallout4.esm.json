@@ -1,0 +1,150 @@
+{
+  "FormKey": "1B48AB:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DN158LvlFeralGhoulGlowingOneAmbush",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-22, -23, 0",
+    "Second": "22, 23, 117"
+  },
+  "XpValueOffset": 32,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 22
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "7743",
+  "Factions": [
+    {
+      "Faction": "077C6C:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "21C009:Fallout4.esm",
+  "Voice": "09B20A:Fallout4.esm",
+  "DefaultTemplate": "0F2B91:Fallout4.esm",
+  "LegendaryTemplate": "165575:Fallout4.esm",
+  "LegendaryChance": "16556E:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "0F2B91:Fallout4.esm",
+    "StatsTemplate": "0F2B91:Fallout4.esm",
+    "FactionsTemplate": "0F2B91:Fallout4.esm",
+    "SpellListTemplate": "0F2B91:Fallout4.esm",
+    "AiDataTemplate": "0F2B91:Fallout4.esm",
+    "AiPackagesTemplate": "0F2B91:Fallout4.esm",
+    "ScriptTemplate": "0F2B91:Fallout4.esm",
+    "DefPackListTemplate": "0F2B91:Fallout4.esm",
+    "AttackDataTemplate": "0F2B91:Fallout4.esm",
+    "KeywordsTemplate": "0F2B91:Fallout4.esm"
+  },
+  "Race": "0A96BF:Fallout4.esm",
+  "ActorEffect": [
+    "0A564A:Fallout4.esm",
+    "0DB3AD:Fallout4.esm",
+    "21C007:Fallout4.esm"
+  ],
+  "Skin": "020BCA:Fallout4.esm",
+  "AttackRace": "06B4EC:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0F75E3:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 400.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 40.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 40.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 80.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0E2F68:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "215CE5:Fallout4.esm",
+    "0018A0:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "123E16:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "First Mate"
+  },
+  "CalculatedHealth": 50,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "09990E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 3.4028235E+38,
+    "Muscular": 3.4028235E+38
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "098175:Fallout4.esm",
+  "DefaultOutfit": "1E80AF:Fallout4.esm",
+  "SleepingOutfit": "1E80AF:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#D5CCCA",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

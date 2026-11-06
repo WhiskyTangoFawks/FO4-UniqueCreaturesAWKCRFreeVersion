@@ -1,0 +1,51 @@
+{
+  "FormKey": "0267BF:Fallout4.esm",
+  "EditorID": "RadStagFaction",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RadStag Faction"
+  },
+  "Relations": [
+    {
+      "Target": "022B31:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0267BF:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "0330BB:Fallout4.esm"
+    },
+    {
+      "Target": "03E0C8:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052407:Fallout4.esm",
+      "Reaction": "Friend"
+    },
+    {
+      "Target": "052408:Fallout4.esm",
+      "Reaction": "Ally"
+    },
+    {
+      "Target": "06E269:Fallout4.esm"
+    },
+    {
+      "Target": "106C31:Fallout4.esm"
+    },
+    {
+      "Target": "1E5F60:Fallout4.esm",
+      "Reaction": "Friend"
+    }
+  ],
+  "Flags": [
+    "HiddenFromPC"
+  ],
+  "CrimeValues": {
+    "Arrest": true,
+    "AttackOnSight": true
+  },
+  "VendorValues": {}
+}

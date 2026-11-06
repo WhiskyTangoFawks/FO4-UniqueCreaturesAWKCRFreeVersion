@@ -1,0 +1,141 @@
+{
+  "FormKey": "00A0D0:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncHermitCrab02Legendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 50,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 16,
+  "CalcMaxLevel": 22,
+  "DispositionBase": 35,
+  "UseTemplateActors": "7997",
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0540A8:DLCCoast.esm",
+  "Voice": "020C30:DLCCoast.esm",
+  "DefaultTemplate": "040C2E:DLCCoast.esm",
+  "TemplateActors": {
+    "TraitTemplate": "040C2E:DLCCoast.esm",
+    "FactionsTemplate": "040C2E:DLCCoast.esm",
+    "SpellListTemplate": "040C2E:DLCCoast.esm",
+    "AiDataTemplate": "00A0CF:Unique NPCs - Creatures and Monsters.esp",
+    "AiPackagesTemplate": "040C2E:DLCCoast.esm",
+    "InventoryTemplate": "040C2E:DLCCoast.esm",
+    "ScriptTemplate": "040C2E:DLCCoast.esm",
+    "DefPackListTemplate": "040C2E:DLCCoast.esm",
+    "AttackDataTemplate": "040C2E:DLCCoast.esm",
+    "KeywordsTemplate": "040C2E:DLCCoast.esm"
+  },
+  "Race": "0180A8:DLCCoast.esm",
+  "AttackRace": "0180A8:DLCCoast.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 1500.0
+    }
+  ],
+  "ForcedLocRefType": "040C31:DLCCoast.esm",
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "018623:DLCCoast.esm",
+    "05BA48:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "001C31:Unique NPCs - Creatures and Monsters.esp",
+    "002D39:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm",
+    "000A50:Unique NPCs - Creatures and Monsters.esp",
+    "000CC5:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Alpha Hermit Crab"
+  },
+  "CalculatedHealth": 1500,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "04F4AD:DLCCoast.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.3333,
+    "Muscular": 0.3333,
+    "Fat": 0.3333
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "05D706:DLCCoast.esm",
+  "DefaultOutfit": "00A052:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#F7EFEE",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

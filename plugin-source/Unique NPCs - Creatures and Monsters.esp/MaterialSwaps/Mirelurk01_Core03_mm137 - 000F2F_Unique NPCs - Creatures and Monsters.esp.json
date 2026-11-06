@@ -1,0 +1,11 @@
+{
+  "FormKey": "000F2F:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Mirelurk01_Core03_mm137",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Mirelurk\\Shell.BGSM",
+      "ReplacementMaterial": "actors\\Mirelurk\\Shell_mm137.BGSM"
+    }
+  ]
+}

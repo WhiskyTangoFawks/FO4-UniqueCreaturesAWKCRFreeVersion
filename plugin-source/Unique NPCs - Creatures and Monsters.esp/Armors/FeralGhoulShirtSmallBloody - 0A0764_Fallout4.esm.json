@@ -1,0 +1,97 @@
+{
+  "FormKey": "0A0764:Fallout4.esm",
+  "MajorRecordFlagsRaw": 4,
+  "EditorID": "FeralGhoulShirtSmallBloody",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "PreviewTransform": "248D71:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Feral Small Bloody Shirt"
+  },
+  "WorldModel": {
+    "Male": {
+      "Model": {
+        "File": "AWKCR\\Thirdstorm\\FeralGhoul\\FeralGhoul_ShirtSmall_GO.nif",
+        "Data": "0x0400000000000000000000000000000000000000"
+      }
+    }
+  },
+  "BipedBodyTemplate": {
+    "FirstPersonFlags": [
+      "TorsoArmor"
+    ]
+  },
+  "Race": "06B4EC:Fallout4.esm",
+  "Keywords": [
+    "00080E:Unique NPCs - Creatures and Monsters.esp",
+    "001838:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Armatures": [
+    {
+      "AddonIndex": 0,
+      "ArmorAddon": "0A0733:Fallout4.esm"
+    }
+  ],
+  "Weight": 1.0,
+  "Unused": "0x000000",
+  "AttachParentSlots": [
+    "000A33:Unique NPCs - Creatures and Monsters.esp",
+    "000F14:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Default"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "00183C:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "00183C:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Standard Epic"
+      },
+      "AddonIndex": 1,
+      "Keywords": [
+        "05F42D:Fallout4.esm"
+      ],
+      "Includes": [
+        {
+          "Mod": "00183C:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

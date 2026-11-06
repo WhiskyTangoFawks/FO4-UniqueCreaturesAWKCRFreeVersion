@@ -1,0 +1,11 @@
+{
+  "FormKey": "03B8A0:DLCNukaWorld.esm",
+  "EditorID": "DLC04_RadSkinGlowingTile01",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "DLC04\\Effects\\RadSkinTile01.BGSM",
+      "ReplacementMaterial": "DLC04\\Effects\\RadSkinGlowingTile.bgsm"
+    }
+  ]
+}

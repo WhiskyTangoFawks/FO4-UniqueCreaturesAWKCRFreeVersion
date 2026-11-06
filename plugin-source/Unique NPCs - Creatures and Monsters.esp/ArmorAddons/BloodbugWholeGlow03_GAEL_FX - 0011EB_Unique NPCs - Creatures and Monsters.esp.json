@@ -1,0 +1,22 @@
+{
+  "FormKey": "0011EB:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodbugWholeGlow03_GAEL_FX",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "Shield"
+    ]
+  },
+  "Race": "02456D:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "ArtObject": "000E1C:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

@@ -1,0 +1,130 @@
+{
+  "FormKey": "03C5EC:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_lvlRadGorilla_SAQuest",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "AutoCalcStats"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 40,
+  "CalcMaxLevel": 60,
+  "DispositionBase": 35,
+  "UseTemplateActors": "8107",
+  "Unknown": -17901,
+  "Factions": [
+    {
+      "Faction": "03B9E5:DLCNukaWorld.esm"
+    }
+  ],
+  "DeathItem": "0518D4:DLCNukaWorld.esm",
+  "DefaultTemplate": "00D347:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "TraitTemplate": "00D347:DLCNukaWorld.esm",
+    "StatsTemplate": "00D347:DLCNukaWorld.esm",
+    "SpellListTemplate": "00D347:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "00D347:DLCNukaWorld.esm",
+    "BaseDataTemplate": "00D347:DLCNukaWorld.esm",
+    "InventoryTemplate": "00D347:DLCNukaWorld.esm",
+    "ScriptTemplate": "00D347:DLCNukaWorld.esm",
+    "DefPackListTemplate": "00D347:DLCNukaWorld.esm",
+    "AttackDataTemplate": "00D347:DLCNukaWorld.esm",
+    "KeywordsTemplate": "00D347:DLCNukaWorld.esm"
+  },
+  "Race": "04CBCE:DLCNukaWorld.esm",
+  "AttackRace": "0D9804:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "2458BE:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Confidence": "Brave",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "001C2D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "0B3D81:Fallout4.esm",
+  "CalculatedHealth": 520,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0FDD1A:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.2,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0FA341:Fallout4.esm",
+  "DefaultOutfit": "051B7E:DLCNukaWorld.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "CrimeFaction": "03B9E5:DLCNukaWorld.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

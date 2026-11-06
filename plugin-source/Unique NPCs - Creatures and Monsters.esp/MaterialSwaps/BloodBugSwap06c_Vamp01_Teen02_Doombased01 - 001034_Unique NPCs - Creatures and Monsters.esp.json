@@ -1,0 +1,16 @@
+{
+  "FormKey": "001034:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodBugSwap06c_Vamp01_Teen02_Doombased01",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\bloodbug\\BloodBugRemap.BGSM",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugRemap01_DoomBased01.BGSM",
+      "ColorRemappingIndex": 0.495
+    },
+    {
+      "OriginalMaterial": "actors\\bloodbug\\bloodbugwing.bgem",
+      "ReplacementMaterial": "actors\\bloodbug\\BloodBugWingClear_DoomBased01.BGEM",
+      "ColorRemappingIndex": 0.495
+    }
+  ]
+}

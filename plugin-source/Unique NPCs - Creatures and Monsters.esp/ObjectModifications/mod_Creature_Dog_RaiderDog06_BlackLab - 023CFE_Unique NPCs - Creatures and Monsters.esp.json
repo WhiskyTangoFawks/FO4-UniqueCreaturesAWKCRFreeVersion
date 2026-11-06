@@ -1,0 +1,26 @@
+{
+  "MutagenObjectType": "NpcModification",
+  "FormKey": "023CFE:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "mod_Creature_Dog_RaiderDog06_BlackLab",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "RaiderDog - Black Lab - Smorris"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "RaiderDog - Black Lab - Smorris"
+  },
+  "AttachPoint": "24A0FA:Fallout4.esm",
+  "TargetOmodKeywords": [
+    "00187D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "Properties": [
+    {
+      "MutagenObjectType": "ObjectModFormLinkIntProperty<Npc+Property>",
+      "Property": "MaterialSwaps",
+      "Record": "000BB1:Unique NPCs - Creatures and Monsters.esp",
+      "Value": 365,
+      "FunctionType": "Add"
+    }
+  ]
+}

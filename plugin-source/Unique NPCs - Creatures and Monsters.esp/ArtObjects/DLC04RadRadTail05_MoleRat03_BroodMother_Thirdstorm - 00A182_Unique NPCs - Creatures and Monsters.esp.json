@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A182:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadRadTail05_MoleRat03_BroodMother_Thirdstorm",
+  "ObjectBounds": {
+    "First": "-3, -139, 22",
+    "Second": "3, -49, 29"
+  },
+  "Model": {
+    "File": "Actors\\DLC04\\RadRat\\Thirdstorm\\RadRadTail.nif",
+    "Data": "0x0400000003000000000000000100000001000000A81E8EF764647300295146A37172889464647300295146A36F9B5D7464647300295146A36E29669B6267736D096FD2F1",
+    "MaterialSwap": "00A0C8:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Type": "MagicHitEffect"
+}

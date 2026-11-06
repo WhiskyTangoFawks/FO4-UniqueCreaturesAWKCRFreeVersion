@@ -1,0 +1,21 @@
+{
+  "FormKey": "000DA4:Unique NPCs - Creatures and Monsters.esp",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "Dog_Vicious06_AlphaGlow02_DoomBased01",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\VDogGlow.BGEM",
+      "ReplacementMaterial": "actors\\ViciousDog\\VDogGlow_DoomBased01.BGEM"
+    },
+    {
+      "OriginalMaterial": "actors\\ViciousDog\\ViciousDog.BGSM",
+      "ReplacementMaterial": "actors\\ViciousDog\\ViciousDog_alpha_glow_DoomBased01.BGSM"
+    }
+  ],
+  "MajorFlags": [
+    "CustomSwap"
+  ]
+}

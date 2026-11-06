@@ -1,0 +1,15 @@
+{
+  "FormKey": "063896:Fallout4.esm",
+  "EditorID": "FeralGhoulSkinClothesVeryPink01_Vanilla",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes1.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\fgclothes1pink.bgsm"
+    },
+    {
+      "OriginalMaterial": "actors\\feralghoul\\fgclothes2.bgsm",
+      "ReplacementMaterial": "actors\\feralghoul\\fgclothes2pink.bgsm"
+    }
+  ]
+}

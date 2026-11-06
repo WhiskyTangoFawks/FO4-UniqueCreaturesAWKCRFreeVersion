@@ -1,0 +1,11 @@
+{
+  "FormKey": "00A443:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "DLC04RadRat01_Core02_SavrenX",
+  "TreeFolder": "DLC04\\Actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "Actors\\DLC04\\RadRat\\DLC04_RadRat_SavrenX.BGSM"
+    }
+  ]
+}

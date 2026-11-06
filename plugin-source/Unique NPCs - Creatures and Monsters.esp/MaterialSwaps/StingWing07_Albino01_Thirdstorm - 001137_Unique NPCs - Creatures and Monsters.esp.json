@@ -1,0 +1,15 @@
+{
+  "FormKey": "001137:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "StingWing07_Albino01_Thirdstorm",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\stingwing\\stingwing.bgsm",
+      "ReplacementMaterial": "actors\\stingwing\\StingWing04_Albino_Thirdstorm01.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\stingwing\\StingwingWing.BGEM",
+      "ReplacementMaterial": "actors\\stingwing\\StingwingWing04_Albino_Thirdstorm01.BGEM"
+    }
+  ]
+}

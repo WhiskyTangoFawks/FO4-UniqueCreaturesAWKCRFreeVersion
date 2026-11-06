@@ -1,0 +1,31 @@
+{
+  "FormKey": "0B03AC:Fallout4.esm",
+  "EditorID": "BloatflyWholeFatAA",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "Body",
+      "LeftHand",
+      "LeftArmUnderArmor",
+      "FX"
+    ]
+  },
+  "Race": "029463:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Bloatfly\\CharacterAssets\\BloatflyFat.nif",
+      "Data": "0x0400000007000000000000000500000003000000F8E471136464730063AA7A46218877706464730063AA7A463450ABB06464730038973CEADDD476D96464730063AA7A464F0FBECB646473001CDB88C53F61A2906464730063AA7A460F2C2A00646473001CDB88C5BFF5E3846267736D1E73EAE4BB6857696267736DD550C98AB9D2DEF06267656D1E73EAE4"
+    }
+  },
+  "BoneData": {}
+}

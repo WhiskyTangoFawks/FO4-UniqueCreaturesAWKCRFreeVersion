@@ -1,0 +1,173 @@
+{
+  "FormKey": "0009E6:Unique NPCs - Creatures and Monsters.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncRaiderDog01_GermanShepherd",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 5,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.0
+  },
+  "CalcMinLevel": 12,
+  "CalcMaxLevel": 15,
+  "DispositionBase": 35,
+  "UseTemplateActors": "7996",
+  "Unknown": -31087,
+  "Factions": [
+    {
+      "Faction": "01CBED:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF6B:Fallout4.esm",
+  "Voice": "019FE2:Fallout4.esm",
+  "DefaultTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+  "TemplateActors": {
+    "FactionsTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "SpellListTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "AiDataTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "AiPackagesTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "InventoryTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "ScriptTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "DefPackListTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp",
+    "AttackDataTemplate": "019818:Unique NPCs - Creatures and Monsters.esp",
+    "KeywordsTemplate": "0009E5:Unique NPCs - Creatures and Monsters.esp"
+  },
+  "Race": "000BA4:Unique NPCs - Creatures and Monsters.esp",
+  "CombatOverridePackageList": "0782A7:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsFriendsAndAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 1500,
+  "AggroRadiusWarnOrAttack": 1250,
+  "AggroRadiusAttack": 750,
+  "Keywords": [
+    "024593:Fallout4.esm",
+    "1909D7:Fallout4.esm",
+    "001C1C:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CF2:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CF2:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96D:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Attack Dog"
+  },
+  "CalculatedHealth": 110,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 194,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "1EA89A:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.85,
+  "NAM7": 0.0,
+  "HeightMax": 1.4,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "03D766:Fallout4.esm",
+  "DefaultOutfit": "0009E4:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

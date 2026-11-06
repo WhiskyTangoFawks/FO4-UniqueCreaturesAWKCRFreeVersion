@@ -1,0 +1,14 @@
+{
+  "FormKey": "00A027:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "CreatureParts_DLC03_FogCrawler01_Core",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "014175:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

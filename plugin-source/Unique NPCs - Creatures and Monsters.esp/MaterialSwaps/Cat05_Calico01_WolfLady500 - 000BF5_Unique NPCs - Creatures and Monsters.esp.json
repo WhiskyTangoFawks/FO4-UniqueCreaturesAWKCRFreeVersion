@@ -1,0 +1,10 @@
+{
+  "FormKey": "000BF5:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Cat05_Calico01_WolfLady500",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\Cat\\body.BGSM",
+      "ReplacementMaterial": "actors\\Cat\\body_WolfLady500_Calico01.BGSM"
+    }
+  ]
+}

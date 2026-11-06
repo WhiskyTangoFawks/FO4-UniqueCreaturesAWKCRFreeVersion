@@ -1,0 +1,29 @@
+{
+  "FormKey": "00122C:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "BloodbugWholeSwampAdult02_DoomBased01",
+  "BodyTemplate": {
+    "FirstPersonFlags": [
+      "FaceGenHead",
+      "FX"
+    ]
+  },
+  "Race": "02456D:Fallout4.esm",
+  "Priority": {
+    "Male": 0,
+    "Female": 0
+  },
+  "WeightSliderEnabled": {
+    "Male": false,
+    "Female": false
+  },
+  "Unknown": 2,
+  "Unknown2": 23,
+  "WorldModel": {
+    "Male": {
+      "File": "Actors\\Mosquito\\CharacterAssets\\BloodBugAdultBase.nif",
+      "Data": "0x040000000E000000000000000800000003000000DCDF37536464730060FA697FA10BED496464730060FA697F501D693D6464730038973CEA2DC9B3276464730038973CEA89716F5E6464730038973CEA05B331306464730060FA697F1B5AE4D06464730060FA697F26583FAD6464730060FA697FCDE992D8646473001CDB88C593C93B6A6464730038973CEADA8E9291646473001CDB88C5071392D16464730060FA697F0F2C2A00646473001CDB88C53450ABB06464730038973CEA1AF9A29C6267656D47A6C56D38C76B796267736D17085809A803D17B6267736D47A6C56D"
+    }
+  },
+  "ArtObject": "00121E:Unique NPCs - Creatures and Monsters.esp",
+  "BoneData": {}
+}

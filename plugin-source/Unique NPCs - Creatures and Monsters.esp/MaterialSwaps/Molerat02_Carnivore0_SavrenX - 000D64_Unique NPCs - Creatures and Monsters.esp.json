@@ -1,0 +1,19 @@
+{
+  "FormKey": "000D64:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Molerat02_Carnivore0_SavrenX",
+  "TreeFolder": "actors",
+  "Substitutions": [
+    {
+      "OriginalMaterial": "actors\\molerat\\hairs.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\hairs_Carnivore_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\molerat.bgsm",
+      "ReplacementMaterial": "actors\\molerat\\carnivore_SavrenX.BGSM"
+    },
+    {
+      "OriginalMaterial": "actors\\molerat\\teeth.BGSM",
+      "ReplacementMaterial": "actors\\molerat\\teeth_SavrenX.BGSM"
+    }
+  ]
+}
