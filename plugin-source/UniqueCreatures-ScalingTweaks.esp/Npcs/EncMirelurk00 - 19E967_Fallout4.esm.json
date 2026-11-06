@@ -1,0 +1,191 @@
+{
+  "FormKey": "19E967:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "EncMirelurk00",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-45, -45, 0",
+    "Second": "45, 45, 131"
+  },
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 9,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 0.5
+  },
+  "CalcMinLevel": 5,
+  "CalcMaxLevel": 11,
+  "DispositionBase": 35,
+  "UseTemplateActors": "7740",
+  "Unknown": 17,
+  "Factions": [
+    {
+      "Faction": "019F7E:Fallout4.esm"
+    },
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "02689D:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "02EF69:Fallout4.esm",
+  "Voice": "03614E:Fallout4.esm",
+  "DefaultTemplate": "024002:Fallout4.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "024002:Fallout4.esm",
+    "SpellListTemplate": "024002:Fallout4.esm",
+    "AiDataTemplate": "024002:Fallout4.esm",
+    "AiPackagesTemplate": "024002:Fallout4.esm",
+    "ScriptTemplate": "024002:Fallout4.esm",
+    "DefPackListTemplate": "024002:Fallout4.esm",
+    "AttackDataTemplate": "024002:Fallout4.esm",
+    "KeywordsTemplate": "024002:Fallout4.esm"
+  },
+  "Race": "001259:Unique NPCs - Creatures and Monsters.esp",
+  "AttackRace": "023FFC:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 80.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 25.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 45.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 30.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0986CA:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusWarn": 2000,
+  "AggroRadiusWarnOrAttack": 1500,
+  "AggroRadiusAttack": 1000,
+  "Packages": [
+    "042A1C:Fallout4.esm"
+  ],
+  "Keywords": [
+    "0018A4:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CF8:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CF8:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Softshell Mirelurk"
+  },
+  "CalculatedHealth": 20,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "CombatStyle": "0F0B87:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.15,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "033F49:Fallout4.esm",
+  "DefaultOutfit": "00125C:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

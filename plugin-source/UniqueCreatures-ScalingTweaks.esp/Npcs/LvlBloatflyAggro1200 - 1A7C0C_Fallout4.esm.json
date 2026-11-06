@@ -1,0 +1,155 @@
+{
+  "FormKey": "1A7C0C:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "LvlBloatflyAggro1200",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "ObjectBounds": {
+    "First": "-5, -4, -4",
+    "Second": "5, 4, 4"
+  },
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 4,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 1
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "8079",
+  "Unknown": 2,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    },
+    {
+      "Faction": "028670:Fallout4.esm"
+    },
+    {
+      "Faction": "0EDCE3:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0375B8:Fallout4.esm",
+  "Voice": "033206:Fallout4.esm",
+  "DefaultTemplate": "03320A:Fallout4.esm",
+  "TemplateActors": {},
+  "Race": "029463:Fallout4.esm",
+  "AttackRace": "029463:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "1504FB:Fallout4.esm",
+      "Value": 5.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "03175B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0375BB:Fallout4.esm",
+        "Count": 100
+      }
+    }
+  ],
+  "Confidence": "Brave",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsAllies",
+  "AggroRadiusBehaviorEnabled": true,
+  "AggroRadiusAttack": 1200,
+  "Keywords": [
+    "0F23C5:Fallout4.esm",
+    "00188E:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "Class": "031757:Fallout4.esm",
+  "CalculatedHealth": 50,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "03935F:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.75,
+  "NAM7": 0.0,
+  "HeightMax": 1.15,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0ADE0C:Fallout4.esm",
+  "DefaultOutfit": "029468:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

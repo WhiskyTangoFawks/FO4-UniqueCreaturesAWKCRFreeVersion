@@ -1,0 +1,193 @@
+{
+  "FormKey": "014455:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC03_EncFogCrawler05",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn",
+    "AutoCalcStats"
+  ],
+  "XpValueOffset": 115,
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.25
+  },
+  "CalcMinLevel": 75,
+  "CalcMaxLevel": 110,
+  "DispositionBase": 35,
+  "UseTemplateActors": "3892",
+  "Unknown": -18421,
+  "Factions": [
+    {
+      "Faction": "043223:DLCCoast.esm"
+    }
+  ],
+  "DeathItem": "03DDDD:DLCCoast.esm",
+  "Voice": "020C19:DLCCoast.esm",
+  "DefaultTemplate": "00A2CA:DLCCoast.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "00A2CA:DLCCoast.esm",
+    "AiDataTemplate": "00A2CA:DLCCoast.esm",
+    "AiPackagesTemplate": "00A2CA:DLCCoast.esm",
+    "InventoryTemplate": "00A2CA:DLCCoast.esm",
+    "ScriptTemplate": "00A2CA:DLCCoast.esm",
+    "DefPackListTemplate": "00A2CA:DLCCoast.esm",
+    "AttackDataTemplate": "00A2CA:DLCCoast.esm"
+  },
+  "Race": "014174:DLCCoast.esm",
+  "AttackRace": "014174:DLCCoast.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 13.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 2000.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002DE:Fallout4.esm",
+      "Value": 140.0
+    },
+    {
+      "ActorValue": "0002DF:Fallout4.esm",
+      "Value": 140.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 400.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 350.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "113339:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "11333B:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "05BA48:Fallout4.esm",
+    "1437E9:Fallout4.esm",
+    "2243AB:Fallout4.esm",
+    "2243AA:Fallout4.esm",
+    "1C5020:Fallout4.esm",
+    "115A92:Fallout4.esm",
+    "03A515:DLCCoast.esm",
+    "0022D7:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001DBC:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001DBC:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "05F96C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Enraged Fog Crawler"
+  },
+  "CalculatedHealth": 2520,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "01C86F:DLCCoast.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 0.95,
+  "NAM7": 0.0,
+  "HeightMax": 1.1,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "04B9C5:DLCCoast.esm",
+  "DefaultOutfit": "000EEA:Unique NPCs - Creatures and Monsters.esp",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

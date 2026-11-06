@@ -1,0 +1,162 @@
+{
+  "FormKey": "00D354:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "EditorID": "DLC04_encRadGorillaKing",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "AutoCalcStats"
+  ],
+  "Level": {
+    "MutagenObjectType": "PcLevelMult",
+    "LevelMult": 1.25
+  },
+  "CalcMinLevel": 50,
+  "CalcMaxLevel": 80,
+  "DispositionBase": 35,
+  "UseTemplateActors": "7996",
+  "Unknown": 9634,
+  "Factions": [
+    {
+      "Faction": "022B31:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "0518D4:DLCNukaWorld.esm",
+  "DefaultTemplate": "00D347:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "FactionsTemplate": "00D347:DLCNukaWorld.esm",
+    "SpellListTemplate": "00D347:DLCNukaWorld.esm",
+    "AiDataTemplate": "00D347:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "00D347:DLCNukaWorld.esm",
+    "InventoryTemplate": "00D347:DLCNukaWorld.esm",
+    "ScriptTemplate": "00D347:DLCNukaWorld.esm",
+    "DefPackListTemplate": "00D347:DLCNukaWorld.esm",
+    "AttackDataTemplate": "00D347:DLCNukaWorld.esm",
+    "KeywordsTemplate": "00D347:DLCNukaWorld.esm"
+  },
+  "Race": "04CBCE:DLCNukaWorld.esm",
+  "AttackRace": "0D9804:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "2458BE:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 250.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 75.0
+    },
+    {
+      "ActorValue": "0002EA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 100,
+  "Responsibility": "NoCrime",
+  "Keywords": [
+    "001C2D:Unique NPCs - Creatures and Monsters.esp"
+  ],
+  "AttachParentSlots": [
+    "24A0FA:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinBase"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CED:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    },
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "SkinRandom"
+      },
+      "Default": true,
+      "Includes": [
+        {
+          "Mod": "001CED:Unique NPCs - Creatures and Monsters.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "0B3D81:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ghoulrilla King"
+  },
+  "CalculatedHealth": 570,
+  "CalculatedActionPoints": 100,
+  "GearedUpWeapons": 1,
+  "Unused": 66,
+  "HairColor": "0A042E:Fallout4.esm",
+  "CombatStyle": "0FDD1A:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.2,
+  "NAM7": 0.0,
+  "HeightMax": 1.3,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "InheritsSoundsFrom": "0FA341:Fallout4.esm",
+  "DefaultOutfit": "051B7E:DLCNukaWorld.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

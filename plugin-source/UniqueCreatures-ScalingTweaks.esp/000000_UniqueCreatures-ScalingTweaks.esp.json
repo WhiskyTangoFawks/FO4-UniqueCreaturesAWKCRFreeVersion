@@ -1,0 +1,15 @@
+{
+  "ModKey": "UniqueCreatures-ScalingTweaks.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95,
+      "NextFormID": 2048
+    },
+    "Author": "WhiskyTangoFawks",
+    "Description": "Unique NPCs Scaling Patch"
+  }
+}
