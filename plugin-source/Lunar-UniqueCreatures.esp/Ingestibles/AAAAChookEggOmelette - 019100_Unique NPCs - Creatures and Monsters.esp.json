@@ -1,0 +1,58 @@
+{
+  "FormKey": "019100:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "AAAAChookEggOmelette",
+  "ObjectBounds": {
+    "First": "-8, -7, 0",
+    "Second": "11, 7, 1"
+  },
+  "PreviewTransform": "239FB9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chicken Egg and Radroach Omelette"
+  },
+  "Keywords": [
+    "055ECC:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\DeathclawOmelette.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "CraftingSound": "112870:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Fortifies run speed for 2 hours."
+  },
+  "Weight": 0.1,
+  "Value": 25,
+  "Flags": [
+    "NoAutoCalc",
+    "FoodItem"
+  ],
+  "ConsumeSound": "0BB044:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "00397E:Fallout4.esm",
+      "Data": {
+        "Magnitude": 10.0,
+        "Duration": 10
+      }
+    },
+    {
+      "BaseEffect": "237E51:Fallout4.esm",
+      "Data": {
+        "Magnitude": 3.0,
+        "Duration": 7200
+      }
+    },
+    {
+      "BaseEffect": "024056:Fallout4.esm",
+      "Data": {
+        "Magnitude": 8.0
+      }
+    }
+  ]
+}

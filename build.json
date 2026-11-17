@@ -1,4 +1,4 @@
 {"version":1,"steps":[
 {"copy":["Sound","Textures","meshes"]},
-{"compile":["Unique NPCs - Creatures and Monsters.esp","UniqueCreatures-ScalingTweaks.esp","UNPC - ChickensRabbits.esp","UNPC - SeaClaws.esp"]}
+{"compile":["Unique NPCs - Creatures and Monsters.esp","UniqueCreatures-ScalingTweaks.esp","UNPC - ChickensRabbits.esp","UNPC - SeaClaws.esp","Lunar-UniqueCreatures.esp"]}
 ]}

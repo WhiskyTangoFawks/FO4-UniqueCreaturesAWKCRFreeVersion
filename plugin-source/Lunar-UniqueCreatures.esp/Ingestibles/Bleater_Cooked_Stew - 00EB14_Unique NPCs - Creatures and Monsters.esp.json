@@ -1,0 +1,59 @@
+{
+  "FormKey": "00EB14:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "Bleater_Cooked_Stew",
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 7"
+  },
+  "PreviewTransform": "239FBC:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bleater Stew"
+  },
+  "Keywords": [
+    "000884:Fallout4.esm",
+    "055ECC:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "SetDressing\\FoodAndFoodWare\\RadStagStew.nif",
+    "Data": "0x04000000040000000000000002000000010000008753BE4364647300B64C8CDC5E3FB82064647300B64C8CDC40D66DC064647300B64C8CDCF908D512646473001CDB88C5BEF53FB76267736D11388219"
+  },
+  "CraftingSound": "11286F:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "+25 Carry weight for 2 hours."
+  },
+  "Weight": 1.0,
+  "Value": 50,
+  "Flags": [
+    "NoAutoCalc",
+    "FoodItem"
+  ],
+  "ConsumeSound": "0BB044:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "00397E:Fallout4.esm",
+      "Data": {
+        "Magnitude": 15.0,
+        "Duration": 10
+      }
+    },
+    {
+      "BaseEffect": "150733:Fallout4.esm",
+      "Data": {
+        "Magnitude": 25.0,
+        "Duration": 3600
+      }
+    },
+    {
+      "BaseEffect": "024056:Fallout4.esm",
+      "Data": {
+        "Magnitude": 7.0
+      }
+    }
+  ]
+}

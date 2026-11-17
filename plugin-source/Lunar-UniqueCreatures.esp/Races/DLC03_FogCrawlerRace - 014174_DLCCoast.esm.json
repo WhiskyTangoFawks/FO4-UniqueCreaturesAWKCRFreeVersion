@@ -1,0 +1,669 @@
+{
+  "FormKey": "014174:DLCCoast.esm",
+  "EditorID": "DLC03_FogCrawlerRace",
+  "AnimationSound": "04B473:DLCCoast.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "right arm swipe"
+  },
+  "ActorEffect": [
+    "1CCDA3:Fallout4.esm",
+    "04EBB7:DLCCoast.esm"
+  ],
+  "Skin": "014175:DLCCoast.esm",
+  "BipedBodyTemplate": {},
+  "Keywords": [
+    "057760:DLCCoast.esm",
+    "013795:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 150.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D8:Fallout4.esm",
+      "Value": 3.0
+    },
+    {
+      "ActorValue": "0002D9:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "0002DC:Fallout4.esm",
+      "Value": 300.0
+    },
+    {
+      "ActorValue": "0002E0:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Height": {
+    "Male": 1.0,
+    "Female": 1.0
+  },
+  "DefaultWeight": {
+    "Male": {
+      "Thin": 0.3333,
+      "Muscular": 0.3333,
+      "Fat": 0.3333
+    },
+    "Female": {
+      "Thin": 0.333333,
+      "Muscular": 0.333333,
+      "Fat": 0.333333
+    }
+  },
+  "Flags": [
+    "Walks",
+    "NotPunishable",
+    "NoCombatInWater",
+    "UsesHeadTrackAnims",
+    "UseWorldRaycastsForFootIK",
+    "CantOpenDoors",
+    "CanDualWield",
+    "CanMeleeWhenKnockedDown",
+    "Ungendered",
+    "UseLargeActorPathing",
+    "0x400000000000",
+    "DisableWeaponCulling",
+    "UseQuadrupedController",
+    "CannotUsePlayableItems"
+  ],
+  "AccelerationRate": 1.0,
+  "DecelerationRate": 1.0,
+  "Size": "ExtraLarge",
+  "Unknown": "0xFFFFFFFFFFFFFFFF",
+  "AngularAccelerationRate": 0.25,
+  "AngularTolerance": 5.0,
+  "Unknown2": "0x00000000000000000000000000000000000000000000000000000000000096C300000000",
+  "SeverableDecalCount": 2,
+  "ExplodableDecalCount": 2,
+  "SeverableExplosion": "0824EF:Fallout4.esm",
+  "SeverableImpactDataSet": "07D6AE:Fallout4.esm",
+  "ExplodableExplosion": "0824EF:Fallout4.esm",
+  "ExplodableImpactDataSet": "07D6AE:Fallout4.esm",
+  "OrientationLimitsPitch": 90.0,
+  "OrientationLimitsRoll": 90.0,
+  "SkeletalModel": {
+    "Male": {
+      "MutagenObjectType": "SimpleModel",
+      "File": "Actors\\DLC03\\FogCrawler\\CharacterAssets\\skeleton.nif",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "MovementTypeNames": [
+    "BLDO",
+    "RUN1",
+    "SNEK",
+    "SWIM",
+    "WALK"
+  ],
+  "Voices": {
+    "Male": "01D968:Fallout4.esm",
+    "Female": "00002E:Fallout4.esm"
+  },
+  "FacegenMainClamp": 5.0,
+  "FacegenFaceClamp": 3.0,
+  "Attacks": [
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStartCharge_1"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1",
+      "RequiredSlot": "013F42:Fallout4.esm",
+      "Description": "Right Swipe Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10",
+      "Description": "No arm head butt"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_10_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_1_Mirrored",
+      "RequiredSlot": "013F43:Fallout4.esm",
+      "Description": "Left Swipe Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_2",
+      "RequiredSlot": "013F42:Fallout4.esm",
+      "Description": "Overhead double arm Strike"
+    },
+    {
+      "AttackData": {
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_2_Mirrored",
+      "RequiredSlot": "013F43:Fallout4.esm"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_3",
+      "RequiredSlot": "049BE7:Fallout4.esm",
+      "Description": "Jump Downward Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_3_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "03A516:DLCCoast.esm",
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -120.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4",
+      "Description": "90 Left Head Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Spell": "03A516:DLCCoast.esm",
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 120.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_4_Mirrored",
+      "Description": "90 Right Head Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 120.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5",
+      "RequiredSlot": "04334C:Fallout4.esm",
+      "Description": "90 Right Claw Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -120.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_5_Mirrored",
+      "RequiredSlot": "04334C:Fallout4.esm",
+      "Description": "90 Left Claw Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "Left arm swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 75.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_6_Mirrored",
+      "RequiredSlot": "049BE4:Fallout4.esm",
+      "Description": "right arm swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 0.5,
+        "Flags": [
+          "PowerAttack"
+        ],
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0,
+        "StaggerOffset": 1
+      },
+      "AttackEvent": "meleeStart_7",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "Run Jump Attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_7_Mirrored"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "Running Attack Right Swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "StrikeAngle": 35.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_8_Mirrored",
+      "RequiredSlot": "0A2710:Fallout4.esm",
+      "Description": "Running Attack Left Swipe"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": -179.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9",
+      "RequiredSlot": "049BE6:Fallout4.esm",
+      "Description": "180 Left attack"
+    },
+    {
+      "AttackData": {
+        "DamageMult": 1.0,
+        "Chance": 1.0,
+        "Flags": [
+          "RotatingAttack"
+        ],
+        "AttackAngle": 179.0,
+        "StrikeAngle": 90.0,
+        "ActionPointsMult": 1.0
+      },
+      "AttackEvent": "meleeStart_9_Mirrored",
+      "RequiredSlot": "0A2710:Fallout4.esm",
+      "Description": "180 right attack"
+    }
+  ],
+  "BodyData": {
+    "Male": {
+      "Index": "BodyTexture"
+    },
+    "Female": {
+      "Index": "BodyTexture"
+    }
+  },
+  "BodyPartData": "019D3D:DLCCoast.esm",
+  "BehaviorGraph": {
+    "Male": {
+      "File": "Actors\\DLC03\\FogCrawler\\FogCrawlerProject.hkx",
+      "Data": "0x0400000000000000000000000000000000000000"
+    }
+  },
+  "ImpactMaterialType": "02295A:Fallout4.esm",
+  "MeatCapTextureSet": "0C32D2:Fallout4.esm",
+  "CollarTextureSet": "0C32D2:Fallout4.esm",
+  "SoundOpenCorpse": "0F7B66:Fallout4.esm",
+  "SoundCloseCorpse": "0F7B67:Fallout4.esm",
+  "BipedObjects": [
+    {
+      "Key": "HairTop",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "HairLong",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "FaceGenHead",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Body",
+      "Value": {
+        "Name": "BODY"
+      }
+    },
+    {
+      "Key": "LeftHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightHand",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegUnderArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "TorsoArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightArmArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "LeftLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "RightLegArmor",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Headband",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Eyes",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Beard",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Mouth",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Neck",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Ring",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Scalp",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Decapitation",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed54",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed55",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed56",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed57",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Unnamed58",
+      "Value": {
+        "Name": ""
+      }
+    },
+    {
+      "Key": "Shield",
+      "Value": {
+        "Name": "Addons"
+      }
+    },
+    {
+      "Key": "Pipboy",
+      "Value": {
+        "Name": "FX01"
+      }
+    },
+    {
+      "Key": "FX",
+      "Value": {
+        "Name": ""
+      }
+    }
+  ],
+  "EquipmentFlags": [
+    "Spell",
+    "Shield",
+    "Torch"
+  ],
+  "EquipmentSlots": [
+    {
+      "Slot": "013F42:Fallout4.esm"
+    },
+    {
+      "Slot": "013F43:Fallout4.esm"
+    },
+    {
+      "Slot": "04334F:Fallout4.esm"
+    }
+  ],
+  "UnarmedWeapon": "017ECB:DLCCoast.esm",
+  "BaseMovementDefault": "01536B:DLCCoast.esm",
+  "Subgraphs": [
+    {
+      "BehaviorGraph": "Actors\\DLC03\\FogCrawler\\Behaviors\\FogCrawlerCoreBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm",
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\DLC03\\FogCrawler\\Animations\\Injured\\MobilityDown",
+        "Actors\\DLC03\\FogCrawler\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\DLC03\\FogCrawler\\Behaviors\\FogCrawlerCoreBehavior.hkx",
+      "ActorKeywords": [
+        "030B01:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\DLC03\\FogCrawler\\Animations\\Injured\\MobilityLeft",
+        "Actors\\DLC03\\FogCrawler\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\DLC03\\FogCrawler\\Behaviors\\FogCrawlerCoreBehavior.hkx",
+      "AnimationPaths": [
+        "Actors\\DLC03\\FogCrawler\\Animations"
+      ],
+      "Role": "Weapon"
+    },
+    {
+      "BehaviorGraph": "Actors\\DLC03\\FogCrawler\\Behaviors\\FogCrawlerCoreBehavior.hkx",
+      "ActorKeywords": [
+        "030B00:Fallout4.esm"
+      ],
+      "AnimationPaths": [
+        "Actors\\DLC03\\FogCrawler\\Animations\\Injured\\MobilityRight",
+        "Actors\\DLC03\\FogCrawler\\Animations"
+      ],
+      "Role": "Weapon"
+    }
+  ],
+  "IdleChatterTimeMin": 3.0,
+  "IdleChatterTimeMax": 12.0,
+  "DialogueQuest": "020C1C:DLCCoast.esm",
+  "BoneData": {}
+}

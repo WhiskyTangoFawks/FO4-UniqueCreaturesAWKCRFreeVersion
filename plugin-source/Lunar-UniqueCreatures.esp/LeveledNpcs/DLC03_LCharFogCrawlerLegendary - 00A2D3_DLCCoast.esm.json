@@ -1,0 +1,45 @@
+{
+  "FormKey": "00A2D3:DLCCoast.esm",
+  "EditorID": "DLC03_LCharFogCrawlerLegendary",
+  "Flags": [
+    "CalculateFromAllLevelsLessThanOrEqualPlayer",
+    "CalculateForEachItemInCount"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "00A2CE:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 30,
+        "Reference": "00A2CF:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 45,
+        "Reference": "00A2D0:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 58,
+        "Reference": "00A2D1:DLCCoast.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 75,
+        "Reference": "014456:DLCCoast.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

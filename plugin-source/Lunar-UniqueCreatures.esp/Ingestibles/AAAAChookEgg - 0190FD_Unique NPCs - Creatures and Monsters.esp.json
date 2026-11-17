@@ -1,0 +1,51 @@
+{
+  "FormKey": "0190FD:Unique NPCs - Creatures and Monsters.esp",
+  "EditorID": "AAAAChookEgg",
+  "ObjectBounds": {
+    "First": "-2, -2, -2",
+    "Second": "2, 2, 2"
+  },
+  "PreviewTransform": "046B62:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chicken Egg"
+  },
+  "Keywords": [
+    "055ECC:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Jets\\RadChicken\\Egg01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "CraftingSound": "112870:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Weight": 0.1,
+  "Value": 8,
+  "Flags": [
+    "NoAutoCalc",
+    "FoodItem"
+  ],
+  "ConsumeSound": "245A8C:Fallout4.esm",
+  "AddictionName": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Effects": [
+    {
+      "BaseEffect": "00397E:Fallout4.esm",
+      "Data": {
+        "Magnitude": 1.0,
+        "Duration": 10
+      }
+    },
+    {
+      "BaseEffect": "024056:Fallout4.esm",
+      "Data": {
+        "Magnitude": 7.0
+      }
+    }
+  ]
+}
