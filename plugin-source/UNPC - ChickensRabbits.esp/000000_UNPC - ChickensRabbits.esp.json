@@ -1,0 +1,13 @@
+{
+  "ModKey": "UNPC - ChickensRabbits.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "NextFormID": 1369
+    },
+    "Author": ""
+  }
+}
