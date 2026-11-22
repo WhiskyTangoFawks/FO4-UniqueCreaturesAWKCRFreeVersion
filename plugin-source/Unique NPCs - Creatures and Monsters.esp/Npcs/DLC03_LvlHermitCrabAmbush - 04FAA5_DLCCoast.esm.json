@@ -13,23 +13,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "XMarker",
-            "Object": "00003B:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "AvailableCondition3",
             "Object": "000375:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "RangedAttack",
-            "Object": "04A675:DLCCoast.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DLC03HermitCrabSpawnSpell",
-            "Object": "04B353:DLCCoast.esm"
+            "Name": "DLC03HermitCrabActiveSpawn",
+            "Object": "04B355:DLCCoast.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -38,8 +28,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DLC03HermitCrabActiveSpawn",
-            "Object": "04B355:DLCCoast.esm"
+            "Name": "DLC03HermitCrabSpawnSpell",
+            "Object": "04B353:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RangedAttack",
+            "Object": "04A675:DLCCoast.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "XMarker",
+            "Object": "00003B:Fallout4.esm"
           }
         ]
       },
@@ -48,13 +48,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Aggression",
-            "Object": "0002BC:Fallout4.esm"
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",

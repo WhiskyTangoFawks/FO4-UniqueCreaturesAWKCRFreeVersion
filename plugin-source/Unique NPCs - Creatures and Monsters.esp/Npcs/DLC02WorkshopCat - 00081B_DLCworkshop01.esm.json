@@ -18,12 +18,12 @@
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bCountsForPopulation"
+            "Name": "bAllowMove",
+            "Data": true
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bAllowMove",
-            "Data": true
+            "Name": "bCountsForPopulation"
           }
         ]
       }

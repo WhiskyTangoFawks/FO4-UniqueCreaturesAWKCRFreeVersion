@@ -1,0 +1,40 @@
+{
+  "ModKey": "Lunar-UniqueCreatures.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Mator Smash v1.0.2.0",
+    "Description": "Smashed patch:\r\nDLCRobot.esm\r\nDLCworkshop01.esm\r\nDLCCoast.esm\r\nDLCworkshop02.esm\r\nDLCworkshop03.esm\r\nDLCNukaWorld.esm\r\nLunarFalloutOverhaul.esp\r\nUnique NPCs - Creatures and Monsters.esp\r\n",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCworkshop01.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "LunarFalloutOverhaul.esp",
+        "FileSize": 0
+      },
+      {
+        "Master": "Unique NPCs - Creatures and Monsters.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

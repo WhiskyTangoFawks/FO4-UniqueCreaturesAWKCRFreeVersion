@@ -12,6 +12,11 @@
         "Name": "workshopnpcscript",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          },
+          {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "bAllowMove",
             "Data": true
@@ -19,11 +24,6 @@
           {
             "MutagenObjectType": "ScriptBoolProperty",
             "Name": "bCountsForPopulation"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WorkshopParent",
-            "Object": "02058E:Fallout4.esm"
           }
         ]
       }

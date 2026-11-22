@@ -13,13 +13,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Aggression",
-            "Object": "0002BC:Fallout4.esm"
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -43,10 +43,10 @@
   "Unknown": 16184,
   "Factions": [
     {
-      "Faction": "022B31:Fallout4.esm"
+      "Faction": "00958A:DLCCoast.esm"
     },
     {
-      "Faction": "00958A:DLCCoast.esm"
+      "Faction": "022B31:Fallout4.esm"
     }
   ],
   "DeathItem": "00958B:DLCCoast.esm",

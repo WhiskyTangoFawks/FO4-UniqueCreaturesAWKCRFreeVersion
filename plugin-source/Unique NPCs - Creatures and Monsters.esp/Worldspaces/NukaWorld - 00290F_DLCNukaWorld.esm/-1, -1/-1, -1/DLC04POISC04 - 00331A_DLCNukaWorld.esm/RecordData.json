@@ -1499,24 +1499,29 @@
             "Name": "POISC08_POISpawnerScript",
             "Properties": [
               {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "ActorToSpawn",
-                "Object": "00A0F9:Unique NPCs - Creatures and Monsters.esp"
-              },
-              {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "LinkHoldPosition",
-                "Object": "04252F:DLCNukaWorld.esm"
-              },
-              {
                 "MutagenObjectType": "ScriptIntProperty",
                 "Name": "ActorDifficulty",
                 "Data": 3
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "ActorToSpawn",
+                "Object": "00A0F9:Unique NPCs - Creatures and Monsters.esp"
+              },
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "DMP_Combat_HoldPosition_128",
+                "Object": "042241:Fallout4.esm"
+              },
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
                 "Name": "DMP_Sandbox_Prim",
                 "Object": "1CA8CF:Fallout4.esm"
+              },
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "LinkHoldPosition",
+                "Object": "04252F:DLCNukaWorld.esm"
               },
               {
                 "MutagenObjectType": "ScriptObjectProperty",
@@ -1556,11 +1561,6 @@
                     "Object": "04252C:DLCNukaWorld.esm"
                   }
                 ]
-              },
-              {
-                "MutagenObjectType": "ScriptObjectProperty",
-                "Name": "DMP_Combat_HoldPosition_128",
-                "Object": "042241:Fallout4.esm"
               }
             ]
           }

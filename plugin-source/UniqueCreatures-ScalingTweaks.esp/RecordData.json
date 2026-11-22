@@ -1,0 +1,36 @@
+{
+  "ModKey": "UniqueCreatures-ScalingTweaks.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "WhiskyTangoFawks",
+    "Description": "Unique NPCs Scaling Patch",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCworkshop01.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "Unique NPCs - Creatures and Monsters.esp",
+        "FileSize": 0
+      }
+    ]
+  }
+}

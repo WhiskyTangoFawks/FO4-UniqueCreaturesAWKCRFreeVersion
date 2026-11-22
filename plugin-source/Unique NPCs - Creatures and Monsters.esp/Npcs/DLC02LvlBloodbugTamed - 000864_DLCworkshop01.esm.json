@@ -27,13 +27,13 @@
         "Name": "workshopnpcscript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bApplyWorkshopOwnerFaction"
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkshopParent",
             "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bApplyWorkshopOwnerFaction"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -60,6 +60,9 @@
   "Unknown": 29507,
   "Factions": [
     {
+      "Faction": "000859:DLCworkshop01.esm"
+    },
+    {
       "Faction": "022B31:Fallout4.esm"
     },
     {
@@ -67,9 +70,6 @@
     },
     {
       "Faction": "0EDCE2:Fallout4.esm"
-    },
-    {
-      "Faction": "000859:DLCworkshop01.esm"
     }
   ],
   "DeathItem": "028667:Fallout4.esm",

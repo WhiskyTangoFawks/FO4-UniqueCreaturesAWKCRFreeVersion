@@ -9,22 +9,22 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
+        "Name": "AchievementHarderTheyFallScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "pAchievements",
+            "Object": "21666E:Fallout4.esm"
+          }
+        ]
+      },
+      {
         "Name": "MirelurkQueenSpawnScript",
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PMirelurkQueenSpitImpact",
-            "Object": "0BB962:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkSpawnQueenSpell",
-            "Object": "169635:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "XMarker",
-            "Object": "00003B:Fallout4.esm"
+            "Name": "MirelurkQueenActiveSpawn",
+            "Object": "18AFB3:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -33,18 +33,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkQueenActiveSpawn",
-            "Object": "18AFB3:Fallout4.esm"
-          }
-        ]
-      },
-      {
-        "Name": "AchievementHarderTheyFallScript",
-        "Properties": [
+            "Name": "MirelurkSpawnQueenSpell",
+            "Object": "169635:Fallout4.esm"
+          },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "pAchievements",
-            "Object": "21666E:Fallout4.esm"
+            "Name": "PMirelurkQueenSpitImpact",
+            "Object": "0BB962:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "XMarker",
+            "Object": "00003B:Fallout4.esm"
           }
         ]
       }

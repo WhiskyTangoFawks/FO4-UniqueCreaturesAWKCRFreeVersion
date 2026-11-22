@@ -13,13 +13,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Aggression",
-            "Object": "0002BC:Fallout4.esm"
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -43,38 +43,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkRace",
-            "Object": "023FFC:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "AnimFurnMirelurkAmbushNestMud",
             "Object": "21046C:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkAmbushWaterKeyword",
-            "Object": "01B27F:Fallout4.esm"
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocks",
+            "Object": "21046A:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "FurnitureMirelurkExplosion",
-            "Object": "20EC03:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkKingAmbushArmorFL",
-            "Object": "22F2E6:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "WaterSplashParticles",
-            "Object": "140EFB:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkQueenRace",
-            "Object": "0E12A6:Fallout4.esm"
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocksSand01",
+            "Object": "21046F:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -83,8 +63,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkAmbushEffectShaderFL",
-            "Object": "22F43C:Fallout4.esm"
+            "Name": "AnimFurnMirelurkAmbushRiverbedRocksWet02",
+            "Object": "21046E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FurnitureMirelurkExplosion",
+            "Object": "20EC03:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -98,33 +83,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "AnimFurnMirelurkAmbushRiverbedRocksSand01",
-            "Object": "21046F:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkHunterRace",
-            "Object": "064C60:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "AnimFurnMirelurkAmbushRiverbedRocks",
-            "Object": "21046A:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "LinkAmbushFurniture",
             "Object": "02C967:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MirelurkKingRace",
-            "Object": "0B7F91:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "AnimFurnMirelurkAmbushRiverbedRocksWet02",
-            "Object": "21046E:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -133,8 +93,48 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkAmbushEffectShaderFL",
+            "Object": "22F43C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkAmbushWaterKeyword",
+            "Object": "01B27F:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "MirelurkHunterAmbushArmorFL",
             "Object": "000E34:Unique NPCs - Creatures and Monsters.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkHunterRace",
+            "Object": "064C60:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkKingAmbushArmorFL",
+            "Object": "22F2E6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkKingRace",
+            "Object": "0B7F91:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkQueenRace",
+            "Object": "0E12A6:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MirelurkRace",
+            "Object": "023FFC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WaterSplashParticles",
+            "Object": "140EFB:Fallout4.esm"
           }
         ]
       }

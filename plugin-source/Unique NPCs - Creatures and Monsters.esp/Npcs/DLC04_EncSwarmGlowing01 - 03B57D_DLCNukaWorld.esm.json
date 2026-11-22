@@ -43,8 +43,8 @@
   },
   "Race": "00B028:DLCNukaWorld.esm",
   "ActorEffect": [
-    "21C007:Fallout4.esm",
-    "057074:DLCNukaWorld.esm"
+    "057074:DLCNukaWorld.esm",
+    "21C007:Fallout4.esm"
   ],
   "FarAwayModel": "00B029:DLCNukaWorld.esm",
   "AttackRace": "00B028:DLCNukaWorld.esm",

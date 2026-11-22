@@ -13,13 +13,13 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "AmmoBloodBug",
-            "Object": "031FB7:Fallout4.esm"
+            "Name": "ActorTypeIrradiated",
+            "Object": "0294BC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BloodbugSacFilledRed",
-            "Object": "028A63:Fallout4.esm"
+            "Name": "AmmoBloodBug",
+            "Object": "031FB7:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -28,13 +28,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BloodbugDeathGreenExplosion",
-            "Object": "028A2F:Fallout4.esm"
+            "Name": "AvailableCondition2",
+            "Object": "000374:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BloodbugSacFilledGreen",
-            "Object": "028A62:Fallout4.esm"
+            "Name": "BloodbugDeathGreenExplosion",
+            "Object": "028A2F:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -43,18 +43,18 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ActorTypeIrradiated",
-            "Object": "0294BC:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "AvailableCondition2",
-            "Object": "000374:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "BloodbugSacEmpty",
             "Object": "028A64:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugSacFilledGreen",
+            "Object": "028A62:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BloodbugSacFilledRed",
+            "Object": "028A63:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",

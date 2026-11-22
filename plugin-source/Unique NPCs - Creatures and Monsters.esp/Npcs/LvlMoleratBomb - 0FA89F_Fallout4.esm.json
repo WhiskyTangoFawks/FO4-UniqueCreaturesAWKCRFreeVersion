@@ -13,21 +13,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "moleratExplosion",
-            "Object": "0F65ED:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "minHealthPercent",
-            "Data": 0.9
-          },
-          {
-            "MutagenObjectType": "ScriptStringProperty",
-            "Name": "animEventName",
-            "Data": "weaponSwing"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "HealthAV",
             "Object": "0002D4:Fallout4.esm"
           },
@@ -35,6 +20,21 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "SkinMoleratBombVest",
             "Object": "100303:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStringProperty",
+            "Name": "animEventName",
+            "Data": "weaponSwing"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "minHealthPercent",
+            "Data": 0.9
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "moleratExplosion",
+            "Object": "0F65ED:Fallout4.esm"
           }
         ]
       }

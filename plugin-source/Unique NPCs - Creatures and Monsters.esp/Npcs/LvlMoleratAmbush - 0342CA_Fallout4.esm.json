@@ -13,11 +13,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "Aggression",
             "Object": "0002BC:Fallout4.esm"
           },
@@ -27,14 +22,19 @@
             "Object": "02C967:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "ambushOnTrigger",
-            "Data": true
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "LocTypeWorkshop",
             "Object": "0234F1:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "ambushOnTrigger",
+            "Data": true
           }
         ]
       }

@@ -9,12 +9,32 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
+        "Name": "MasterAmbushActorScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "ambushOnTrigger",
+            "Data": true
+          }
+        ]
+      },
+      {
         "Name": "RadroachLegendaryScript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "SpawnDelay",
-            "Data": 0.5
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DeathExplosion",
+            "Object": "087BA5:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -22,29 +42,9 @@
             "Object": "0475DF:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "DeathExplosion",
-            "Object": "087BA5:Fallout4.esm"
-          }
-        ]
-      },
-      {
-        "Name": "MasterAmbushActorScript",
-        "Properties": [
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Aggression",
-            "Object": "0002BC:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "ambushOnTrigger",
-            "Data": true
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "SpawnDelay",
+            "Data": 0.5
           }
         ]
       }

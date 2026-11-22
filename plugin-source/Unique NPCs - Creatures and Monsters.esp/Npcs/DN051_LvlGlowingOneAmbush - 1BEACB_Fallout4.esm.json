@@ -13,8 +13,8 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Suspicious",
-            "Object": "0002EC:Fallout4.esm"
+            "Name": "Aggression",
+            "Object": "0002BC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -23,8 +23,8 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Aggression",
-            "Object": "0002BC:Fallout4.esm"
+            "Name": "Suspicious",
+            "Object": "0002EC:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",

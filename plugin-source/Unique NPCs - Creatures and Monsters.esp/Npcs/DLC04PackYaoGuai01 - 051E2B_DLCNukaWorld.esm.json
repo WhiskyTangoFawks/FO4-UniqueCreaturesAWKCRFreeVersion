@@ -19,10 +19,10 @@
   "Unknown": 24636,
   "Factions": [
     {
-      "Faction": "022B31:Fallout4.esm"
+      "Faction": "00F43A:DLCNukaWorld.esm"
     },
     {
-      "Faction": "00F43A:DLCNukaWorld.esm"
+      "Faction": "022B31:Fallout4.esm"
     }
   ],
   "DeathItem": "08E3B8:Fallout4.esm",

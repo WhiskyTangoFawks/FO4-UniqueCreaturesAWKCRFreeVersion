@@ -44,8 +44,8 @@
   },
   "Race": "00AAFE:DLCNukaWorld.esm",
   "ActorEffect": [
-    "21C007:Fallout4.esm",
-    "057071:DLCNukaWorld.esm"
+    "057071:DLCNukaWorld.esm",
+    "21C007:Fallout4.esm"
   ],
   "AttackRace": "00AAFE:DLCNukaWorld.esm",
   "CombatOverridePackageList": "04223F:Fallout4.esm",

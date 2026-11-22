@@ -106,7 +106,6 @@
   "UnusedConditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x000000",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "RunOnType": "EventData",
@@ -118,7 +117,6 @@
     },
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x000000",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "RunOnType": "EventData",
@@ -130,7 +128,6 @@
     },
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x000000",
       "ComparisonValue": 1.0,
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
@@ -147,7 +144,6 @@
       "Flags": [
         "OR"
       ],
-      "Unknown1": "0x000000",
       "ComparisonValue": "224A42:Fallout4.esm",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
@@ -162,7 +158,6 @@
       "Flags": [
         "OR"
       ],
-      "Unknown1": "0x000000",
       "ComparisonValue": "224A42:Fallout4.esm",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
@@ -224,7 +219,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x6C01DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -237,7 +231,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x6C01DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -264,7 +257,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0D03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -277,7 +269,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x0D03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -310,7 +301,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -323,7 +313,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -356,7 +345,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -369,7 +357,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -396,7 +383,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -409,7 +395,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -436,7 +421,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -449,7 +433,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -476,7 +459,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -489,7 +471,6 @@
         },
         {
           "MutagenObjectType": "ConditionFloat",
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -516,7 +497,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x1FCFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -532,7 +512,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x1FCFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -546,7 +525,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x1FCFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -560,7 +538,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x1FCFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -574,7 +551,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x1FCFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -601,7 +577,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -617,7 +592,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -631,7 +605,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -645,7 +618,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -659,7 +631,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0E03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -686,7 +657,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0F03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -702,7 +672,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0F03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -716,7 +685,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0F03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -730,7 +698,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0F03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -744,7 +711,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0F03DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -771,7 +737,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -787,7 +752,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -801,7 +765,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -815,7 +778,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -829,7 +791,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -856,7 +817,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -872,7 +832,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -886,7 +845,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -900,7 +858,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -914,7 +871,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x17CFDF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -941,7 +897,6 @@
           "Flags": [
             "ParametersUseAliases"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -957,7 +912,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -971,7 +925,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -985,7 +938,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",
@@ -999,7 +951,6 @@
           "Flags": [
             "OR"
           ],
-          "Unknown1": "0x0503DF",
           "ComparisonValue": 1.0,
           "Data": {
             "MutagenObjectType": "FunctionConditionData",

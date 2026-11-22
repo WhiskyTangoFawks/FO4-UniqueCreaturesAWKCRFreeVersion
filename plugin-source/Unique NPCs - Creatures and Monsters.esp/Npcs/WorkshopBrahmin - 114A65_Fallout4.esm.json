@@ -9,6 +9,9 @@
   "VirtualMachineAdapter": {
     "Scripts": [
       {
+        "Name": "DeadSettlementBrahminDespawn:WorkshopBrahminCleanupScript"
+      },
+      {
         "Name": "workshopnpcscript",
         "Properties": [
           {
@@ -21,9 +24,6 @@
             "Name": "bCountsForPopulation"
           }
         ]
-      },
-      {
-        "Name": "DeadSettlementBrahminDespawn:WorkshopBrahminCleanupScript"
       }
     ]
   },

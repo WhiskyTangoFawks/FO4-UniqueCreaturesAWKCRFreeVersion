@@ -28,21 +28,6 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "moleratExplosion",
-            "Object": "0F65ED:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptFloatProperty",
-            "Name": "minHealthPercent",
-            "Data": 0.9
-          },
-          {
-            "MutagenObjectType": "ScriptStringProperty",
-            "Name": "animEventName",
-            "Data": "weaponSwing"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "HealthAV",
             "Object": "0002D4:Fallout4.esm"
           },
@@ -50,6 +35,21 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "SkinMoleratBombVest",
             "Object": "100303:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStringProperty",
+            "Name": "animEventName",
+            "Data": "weaponSwing"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "minHealthPercent",
+            "Data": 0.9
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "moleratExplosion",
+            "Object": "0F65ED:Fallout4.esm"
           }
         ]
       },
@@ -57,13 +57,13 @@
         "Name": "workshopnpcscript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "bApplyWorkshopOwnerFaction"
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkshopParent",
             "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "bApplyWorkshopOwnerFaction"
           },
           {
             "MutagenObjectType": "ScriptBoolProperty",
@@ -86,13 +86,13 @@
   "Unknown": -15077,
   "Factions": [
     {
+      "Faction": "000859:DLCworkshop01.esm"
+    },
+    {
       "Faction": "022B31:Fallout4.esm"
     },
     {
       "Faction": "249E8F:Fallout4.esm"
-    },
-    {
-      "Faction": "000859:DLCworkshop01.esm"
     }
   ],
   "DeathItem": "02EF68:Fallout4.esm",

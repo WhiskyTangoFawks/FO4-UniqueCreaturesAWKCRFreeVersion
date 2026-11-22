@@ -1,0 +1,29 @@
+{
+  "ModKey": "Unique NPCs - Creatures and Monsters.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Merge Plugins Script v1.9",
+    "Description": "Merged Plugin:\r\n  AWKCR-UniqueCreatures.esm\r\n  Unique NPCs - Creatures and Monsters.esp",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCworkshop01.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCNukaWorld.esm",
+        "FileSize": 0
+      }
+    ]
+  }
+}
