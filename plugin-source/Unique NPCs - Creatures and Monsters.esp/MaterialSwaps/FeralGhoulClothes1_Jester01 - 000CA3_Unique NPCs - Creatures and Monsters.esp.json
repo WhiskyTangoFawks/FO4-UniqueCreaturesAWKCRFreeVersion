@@ -4,10 +4,6 @@
   "TreeFolder": "actors",
   "Substitutions": [
     {
-      "OriginalMaterial": "actors\\feralghoul\\FeralGhoulClothes2.BGSM",
-      "ReplacementMaterial": "actors\\feralghoul\\FeralGhoulClothes2.BGSM"
-    },
-    {
       "OriginalMaterial": "actors\\feralghoul\\fgclothes1.bgsm",
       "ReplacementMaterial": "actors\\feralghoul\\FGClothes1_Jester01.BGSM"
     },

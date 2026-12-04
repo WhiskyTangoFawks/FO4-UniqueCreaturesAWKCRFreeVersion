@@ -9,7 +9,7 @@
     },
     {
       "OriginalMaterial": "actors\\radroach\\RadroachWingAlpha01.BGEM",
-      "ReplacementMaterial": "actors\\radroach\\RadroachWingAlpha03_Nukanist.BGSM"
+      "ReplacementMaterial": "actors\\radroach\\RadroachWingAlpha03_Nukanist.BGEM"
     }
   ]
 }

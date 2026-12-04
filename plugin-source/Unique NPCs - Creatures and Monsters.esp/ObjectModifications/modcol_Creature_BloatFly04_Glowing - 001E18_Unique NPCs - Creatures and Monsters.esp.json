@@ -41,11 +41,6 @@
       "Mod": "000B91:Unique NPCs - Creatures and Monsters.esp",
       "MinimumLevel": 1,
       "DoNotUseAll": true
-    },
-    {
-      "Mod": "00EB46:Unique NPCs - Creatures and Monsters.esp",
-      "MinimumLevel": 1,
-      "DoNotUseAll": true
     }
   ],
   "TargetOmodKeywords": [
