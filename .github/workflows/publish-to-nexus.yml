@@ -85,7 +85,7 @@ jobs:
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
           display_name: ${{ env.name }}
-          description: "Unique Creatures, with an installer for its options. Its main plugin replaces Unique NPCs - Creatures and Monsters' plugin, which it needs; each option needs only its own mods."
+          description: ${{ env.description }}
           primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
