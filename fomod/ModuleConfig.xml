@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Unique Creatures - AWKCR Free Version</moduleName>
+	<requiredInstallFiles>
+		<file source="Unique NPCs - Creatures and Monsters.esp" destination="Unique NPCs - Creatures and Monsters.esp"/>
+		<folder source="Sound" destination="Sound"/>
+		<folder source="Textures" destination="Textures"/>
+		<folder source="meshes" destination="meshes"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Options">
+			<optionalFileGroups order="Explicit">
+				<group name="Options" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Chickens and Rabbits">
+							<description>Places chickens and rabbits, and their nests, in the Commonwealth. Needs DLCCoast.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="UNPC - ChickensRabbits.esp" destination="UNPC - ChickensRabbits.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="SeaClaws">
+							<description>Places SeaClaws in the Commonwealth and Nuka-World. Needs DLCCoast.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="UNPC - SeaClaws.esp" destination="UNPC - SeaClaws.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Scaling Tweaks">
+							<description>Creature scaling in line with Lunar Scaling Tweaks. Needs DLCworkshop01.esm, DLCCoast.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="UniqueCreatures-ScalingTweaks.esp" destination="UniqueCreatures-ScalingTweaks.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Optional"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lunar Fallout Overhaul">
+							<description>Lunar Fallout Overhaul balance for these creatures. Needs DLCworkshop01.esm, DLCCoast.esm, DLCNukaWorld.esm, LunarFalloutOverhaul.esp.</description>
+							<files>
+								<file source="Lunar-UniqueCreatures.esp" destination="Lunar-UniqueCreatures.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+												<fileDependency file="LunarFalloutOverhaul.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
